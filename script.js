@@ -390,6 +390,18 @@ function renderNewsCard(item, options = {}) {
         getFirstValue(item, ["image", "imageUrl", "thumbnail"], "")
     );
 
+    const imageCaption = getFirstValue(
+        item,
+        ["imageCaption", "caption"],
+        ""
+    );
+
+    const imageAlt = getFirstValue(
+        item,
+        ["imageAlt", "alt"],
+        title
+    );
+
     const date = getFirstValue(
         item,
         ["date", "publishedAt", "updated"],
@@ -447,10 +459,11 @@ function renderNewsCard(item, options = {}) {
         ? `
             <div class="news-card-image">
                 <img src="${escapeHTML(image)}"
-                     alt="${escapeHTML(title)}"
+                     alt="${escapeHTML(imageAlt)}"
                      loading="lazy"
                      onerror="this.parentElement.classList.add('image-unavailable'); this.parentElement.setAttribute('data-fallback', 'Photograph unavailable'); this.remove()">
             </div>
+            ${imageCaption ? `<p class="image-caption">${escapeHTML(imageCaption)}</p>` : ""}
         `
         : "";
 

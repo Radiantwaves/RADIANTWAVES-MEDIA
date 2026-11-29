@@ -540,6 +540,15 @@ ul {
     font-size: clamp(22px, 3vw, 32px);
 }
 
+/* NEWS IMAGE CAPTIONS */
+.image-caption {
+    margin: -2px 14px 0;
+    color: var(--rw-muted);
+    font-size: 11px;
+    line-height: 1.45;
+    font-style: italic;
+}
+
 /* NEWS GRIDS AND CARDS */
 
 .news-grid,

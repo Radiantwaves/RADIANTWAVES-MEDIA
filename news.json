@@ -1,78 +1,184 @@
 {
-  "edition": "Breaking News Update",
+  "edition": "Evening News Bulletin",
   "date": "Monday, 30 November 2026",
-  "editionTime": "Breaking Update",
+  "editionTime": "Evening",
   "hero": {
-    "title": "BREAKING NEWS: Sarkozy sentenced in France",
-    "description": "The Paris Court of Appeal sentences former French president Nicolas Sarkozy to five years in prison in the Libya campaign-financing case; his defence announces an appeal to the Court of Cassation.",
-    "marquee": "BREAKING – FRANCE: Sarkozy sentenced to five years on appeal • Cassation appeal announced • No immediate detention order"
+    "title": "EVENING NEWS: Sarkozy appeal ruling, El-Rufai court update and Spain's political shift",
+    "description": "The latest verified developments from Nigeria, France, Spain, Ukraine and Gaza, with business, analysis and public-interest reporting.",
+    "marquee": "EVENING UPDATE – FRANCE: Sarkozy's five-year sentence upheld on conspiracy charge • NIGERIA: El-Rufai trial adjourned to February 2027 • SPAIN: Sánchez quits as Socialist leader • UKRAINE: energy infrastructure hit • GAZA: Israel approves initial stabilisation-force pilot"
   },
-  "morningSummary": "Good afternoon. Police in Lagos say 165 job seekers have been rescued from suspected fake recruitment camps in Ikorodu, with three suspects arrested. The Nigeria Revenue Service reports collecting ₦38.87 trillion by 25 November, reaching 95.5% of its annual target. INEC continues to warn against fake mock-election results, while opposition leaders remain under pressure to explain how they will agree on a credible 2027 strategy. Internationally, Spain's provisional election results give the right-wing PP and Vox bloc a parliamentary majority; a magnitude 7.4 earthquake struck Alaska's Aleutian Islands, but the tsunami warning was cancelled. Oil prices rose modestly on Monday but remained on course for a monthly decline. Diplomatic discussions involving Donald Trump, European leaders and Ukraine are also in focus ahead of a planned US-Russia meeting. BREAKING UPDATE: France's Court of Appeal has sentenced former president Nicolas Sarkozy to five years in prison for association de malfaiteurs in the Libya campaign-financing case. His lawyer announced an appeal to the Court of Cassation. No immediate detention order was issued.",
-  "editorialNote": "This midday edition reflects reporting available on Monday, 30 November 2026. Police allegations remain subject to investigation and due process; election figures are identified as provisional where applicable; official statements and reported claims are attributed to their sources. Illustrative and file photographs are labelled. RadiantWaves will update developing stories as further verified information becomes available.",
+  "morningSummary": "Good evening. France's appeal court has upheld former president Nicolas Sarkozy's five-year sentence for criminal conspiracy in the Libya campaign-financing case, while acquitting him of three other charges. His lawyer will appeal to the Court of Cassation, and no immediate detention order was issued. In Nigeria, Nasir El-Rufai's ICPC trial has been adjourned to 22 and 23 February 2027 after the defence said it could not access electronic evidence needed for cross-examination. In Spain, Pedro Sánchez has resigned as Socialist Party leader after the party's election defeat, but remains caretaker prime minister while a new government is formed. Ukraine reports fresh Russian strikes on energy infrastructure in six regions. Israel has approved an initial pilot for an international stabilisation force in Gaza, with Morocco and Uganda among countries reported as contributors. Nigeria's Revenue Service says it has collected ₦38.87 trillion, 95.5% of its annual target. These are the stories shaping our world tonight.",
+  "editorialNote": "Evening edition, Monday 30 November 2026. Court charges and allegations are not findings of guilt unless a court has ruled so. Sarkozy's upheld conspiracy conviction is distinguished from charges on which he was acquitted; his cassation appeal and the absence of a detention order are clearly stated. El-Rufai's ICPC case remains ongoing and has been adjourned. Election figures and diplomatic plans are attributed to the reporting sources. Illustrative and archive images are labelled.",
   "featured": {
-    "title": "Lagos police rescue 165 job seekers from suspected fake recruitment camps",
-    "category": "Nigeria",
+    "title": "France: Appeals court upholds Nicolas Sarkozy's five-year sentence; cassation appeal announced",
+    "category": "Europe",
     "date": "2026-11-30",
-    "image": "assets/africa.jpeg",
-    "imageCaption": "Illustrative file photograph: public safety in Nigeria.",
-    "summary": "Police say 165 job seekers have been rescued from four suspected fake recruitment camps in Ikorodu, Lagos, and three suspects arrested.",
-    "content": "The Lagos State Police Command said its Anti-Kidnapping Unit rescued 165 people from four camps in Ikorodu. The Nation and TVC News report that three suspected members of the group were arrested, while police are pursuing other alleged members. Investigators say applicants were lured with false employment offers and held while relatives were asked for money. The allegations remain subject to investigation and due process.",
-    "whyItMatters": "The case highlights the risks facing people searching for work and the need to verify recruitment offers before travelling, paying fees or surrendering personal documents.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nicolas_Sarkozy_%28cropped%29.jpg",
+    "imageCaption": "Archive portrait of Nicolas Sarkozy, Wikimedia Commons, CC BY-SA 2.5; not a photograph from today's hearing.",
+    "summary": "The Paris Court of Appeal upheld Sarkozy's five-year sentence for criminal conspiracy in the Libya campaign-financing case. He was acquitted of three other charges, including corruption and illegal campaign financing. His lawyer says he will appeal to the Court of Cassation; no detention order was issued.",
+    "content": "The Paris Court of Appeal on 30 November upheld former president Nicolas Sarkozy's conviction for association de malfaiteurs, or criminal conspiracy, linked to efforts to obtain Libyan financing for his 2007 presidential campaign. Reuters reports that the court also acquitted him of three other charges, including corruption and illegal campaign financing. Sarkozy was fined €100,000, barred from voting for five years and ordered with two co-defendants to repay Libya nearly €5 million. His lawyer announced an appeal to the Court of Cassation. The appeal suspends execution of the prison sentence while the top court reviews legal questions. Sarkozy denies wrongdoing.",
+    "whyItMatters": "The judgment concerns accountability, campaign finance and the limits of presidential immunity. It is important to distinguish the upheld conspiracy conviction from the charges on which he was acquitted.",
     "sources": [
       {
-        "name": "The Nation",
-        "url": "https://thenationonlineng.net/police-nab-three-free-165-lured-with-fake-jobs-in-lagos/"
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
       },
       {
-        "name": "TVC News",
-        "url": "https://www.tvcnews.tv/lagos-police-rescue-165-job-seekers-from-fake-recruitment-syndicate-arrest-three-suspects/"
+        "name": "Associated Press",
+        "url": "https://apnews.com/article/0560104971826bbd05787f2cae492209"
+      },
+      {
+        "name": "Le Monde",
+        "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html"
       }
     ],
-    "whatHappensNext": "Police investigations and efforts to locate other suspected members are continuing.",
-    "radiantWavesView": "Job seekers should confirm vacancies directly with employers and avoid recruiters who demand unusual payments or restrict their freedom."
+    "whatHappensNext": "The Court of Cassation will review points of law, not retry all the facts. The cassation appeal means the five-year sentence is not being served immediately.",
+    "radiantWavesView": "The court upheld the five-year sentence for criminal conspiracy but acquitted Sarkozy on other charges. No immediate detention order was issued; the legal appeal is now the next stage."
   },
   "breaking": [
-    "BREAKING – FRANCE: Former president Nicolas Sarkozy sentenced to five years in prison on appeal in Libya campaign-financing case; defence announces appeal to the Court of Cassation. No immediate detention order was issued.",
-    "Lagos: Police say 165 job seekers have been rescued from suspected fake recruitment camps in Ikorodu; three suspects arrested.",
-    "INEC: Commission rejects purported mock-election results circulating online, saying the exercise used dummy names.",
-    "Abuja: Opposition summit discussions continue; no consensus candidate has been confirmed in reports reviewed.",
-    "Economy: Nigeria Revenue Service reports ₦38.87tn collected by 25 November, 95.5% of its annual target.",
-    "Spain: PP and Vox win a combined 184 seats in provisional results, opening the way for coalition negotiations.",
-    "Alaska: Magnitude 7.4 earthquake strikes Aleutian Islands; tsunami warning later cancelled.",
-    "Oil: Brent and WTI edge higher but remain on track for monthly losses, Reuters reports."
+    "FRANCE: Appeal court upholds Nicolas Sarkozy's five-year sentence for criminal conspiracy; he was acquitted of three other charges and will appeal to the Court of Cassation. No immediate detention order.",
+    "NIGERIA: Kaduna court adjourns Nasir El-Rufai's ICPC trial to 22 and 23 February 2027 after defence requests accessible electronic evidence.",
+    "SPAIN: Pedro Sánchez resigns as Socialist Party leader after election defeat; he remains caretaker prime minister.",
+    "UKRAINE: Russian strikes damage energy infrastructure in six regions, according to Ukrainian authorities.",
+    "GAZA: Israel approves an initial pilot for an international stabilisation force; no deployment date announced.",
+    "BUSINESS: Nigeria Revenue Service reports ₦38.87tn collected by 25 November, 95.5% of its 2026 target."
   ],
   "topStories": [
     {
-      "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
+      "title": "France: Appeals court upholds Nicolas Sarkozy's five-year sentence; cassation appeal announced",
       "category": "Europe",
       "date": "2026-11-30",
       "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nicolas_Sarkozy_%28cropped%29.jpg",
-      "imageCaption": "Nicolas Sarkozy, photographed in Aachen on 30 April 2008. Photo: א (Aleph) / Wikimedia Commons, CC BY-SA 2.5. This is an archive portrait, not a photograph from today's court hearing.",
-      "summary": "France's Court of Appeal has upheld former president Nicolas Sarkozy's five-year prison sentence for criminal conspiracy in the Libya campaign-financing case. His lawyer says he will appeal to the Court of Cassation. The court issued no detention order, so he remains free pending the legal appeal.",
-      "content": "The Paris Court of Appeal on Monday, 30 November 2026, upheld Nicolas Sarkozy's conviction for 'association de malfaiteurs' in the case concerning alleged Libyan financing of his 2007 presidential campaign, confirming a five-year prison sentence. His lawyer announced an appeal to the Court of Cassation. The court issued no immediate or deferred detention order, so Sarkozy remains free pending the outcome of the legal process. The Associated Press reports that Sarkozy denies wrongdoing and says no Libyan money financed his campaign. The appeal court upheld the criminal-conspiracy conviction but acquitted him of corruption, citing presidential immunity for that charge.",
-      "whyItMatters": "The ruling is a major development in French political and judicial history, involving a former head of state and a long-running investigation into alleged foreign financing of a presidential campaign.",
+      "imageCaption": "Archive portrait of Nicolas Sarkozy, Wikimedia Commons, CC BY-SA 2.5; not a photograph from today's hearing.",
+      "summary": "The Paris Court of Appeal upheld Sarkozy's five-year sentence for criminal conspiracy in the Libya campaign-financing case. He was acquitted of three other charges, including corruption and illegal campaign financing. His lawyer says he will appeal to the Court of Cassation; no detention order was issued.",
+      "content": "The Paris Court of Appeal on 30 November upheld former president Nicolas Sarkozy's conviction for association de malfaiteurs, or criminal conspiracy, linked to efforts to obtain Libyan financing for his 2007 presidential campaign. Reuters reports that the court also acquitted him of three other charges, including corruption and illegal campaign financing. Sarkozy was fined €100,000, barred from voting for five years and ordered with two co-defendants to repay Libya nearly €5 million. His lawyer announced an appeal to the Court of Cassation. The appeal suspends execution of the prison sentence while the top court reviews legal questions. Sarkozy denies wrongdoing.",
+      "whyItMatters": "The judgment concerns accountability, campaign finance and the limits of presidential immunity. It is important to distinguish the upheld conspiracy conviction from the charges on which he was acquitted.",
       "sources": [
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/0560104971826bbd05787f2cae492209"
-        },
         {
           "name": "Reuters",
           "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
         },
         {
-          "name": "Le Monde – live coverage",
-          "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html"
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/0560104971826bbd05787f2cae492209"
         },
         {
-          "name": "Wikimedia Commons – image licence and attribution",
-          "url": "https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_(cropped).jpg"
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html"
         }
       ],
-      "whatHappensNext": "The defence can ask the Court of Cassation to review points of law. This is not a new trial of the facts. Sarkozy remains free because the appeal court issued no detention order.",
-      "radiantWavesView": "The judgment confirms the five-year sentence, but it does not mean Sarkozy was taken into custody today. The absence of a detention order means he remains free while the cassation process proceeds.",
-      "imageCredit": "Photo: א (Aleph) / Wikimedia Commons — CC BY-SA 2.5",
-      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Sarkozy_(cropped).jpg"
+      "whatHappensNext": "The Court of Cassation will review points of law, not retry all the facts. The cassation appeal means the five-year sentence is not being served immediately.",
+      "radiantWavesView": "The court upheld the five-year sentence for criminal conspiracy but acquitted Sarkozy on other charges. No immediate detention order was issued; the legal appeal is now the next stage."
+    },
+    {
+      "title": "Kaduna court adjourns El-Rufai's ICPC trial to February 2027",
+      "category": "Nigeria",
+      "date": "2026-11-30",
+      "image": "assets/leaders/el-rufai.jpg",
+      "imageCaption": "File photograph of former Kaduna State Governor Nasir El-Rufai.",
+      "summary": "The Kaduna State High Court adjourned the former governor's alleged financial misconduct trial to 22 and 23 February 2027 after the defence said it could not access electronic evidence needed for cross-examination.",
+      "content": "Former Kaduna State Governor Nasir El-Rufai appeared at the Kaduna State High Court as his trial on a nine-count charge brought by the ICPC continued. The court adjourned the case to 22 and 23 February 2027 after the defence requested replacement flash drives, saying it could not access the electronic material containing the forensic evidence. The prosecution case includes allegations of fraud, abuse of office and money laundering relating to his time in office. These are allegations before the court, not findings of guilt. The judge had earlier allowed a forensic investigator's testimony to continue after overruling a defence objection.",
+      "whyItMatters": "The adjournment highlights the importance of timely disclosure of evidence and a fair opportunity for the defence to examine material relied on by prosecutors.",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria",
+          "url": "https://guardian.ng/breakingnews/court-adjourns-el-rufais-corruption-trial-to-february-2027/"
+        },
+        {
+          "name": "The Punch",
+          "url": "https://punchng.com/court-adjourns-el-rufais-corruption-trial-to-2027/"
+        },
+        {
+          "name": "Channels Television",
+          "url": "https://www.channelstv.com/2026/11/30/el-rufai-returns-to-kaduna-court-as-corruption-trial-resumes/"
+        }
+      ],
+      "whatHappensNext": "Proceedings are scheduled to resume on 22 and 23 February 2027.",
+      "radiantWavesView": "The case remains before the court. El-Rufai is facing charges and has not been convicted in this proceeding."
+    },
+    {
+      "title": "Spain: Pedro Sánchez resigns as Socialist Party leader after election defeat",
+      "category": "Europe",
+      "date": "2026-11-30",
+      "image": "assets/european-parliament.jpg",
+      "imageCaption": "Illustrative file photograph of European parliamentary politics; not an image of the Spanish party meeting.",
+      "summary": "Pedro Sánchez has announced he is stepping down as secretary-general of Spain's Socialist Workers' Party after its defeat in the 29 November general election. He remains caretaker prime minister while government formation proceeds.",
+      "content": "Spain's caretaker Prime Minister Pedro Sánchez announced that he would resign as secretary-general of the Socialist Workers' Party and would not take up his parliamentary seat after the party's election defeat. The Socialists won 116 seats. The conservative People's Party and Vox together secured 184 seats in the 350-member Congress, creating a path to a right-led government if negotiations succeed. Sánchez will remain caretaker prime minister until a new government is formed. A caretaker committee is expected to lead the PSOE during the transition.",
+      "whyItMatters": "The leadership change marks a major shift in Spanish politics after eight years of Socialist-led government. Negotiations between the PP and Vox will be closely watched across Europe.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/spains-sanchez-quits-socialist-partys-leader-after-electoral-defeat-el-pais-2026-11-30/"
+        },
+        {
+          "name": "EL PAÍS",
+          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html"
+        }
+      ],
+      "whatHappensNext": "The parties must negotiate government formation and complete the parliamentary investiture process. Sánchez remains caretaker prime minister in the meantime.",
+      "radiantWavesView": "Sánchez has resigned as party leader, not immediately as caretaker prime minister. A new government has yet to take office."
+    },
+    {
+      "title": "Ukraine: Russian strikes hit energy infrastructure in six regions",
+      "category": "World",
+      "date": "2026-11-30",
+      "image": "assets/ukraine-railway-security.jpg",
+      "imageCaption": "File photograph illustrating infrastructure and security concerns in Ukraine.",
+      "summary": "Ukraine says Russian strikes damaged energy infrastructure in six regions as the country prepares for winter. EU and US military officials are in Kyiv for discussions on security and recovery.",
+      "content": "The Associated Press reports that Russian attacks hit energy infrastructure in six Ukrainian regions overnight, damaging high-voltage facilities. Ukraine's energy ministry said Russian forces had carried out 79 attacks on energy and oil and gas infrastructure during the previous week. EU officials and the head of US European Command met Ukrainian officials in Kyiv to discuss security guarantees and postwar recovery. Civilian casualties and damage were also reported in Zaporizhzhia and Kherson. Claims by the parties to the conflict should be treated with caution where independent verification is not available.",
+      "whyItMatters": "Damage to power infrastructure threatens heating, electricity and essential services as winter approaches. Diplomatic discussions also underline the continuing search for security guarantees.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+        }
+      ],
+      "whatHappensNext": "Monitor further attacks, repairs to energy facilities and the outcome of discussions in Kyiv.",
+      "radiantWavesView": "The humanitarian and energy consequences remain significant. Reports from both sides require independent verification where possible."
+    },
+    {
+      "title": "Gaza: Israel approves initial pilot for international stabilisation force",
+      "category": "Africa",
+      "date": "2026-11-30",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative file photograph of the Middle East; not a photograph of the proposed force.",
+      "summary": "Israel has approved an initial limited deployment of an international stabilisation force in Gaza. Morocco and Uganda are among countries reported to be contributing personnel, but no deployment date has been announced.",
+      "content": "The Associated Press reports that Israel says Morocco and Uganda would contribute troops to an international stabilisation force for Gaza under a US-backed ceasefire plan. CBS News reports that Israel approved an initial pilot deployment, but details including numbers, participating contingents and timing remain unclear. The proposed force is expected to play a role in stabilisation, with Israel identifying disarming Hamas as the pilot's central mission. Disputes over disarmament, reconstruction, aid and Israeli troop withdrawal continue to complicate implementation.",
+      "whyItMatters": "The deployment could become an important test of the ceasefire and post-war arrangements, but its mandate, composition, timing and acceptance by Palestinian stakeholders remain crucial.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-deal-initial-pilot-international-peacekeeping-force/"
+        }
+      ],
+      "whatHappensNext": "Watch for an announced deployment date, force mandate and details of how humanitarian access and civilian protection will be handled.",
+      "radiantWavesView": "The approval is an initial step, not confirmation that the force has deployed or that a comprehensive political settlement has been reached."
+    },
+    {
+      "title": "Nigeria Revenue Service reports ₦38.87tn collected by 25 November",
+      "category": "Business",
+      "date": "2026-11-30",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative file photograph: economic and financial activity.",
+      "summary": "The NRS says it collected ₦38.87 trillion between January and 25 November, reaching 95.5% of its ₦40.71 trillion full-year target.",
+      "content": "The Nigeria Revenue Service says collections reached ₦38.87 trillion by 25 November 2026, equal to 95.5% of its ₦40.71 trillion annual target. The Cable reports that non-oil tax revenue contributed ₦21.34 trillion, while oil tax revenue contributed ₦7.08 trillion and non-tax revenue ₦10.45 trillion. The agency says it remains confident of meeting or exceeding its target by year-end.",
+      "whyItMatters": "Revenue collection is important, but the public impact depends on transparency, spending quality, service delivery and the distribution of the tax burden.",
+      "sources": [
+        {
+          "name": "The Cable",
+          "url": "https://www.thecable.ng/95-of-2026-target-nrs-collects-n38-87trn-revenue-in-11-months/"
+        },
+        {
+          "name": "Nairametrics",
+          "url": "https://nairametrics.com/2026/11/30/nrs-collects-n38-87-trillion-in-11-months-hits-95-5-of-2026-target/"
+        }
+      ],
+      "whatHappensNext": "The final December figures will show whether the NRS reaches or exceeds its annual target.",
+      "radiantWavesView": "The collection figure is an official agency-reported total; it should not be confused with proof that households have experienced improved living conditions."
     },
     {
       "title": "Lagos police rescue 165 job seekers from suspected fake recruitment camps",
@@ -162,40 +268,6 @@
       "whatHappensNext": "Monitor formal statements from the government, labour unions and public service authorities."
     },
     {
-      "title": "Nigeria Revenue Service collects ₦38.87tn, reaches 95.5% of annual target",
-      "category": "Business",
-      "date": "2026-11-30",
-      "image": "assets/global-markets.jpg",
-      "imageCaption": "Illustrative file photograph: economic and financial activity.",
-      "summary": "The Nigeria Revenue Service says it collected ₦38.87 trillion between January and 25 November, equivalent to 95.5% of its ₦40.71 trillion full-year target.",
-      "content": "Punch reports that NRS chairman Zacch Adedeji disclosed the figures at an engagement in Lagos. Non-oil tax revenue accounted for ₦21.34 trillion, or 54.89% of the total. The agency said it remained confident of meeting or exceeding its target before the end of the year.",
-      "whyItMatters": "Revenue performance affects the government's capacity to fund public services, infrastructure and debt obligations.",
-      "sources": [
-        {
-          "name": "The Punch",
-          "url": "https://punchng.com/nrs-collects-n38-87tn-hits-95-5-of-2026-revenue-target/"
-        }
-      ],
-      "whatHappensNext": "The year-end collection figures will show whether the service meets its full-year target."
-    },
-    {
-      "title": "Spain's right-wing bloc secures provisional parliamentary majority",
-      "category": "Europe",
-      "date": "2026-11-30",
-      "image": "assets/european-parliament.jpg",
-      "imageCaption": "Illustrative file photograph: European parliamentary politics.",
-      "summary": "Provisional results reported after 99.97% of ballots were counted give Spain's People's Party 132 seats and Vox 52, a combined 184 in the 350-seat Congress.",
-      "content": "Anadolu Agency reports that the combined total is above the 176 seats required for an absolute majority. The Socialist Party won 116 seats. The figures are provisional, and the next government will depend on negotiations between the parties and the formal parliamentary process.",
-      "whyItMatters": "The result could shift Spain's direction on migration, economic policy and its approach to European Union priorities.",
-      "sources": [
-        {
-          "name": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/europe/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-of-sanchez-era-final-provisional-results/4142411"
-        }
-      ],
-      "whatHappensNext": "Follow the official confirmation of results and negotiations over government formation."
-    },
-    {
       "title": "Magnitude 7.4 earthquake strikes Alaska's Aleutian Islands; tsunami warning cancelled",
       "category": "World",
       "date": "2026-11-30",
@@ -218,6 +290,24 @@
     }
   ],
   "worldNews": [
+    {
+      "title": "Ukraine: Russian strikes hit energy infrastructure in six regions",
+      "category": "World",
+      "date": "2026-11-30",
+      "image": "assets/ukraine-railway-security.jpg",
+      "imageCaption": "File photograph illustrating infrastructure and security concerns in Ukraine.",
+      "summary": "Ukraine says Russian strikes damaged energy infrastructure in six regions as the country prepares for winter. EU and US military officials are in Kyiv for discussions on security and recovery.",
+      "content": "The Associated Press reports that Russian attacks hit energy infrastructure in six Ukrainian regions overnight, damaging high-voltage facilities. Ukraine's energy ministry said Russian forces had carried out 79 attacks on energy and oil and gas infrastructure during the previous week. EU officials and the head of US European Command met Ukrainian officials in Kyiv to discuss security guarantees and postwar recovery. Civilian casualties and damage were also reported in Zaporizhzhia and Kherson. Claims by the parties to the conflict should be treated with caution where independent verification is not available.",
+      "whyItMatters": "Damage to power infrastructure threatens heating, electricity and essential services as winter approaches. Diplomatic discussions also underline the continuing search for security guarantees.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+        }
+      ],
+      "whatHappensNext": "Monitor further attacks, repairs to energy facilities and the outcome of discussions in Kyiv.",
+      "radiantWavesView": "The humanitarian and energy consequences remain significant. Reports from both sides require independent verification where possible."
+    },
     {
       "title": "Magnitude 7.4 earthquake strikes Alaska's Aleutian Islands; tsunami warning cancelled",
       "category": "World",
@@ -296,54 +386,77 @@
   ],
   "europeNews": [
     {
-      "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
+      "title": "France: Appeals court upholds Nicolas Sarkozy's five-year sentence; cassation appeal announced",
       "category": "Europe",
       "date": "2026-11-30",
-      "image": "assets/european-parliament.jpg",
-      "imageCaption": "Illustrative file photograph: French and European political institutions. Not a photograph of Nicolas Sarkozy.",
-      "summary": "France's Court of Appeal has sentenced former president Nicolas Sarkozy to five years in prison for criminal conspiracy in the Libya campaign-financing case. His lawyer says he will appeal to the Court of Cassation. No immediate detention order was issued.",
-      "content": "The Paris Court of Appeal on Monday, 30 November 2026, upheld Nicolas Sarkozy's conviction for 'association de malfaiteurs' in the case concerning alleged Libyan financing of his 2007 presidential campaign, sentencing the former French president to five years in prison. His lawyer, Christophe Ingrain, announced that the defence would immediately lodge an appeal to the Court of Cassation. The appeal concerns the legal correctness of the judgment; it is not a fresh trial of the facts. The court did not issue an immediate or deferred detention order, meaning Sarkozy was not taken into custody after the ruling. Sarkozy has consistently denied that Libyan money financed his campaign. French reporting says he was also acquitted on separate charges of passive corruption and illegal campaign financing in this appeal.",
-      "whyItMatters": "The ruling is a major development in French political and judicial history, involving a former head of state and a long-running investigation into alleged foreign financing of a presidential campaign.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nicolas_Sarkozy_%28cropped%29.jpg",
+      "imageCaption": "Archive portrait of Nicolas Sarkozy, Wikimedia Commons, CC BY-SA 2.5; not a photograph from today's hearing.",
+      "summary": "The Paris Court of Appeal upheld Sarkozy's five-year sentence for criminal conspiracy in the Libya campaign-financing case. He was acquitted of three other charges, including corruption and illegal campaign financing. His lawyer says he will appeal to the Court of Cassation; no detention order was issued.",
+      "content": "The Paris Court of Appeal on 30 November upheld former president Nicolas Sarkozy's conviction for association de malfaiteurs, or criminal conspiracy, linked to efforts to obtain Libyan financing for his 2007 presidential campaign. Reuters reports that the court also acquitted him of three other charges, including corruption and illegal campaign financing. Sarkozy was fined €100,000, barred from voting for five years and ordered with two co-defendants to repay Libya nearly €5 million. His lawyer announced an appeal to the Court of Cassation. The appeal suspends execution of the prison sentence while the top court reviews legal questions. Sarkozy denies wrongdoing.",
+      "whyItMatters": "The judgment concerns accountability, campaign finance and the limits of presidential immunity. It is important to distinguish the upheld conspiracy conviction from the charges on which he was acquitted.",
       "sources": [
         {
           "name": "Reuters",
           "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
         },
         {
-          "name": "LCP",
-          "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/0560104971826bbd05787f2cae492209"
         },
         {
-          "name": "Le Parisien",
-          "url": "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-pour-le-financement-libyen-de-sa-campagne-electorale-de-2007-30-11-2026-EOPUHCGSQ5FS5KGGGUHIIWFJFA.php"
-        },
-        {
-          "name": "Public Sénat",
-          "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel"
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html"
         }
       ],
-      "whatHappensNext": "The defence is expected to file its appeal to the Court of Cassation. The court will examine points of law, not conduct a new trial on the facts.",
-      "radiantWavesView": "The sentence must not be confused with immediate imprisonment: no detention order was issued after the appeal judgment. The cassation appeal and subsequent legal review remain the next steps."
+      "whatHappensNext": "The Court of Cassation will review points of law, not retry all the facts. The cassation appeal means the five-year sentence is not being served immediately.",
+      "radiantWavesView": "The court upheld the five-year sentence for criminal conspiracy but acquitted Sarkozy on other charges. No immediate detention order was issued; the legal appeal is now the next stage."
     },
     {
-      "title": "Spain's right-wing bloc secures provisional parliamentary majority",
+      "title": "Spain: Pedro Sánchez resigns as Socialist Party leader after election defeat",
       "category": "Europe",
       "date": "2026-11-30",
       "image": "assets/european-parliament.jpg",
-      "imageCaption": "Illustrative file photograph: European parliamentary politics.",
-      "summary": "Provisional results reported after 99.97% of ballots were counted give Spain's People's Party 132 seats and Vox 52, a combined 184 in the 350-seat Congress.",
-      "content": "Anadolu Agency reports that the combined total is above the 176 seats required for an absolute majority. The Socialist Party won 116 seats. The figures are provisional, and the next government will depend on negotiations between the parties and the formal parliamentary process.",
-      "whyItMatters": "The result could shift Spain's direction on migration, economic policy and its approach to European Union priorities.",
+      "imageCaption": "Illustrative file photograph of European parliamentary politics; not an image of the Spanish party meeting.",
+      "summary": "Pedro Sánchez has announced he is stepping down as secretary-general of Spain's Socialist Workers' Party after its defeat in the 29 November general election. He remains caretaker prime minister while government formation proceeds.",
+      "content": "Spain's caretaker Prime Minister Pedro Sánchez announced that he would resign as secretary-general of the Socialist Workers' Party and would not take up his parliamentary seat after the party's election defeat. The Socialists won 116 seats. The conservative People's Party and Vox together secured 184 seats in the 350-member Congress, creating a path to a right-led government if negotiations succeed. Sánchez will remain caretaker prime minister until a new government is formed. A caretaker committee is expected to lead the PSOE during the transition.",
+      "whyItMatters": "The leadership change marks a major shift in Spanish politics after eight years of Socialist-led government. Negotiations between the PP and Vox will be closely watched across Europe.",
       "sources": [
         {
-          "name": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/europe/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-of-sanchez-era-final-provisional-results/4142411"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/spains-sanchez-quits-socialist-partys-leader-after-electoral-defeat-el-pais-2026-11-30/"
+        },
+        {
+          "name": "EL PAÍS",
+          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html"
         }
       ],
-      "whatHappensNext": "Follow the official confirmation of results and negotiations over government formation."
+      "whatHappensNext": "The parties must negotiate government formation and complete the parliamentary investiture process. Sánchez remains caretaker prime minister in the meantime.",
+      "radiantWavesView": "Sánchez has resigned as party leader, not immediately as caretaker prime minister. A new government has yet to take office."
     }
   ],
   "africaNews": [
+    {
+      "title": "Gaza: Israel approves initial pilot for international stabilisation force",
+      "category": "Africa",
+      "date": "2026-11-30",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative file photograph of the Middle East; not a photograph of the proposed force.",
+      "summary": "Israel has approved an initial limited deployment of an international stabilisation force in Gaza. Morocco and Uganda are among countries reported to be contributing personnel, but no deployment date has been announced.",
+      "content": "The Associated Press reports that Israel says Morocco and Uganda would contribute troops to an international stabilisation force for Gaza under a US-backed ceasefire plan. CBS News reports that Israel approved an initial pilot deployment, but details including numbers, participating contingents and timing remain unclear. The proposed force is expected to play a role in stabilisation, with Israel identifying disarming Hamas as the pilot's central mission. Disputes over disarmament, reconstruction, aid and Israeli troop withdrawal continue to complicate implementation.",
+      "whyItMatters": "The deployment could become an important test of the ceasefire and post-war arrangements, but its mandate, composition, timing and acceptance by Palestinian stakeholders remain crucial.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-deal-initial-pilot-international-peacekeeping-force/"
+        }
+      ],
+      "whatHappensNext": "Watch for an announced deployment date, force mandate and details of how humanitarian access and civilian protection will be handled.",
+      "radiantWavesView": "The approval is an initial step, not confirmation that the force has deployed or that a comprehensive political settlement has been reached."
+    },
     {
       "title": "ECOWAS faces renewed pressure over Guinea-Bissau's extended transition",
       "category": "Africa",
@@ -385,6 +498,32 @@
     }
   ],
   "nigeriaNews": [
+    {
+      "title": "Kaduna court adjourns El-Rufai's ICPC trial to February 2027",
+      "category": "Nigeria",
+      "date": "2026-11-30",
+      "image": "assets/leaders/el-rufai.jpg",
+      "imageCaption": "File photograph of former Kaduna State Governor Nasir El-Rufai.",
+      "summary": "The Kaduna State High Court adjourned the former governor's alleged financial misconduct trial to 22 and 23 February 2027 after the defence said it could not access electronic evidence needed for cross-examination.",
+      "content": "Former Kaduna State Governor Nasir El-Rufai appeared at the Kaduna State High Court as his trial on a nine-count charge brought by the ICPC continued. The court adjourned the case to 22 and 23 February 2027 after the defence requested replacement flash drives, saying it could not access the electronic material containing the forensic evidence. The prosecution case includes allegations of fraud, abuse of office and money laundering relating to his time in office. These are allegations before the court, not findings of guilt. The judge had earlier allowed a forensic investigator's testimony to continue after overruling a defence objection.",
+      "whyItMatters": "The adjournment highlights the importance of timely disclosure of evidence and a fair opportunity for the defence to examine material relied on by prosecutors.",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria",
+          "url": "https://guardian.ng/breakingnews/court-adjourns-el-rufais-corruption-trial-to-february-2027/"
+        },
+        {
+          "name": "The Punch",
+          "url": "https://punchng.com/court-adjourns-el-rufais-corruption-trial-to-2027/"
+        },
+        {
+          "name": "Channels Television",
+          "url": "https://www.channelstv.com/2026/11/30/el-rufai-returns-to-kaduna-court-as-corruption-trial-resumes/"
+        }
+      ],
+      "whatHappensNext": "Proceedings are scheduled to resume on 22 and 23 February 2027.",
+      "radiantWavesView": "The case remains before the court. El-Rufai is facing charges and has not been convicted in this proceeding."
+    },
     {
       "title": "Lagos police rescue 165 job seekers from suspected fake recruitment camps",
       "category": "Nigeria",
@@ -475,21 +614,26 @@
   ],
   "businessNews": [
     {
-      "title": "Nigeria Revenue Service collects ₦38.87tn, reaches 95.5% of annual target",
+      "title": "Nigeria Revenue Service reports ₦38.87tn collected by 25 November",
       "category": "Business",
       "date": "2026-11-30",
       "image": "assets/global-markets.jpg",
       "imageCaption": "Illustrative file photograph: economic and financial activity.",
-      "summary": "The Nigeria Revenue Service says it collected ₦38.87 trillion between January and 25 November, equivalent to 95.5% of its ₦40.71 trillion full-year target.",
-      "content": "Punch reports that NRS chairman Zacch Adedeji disclosed the figures at an engagement in Lagos. Non-oil tax revenue accounted for ₦21.34 trillion, or 54.89% of the total. The agency said it remained confident of meeting or exceeding its target before the end of the year.",
-      "whyItMatters": "Revenue performance affects the government's capacity to fund public services, infrastructure and debt obligations.",
+      "summary": "The NRS says it collected ₦38.87 trillion between January and 25 November, reaching 95.5% of its ₦40.71 trillion full-year target.",
+      "content": "The Nigeria Revenue Service says collections reached ₦38.87 trillion by 25 November 2026, equal to 95.5% of its ₦40.71 trillion annual target. The Cable reports that non-oil tax revenue contributed ₦21.34 trillion, while oil tax revenue contributed ₦7.08 trillion and non-tax revenue ₦10.45 trillion. The agency says it remains confident of meeting or exceeding its target by year-end.",
+      "whyItMatters": "Revenue collection is important, but the public impact depends on transparency, spending quality, service delivery and the distribution of the tax burden.",
       "sources": [
         {
-          "name": "The Punch",
-          "url": "https://punchng.com/nrs-collects-n38-87tn-hits-95-5-of-2026-revenue-target/"
+          "name": "The Cable",
+          "url": "https://www.thecable.ng/95-of-2026-target-nrs-collects-n38-87trn-revenue-in-11-months/"
+        },
+        {
+          "name": "Nairametrics",
+          "url": "https://nairametrics.com/2026/11/30/nrs-collects-n38-87-trillion-in-11-months-hits-95-5-of-2026-target/"
         }
       ],
-      "whatHappensNext": "The year-end collection figures will show whether the service meets its full-year target."
+      "whatHappensNext": "The final December figures will show whether the NRS reaches or exceeds its annual target.",
+      "radiantWavesView": "The collection figure is an official agency-reported total; it should not be confused with proof that households have experienced improved living conditions."
     },
     {
       "title": "Oil edges higher but remains on course for first monthly loss since June",
@@ -535,82 +679,134 @@
   ],
   "editorial": [
     {
-      "title": "Editorial: Protect job seekers from fake recruitment traps",
+      "title": "Editorial: Accountability must include due process",
       "category": "Editorial",
       "date": "2026-11-30",
-      "image": "assets/africa.jpeg",
-      "imageCaption": "Illustrative file photograph: public safety.",
-      "summary": "The rescue of 165 job seekers in Lagos is a reminder that employment desperation can be exploited by criminal networks.",
-      "content": "Recruitment must be transparent. Applicants should be able to verify employers, job locations and written offers, while authorities investigate alleged trafficking and extortion networks and support those rescued.",
-      "whyItMatters": "Public safety, decent work and access to reliable information are connected.",
+      "image": "assets/leaders/el-rufai.jpg",
+      "imageCaption": "File photograph: Nasir El-Rufai; the case remains before the court.",
+      "summary": "The day's legal developments in France and Nigeria underline two principles: public office does not place anyone above the law, and every defendant is entitled to due process.",
+      "content": "Sarkozy's appeal judgment and the continuing ICPC proceedings involving Nasir El-Rufai are different legal situations. In France, an appeal court has upheld a criminal-conspiracy conviction while acquitting Sarkozy of other charges; a cassation appeal is expected. In Nigeria, El-Rufai's charges remain before the court and proceedings have been adjourned. Responsible reporting must not blur a conviction with an allegation, or confuse an appeal with an acquittal.",
+      "whyItMatters": "Public confidence depends on independent courts, transparent proceedings, fair access to evidence and accurate reporting.",
       "sources": [
         {
-          "name": "The Nation",
-          "url": "https://thenationonlineng.net/police-nab-three-free-165-lured-with-fake-jobs-in-lagos/"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/0560104971826bbd05787f2cae492209"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html"
+        },
+        {
+          "name": "The Guardian Nigeria",
+          "url": "https://guardian.ng/breakingnews/court-adjourns-el-rufais-corruption-trial-to-february-2027/"
+        },
+        {
+          "name": "The Punch",
+          "url": "https://punchng.com/court-adjourns-el-rufais-corruption-trial-to-2027/"
+        },
+        {
+          "name": "Channels Television",
+          "url": "https://www.channelstv.com/2026/11/30/el-rufai-returns-to-kaduna-court-as-corruption-trial-resumes/"
         }
       ],
-      "whatHappensNext": "Follow the police investigation and the support provided to rescued people."
+      "whatHappensNext": "Follow the legal process in both countries and report subsequent decisions accurately.",
+      "radiantWavesView": "Accountability and due process are complementary, not competing, principles."
     }
   ],
   "analysis": [
     {
-      "title": "Analysis: What Nigeria's revenue performance says — and what it does not",
+      "title": "Analysis: What the day's court developments tell us about accountability",
       "category": "Analysis",
       "date": "2026-11-30",
-      "image": "assets/global-markets.jpg",
-      "imageCaption": "Illustrative file photograph: public finance.",
-      "summary": "The Nigeria Revenue Service says it has reached 95.5% of its annual revenue target, but the headline figure alone does not show how public funds are spent or how tax burdens are distributed.",
-      "content": "The reported ₦38.87 trillion collection by 25 November is significant against the ₦40.71 trillion target. The next questions concern the composition of revenue, compliance, transparency and the effect of taxation on businesses and households.",
-      "whyItMatters": "Revenue mobilisation matters most when it supports effective public services and sustainable public finances.",
+      "image": "assets/leaders/el-rufai.jpg",
+      "imageCaption": "File photograph: legal proceedings involving a former public office holder.",
+      "summary": "The Sarkozy judgment and El-Rufai adjournment show why legal reporting must distinguish convictions, acquittals, allegations and procedural decisions.",
+      "content": "In France, the appeal court upheld Sarkozy's conspiracy conviction but acquitted him of three other charges; a cassation appeal will test legal questions. In Kaduna, the El-Rufai case remains at trial stage and was adjourned after a dispute over access to electronic evidence. The two cases cannot be equated, but both underline the need for clear judicial records, fair procedures and accountability under law.",
+      "whyItMatters": "A headline alone can mislead readers if it leaves out the precise charge, procedural stage or next legal step.",
       "sources": [
         {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/0560104971826bbd05787f2cae492209"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html"
+        },
+        {
+          "name": "The Guardian Nigeria",
+          "url": "https://guardian.ng/breakingnews/court-adjourns-el-rufais-corruption-trial-to-february-2027/"
+        },
+        {
           "name": "The Punch",
-          "url": "https://punchng.com/nrs-collects-n38-87tn-hits-95-5-of-2026-revenue-target/"
+          "url": "https://punchng.com/court-adjourns-el-rufais-corruption-trial-to-2027/"
+        },
+        {
+          "name": "Channels Television",
+          "url": "https://www.channelstv.com/2026/11/30/el-rufai-returns-to-kaduna-court-as-corruption-trial-resumes/"
         }
       ],
-      "whatHappensNext": "Watch for the final 2026 collection figures and budget execution data."
+      "whatHappensNext": "Watch the Court of Cassation process in France and the rescheduled Kaduna proceedings in February.",
+      "radiantWavesView": "Our newsroom will separate established court findings from claims still being tested."
     }
   ],
   "factCheck": [
     {
-      "title": "Fact Check: Did INEC announce winners of its mock poll?",
+      "title": "Fact Check: Has El-Rufai been convicted in the Kaduna ICPC case?",
       "category": "Fact Check",
       "date": "2026-11-30",
-      "image": "assets/news/inec-voter-registration.jpg",
-      "imageCaption": "File image: election administration.",
-      "summary": "Verdict: No official winners were announced in the mock exercise. INEC says the purported online results are false and that dummy names were used.",
-      "content": "The mock accreditation and election exercise was intended to test systems and logistics, not to produce a contest between real candidates or political parties.",
-      "whyItMatters": "Election misinformation can damage public trust and distort public debate.",
+      "image": "assets/leaders/el-rufai.jpg",
+      "imageCaption": "File photograph: Nasir El-Rufai.",
+      "summary": "Verdict: No. The ICPC case remains ongoing. The Kaduna State High Court adjourned proceedings to 22 and 23 February 2027.",
+      "content": "Reports from The Guardian Nigeria and The Punch say the case was adjourned after the defence requested accessible electronic evidence. El-Rufai faces a nine-count charge, but the charges remain allegations before the court. The adjournment is not a conviction or an acquittal.",
+      "whyItMatters": "Accurate language protects public understanding and the presumption of innocence.",
       "sources": [
         {
-          "name": "Naija News",
-          "url": "https://www.naijanews.com/2026/11/30/nigerian-newspaper-headlines-30th-november-2026/"
+          "name": "The Guardian Nigeria",
+          "url": "https://guardian.ng/breakingnews/court-adjourns-el-rufais-corruption-trial-to-february-2027/"
         },
         {
-          "name": "NewsBreak Nigeria",
-          "url": "https://newsbreaknigeria.com/roundup/2026-11-30-morning"
+          "name": "The Punch",
+          "url": "https://punchng.com/court-adjourns-el-rufais-corruption-trial-to-2027/"
+        },
+        {
+          "name": "Channels Television",
+          "url": "https://www.channelstv.com/2026/11/30/el-rufai-returns-to-kaduna-court-as-corruption-trial-resumes/"
         }
       ],
-      "whatHappensNext": "Check INEC's own statements before sharing claims about the exercise."
+      "whatHappensNext": "Check the court's next proceedings and any subsequent rulings.",
+      "radiantWavesView": "Do not describe El-Rufai as convicted in this case."
     }
   ],
   "beyondStatement": [
     {
-      "title": "Beyond the Statement: What happens to the 165 people rescued in Ikorodu?",
+      "title": "Beyond the Statement: What must follow a Gaza stabilisation-force announcement?",
       "category": "Beyond the Statement",
       "date": "2026-11-30",
-      "image": "assets/africa.jpeg",
-      "imageCaption": "Illustrative file photograph: community safety.",
-      "summary": "The rescue operation is an important first step. The public-interest questions now include safe accommodation, medical and psychosocial support, family tracing and a thorough investigation.",
-      "content": "Police reports say 165 job seekers were rescued from four camps. Authorities should explain how survivors are being protected and how alleged perpetrators will be brought before the courts.",
-      "whyItMatters": "Rescue must be followed by protection, support and accountability.",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative file photograph of the Middle East.",
+      "summary": "Israel's approval of an initial pilot is only an announcement. The unresolved questions concern mandate, deployment, civilian protection, aid access and political consent.",
+      "content": "The AP and CBS report that Israel approved an initial limited deployment of an international force, with Morocco and Uganda among countries reported as contributors. No deployment date has been announced. The proposed mission's mandate and the wider ceasefire arrangements remain contested.",
+      "whyItMatters": "A force announcement does not itself deliver security, reconstruction or a political settlement for Gaza's residents.",
       "sources": [
         {
-          "name": "TVC News",
-          "url": "https://www.tvcnews.tv/lagos-police-rescue-165-job-seekers-from-fake-recruitment-syndicate-arrest-three-suspects/"
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-deal-initial-pilot-international-peacekeeping-force/"
         }
       ],
-      "whatHappensNext": "Follow official updates on survivor support and the criminal investigation."
+      "whatHappensNext": "Seek clarity on troop contributions, command arrangements, humanitarian access and the political framework.",
+      "radiantWavesView": "The measure should be judged by its implementation and its impact on civilians, not by the announcement alone."
     }
   ],
   "electionWatch": [
@@ -661,7 +857,7 @@
   ],
   "leadersWatch": {
     "title": "Leaders Watch: Beyond the Headlines",
-    "description": "Monitoring key leaders. Updates are attributed to reporting; where no separate new statement has been verified, this is stated clearly.",
+    "description": "Evening monitoring of key leaders and public figures. Updates are attributed; where no separate new development has been verified, this is stated.",
     "leaders": [
       {
         "name": "Bola Tinubu",
@@ -788,16 +984,37 @@
         "role": "Former Governor of Kaduna State",
         "country": "Nigeria",
         "image": "assets/leaders/el-rufai.jpg",
-        "headline": "No new verified update",
-        "update": "No new independently verified development concerning El-Rufai is included in this midday bulletin."
+        "headline": "ICPC trial adjourned to February 2027",
+        "update": "The Kaduna State High Court adjourned the nine-count ICPC case to 22 and 23 February 2027 after the defence requested accessible electronic evidence. The allegations remain before the court; El-Rufai has not been convicted in this proceeding.",
+        "url": "https://guardian.ng/breakingnews/court-adjourns-el-rufais-corruption-trial-to-february-2027/"
       }
     ]
   },
   "breakingHistory": [
     {
-      "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
+      "title": "France: Sarkozy's five-year conspiracy sentence upheld on appeal",
       "date": "2026-11-30",
-      "summary": "The Paris Court of Appeal upheld his conviction for association de malfaiteurs in the Libya campaign-financing case. No immediate detention order was issued."
+      "summary": "The appeal court upheld the criminal-conspiracy conviction, acquitted Sarkozy of three other charges and issued no immediate detention order. A cassation appeal is planned."
+    },
+    {
+      "title": "Kaduna court adjourns El-Rufai's ICPC trial",
+      "date": "2026-11-30",
+      "summary": "The case was adjourned to 22 and 23 February 2027 after the defence requested accessible electronic evidence."
+    },
+    {
+      "title": "Pedro Sánchez resigns as Socialist Party leader",
+      "date": "2026-11-30",
+      "summary": "Sánchez stepped down after the PSOE's election defeat but remains caretaker prime minister pending formation of a new government."
+    },
+    {
+      "title": "Ukraine reports fresh strikes on energy infrastructure",
+      "date": "2026-11-30",
+      "summary": "Ukrainian authorities report damage in six regions as EU and US officials hold talks in Kyiv."
+    },
+    {
+      "title": "Israel approves initial Gaza stabilisation-force pilot",
+      "date": "2026-11-30",
+      "summary": "An initial limited deployment has been approved, but no start date has been announced."
     },
     {
       "title": "Lagos police rescue 165 job seekers from suspected fake recruitment camps",
@@ -847,6 +1064,11 @@
   ],
   "archives": [
     {
+      "title": "Monday 30 November 2026 – Evening Global Edition",
+      "date": "2026-11-30",
+      "description": "Evening edition: Sarkozy appeal judgment, El-Rufai court adjournment, Sánchez resignation, Ukraine energy strikes, Gaza stabilisation-force announcement, Nigeria revenue and analysis."
+    },
+    {
       "title": "Monday 30 November 2026 – Midday Global Edition",
       "date": "2026-11-30",
       "description": "Midday edition: Lagos rescue operation, INEC mock poll clarification, opposition summit, revenue performance, Spain election and global affairs."
@@ -862,37 +1084,33 @@
       "description": "Previous night edition: Nigeria politics, global developments, Africa, Asia, election scrutiny and analysis."
     }
   ],
-  "bigQuestion": "How can Nigeria protect job seekers from recruitment scams while strengthening public trust in election institutions and government accountability?",
-  "thoughtForToday": "A headline attracts attention; verified facts, public accountability and meaningful follow-through build trust.",
+  "bigQuestion": "How can governments ensure that political accountability is matched by fair trials, transparent evidence and public trust in the justice system?",
+  "thoughtForToday": "Accountability is strongest when the facts are clear, the process is fair and the law applies equally.",
   "footerSlogan": "Connecting You Deeper to the World's Most Important Stories",
   "publicInterestFeature": {
-    "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
-    "category": "Europe",
+    "title": "Kaduna court adjourns El-Rufai's ICPC trial to February 2027",
+    "category": "Nigeria",
     "date": "2026-11-30",
-    "image": "assets/european-parliament.jpg",
-    "imageCaption": "Illustrative file photograph: French and European political institutions. Not a photograph of Nicolas Sarkozy.",
-    "summary": "France's Court of Appeal has sentenced former president Nicolas Sarkozy to five years in prison for criminal conspiracy in the Libya campaign-financing case. His lawyer says he will appeal to the Court of Cassation. No immediate detention order was issued.",
-    "content": "The Paris Court of Appeal on Monday, 30 November 2026, upheld Nicolas Sarkozy's conviction for 'association de malfaiteurs' in the case concerning alleged Libyan financing of his 2007 presidential campaign, sentencing the former French president to five years in prison. His lawyer, Christophe Ingrain, announced that the defence would immediately lodge an appeal to the Court of Cassation. The appeal concerns the legal correctness of the judgment; it is not a fresh trial of the facts. The court did not issue an immediate or deferred detention order, meaning Sarkozy was not taken into custody after the ruling. Sarkozy has consistently denied that Libyan money financed his campaign. French reporting says he was also acquitted on separate charges of passive corruption and illegal campaign financing in this appeal.",
-    "whyItMatters": "The ruling is a major development in French political and judicial history, involving a former head of state and a long-running investigation into alleged foreign financing of a presidential campaign.",
+    "image": "assets/leaders/el-rufai.jpg",
+    "imageCaption": "File photograph of former Kaduna State Governor Nasir El-Rufai.",
+    "summary": "The Kaduna State High Court adjourned the former governor's alleged financial misconduct trial to 22 and 23 February 2027 after the defence said it could not access electronic evidence needed for cross-examination.",
+    "content": "Former Kaduna State Governor Nasir El-Rufai appeared at the Kaduna State High Court as his trial on a nine-count charge brought by the ICPC continued. The court adjourned the case to 22 and 23 February 2027 after the defence requested replacement flash drives, saying it could not access the electronic material containing the forensic evidence. The prosecution case includes allegations of fraud, abuse of office and money laundering relating to his time in office. These are allegations before the court, not findings of guilt. The judge had earlier allowed a forensic investigator's testimony to continue after overruling a defence objection.",
+    "whyItMatters": "The adjournment highlights the importance of timely disclosure of evidence and a fair opportunity for the defence to examine material relied on by prosecutors.",
     "sources": [
       {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
+        "name": "The Guardian Nigeria",
+        "url": "https://guardian.ng/breakingnews/court-adjourns-el-rufais-corruption-trial-to-february-2027/"
       },
       {
-        "name": "LCP",
-        "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+        "name": "The Punch",
+        "url": "https://punchng.com/court-adjourns-el-rufais-corruption-trial-to-2027/"
       },
       {
-        "name": "Le Parisien",
-        "url": "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-pour-le-financement-libyen-de-sa-campagne-electorale-de-2007-30-11-2026-EOPUHCGSQ5FS5KGGGUHIIWFJFA.php"
-      },
-      {
-        "name": "Public Sénat",
-        "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel"
+        "name": "Channels Television",
+        "url": "https://www.channelstv.com/2026/11/30/el-rufai-returns-to-kaduna-court-as-corruption-trial-resumes/"
       }
     ],
-    "whatHappensNext": "The defence is expected to file its appeal to the Court of Cassation. The court will examine points of law, not conduct a new trial on the facts.",
-    "radiantWavesView": "The sentence must not be confused with immediate imprisonment: no detention order was issued after the appeal judgment. The cassation appeal and subsequent legal review remain the next steps."
+    "whatHappensNext": "Proceedings are scheduled to resume on 22 and 23 February 2027.",
+    "radiantWavesView": "The case remains before the court. El-Rufai is facing charges and has not been convicted in this proceeding."
   }
 }

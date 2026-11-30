@@ -1,13 +1,13 @@
 {
-  "edition": "Midday News Bulletin",
+  "edition": "Breaking News Update",
   "date": "Monday, 30 November 2026",
-  "editionTime": "Midday Edition",
+  "editionTime": "Breaking Update",
   "hero": {
-    "title": "Monday Midday Global News",
-    "description": "Your midday briefing from Nigeria, Africa and around the world — verified developments, context and public-interest reporting.",
-    "marquee": "165 job seekers rescued in Lagos • INEC rejects fake mock results • NRS reaches 95.5% target • Spain election result • Alaska earthquake • Oil market update • Abuja opposition summit"
+    "title": "BREAKING NEWS: Sarkozy sentenced in France",
+    "description": "The Paris Court of Appeal sentences former French president Nicolas Sarkozy to five years in prison in the Libya campaign-financing case; his defence announces an appeal to the Court of Cassation.",
+    "marquee": "BREAKING – FRANCE: Sarkozy sentenced to five years on appeal • Cassation appeal announced • No immediate detention order"
   },
-  "morningSummary": "Good afternoon. Police in Lagos say 165 job seekers have been rescued from suspected fake recruitment camps in Ikorodu, with three suspects arrested. The Nigeria Revenue Service reports collecting ₦38.87 trillion by 25 November, reaching 95.5% of its annual target. INEC continues to warn against fake mock-election results, while opposition leaders remain under pressure to explain how they will agree on a credible 2027 strategy. Internationally, Spain's provisional election results give the right-wing PP and Vox bloc a parliamentary majority; a magnitude 7.4 earthquake struck Alaska's Aleutian Islands, but the tsunami warning was cancelled. Oil prices rose modestly on Monday but remained on course for a monthly decline. Diplomatic discussions involving Donald Trump, European leaders and Ukraine are also in focus ahead of a planned US-Russia meeting.",
+  "morningSummary": "Good afternoon. Police in Lagos say 165 job seekers have been rescued from suspected fake recruitment camps in Ikorodu, with three suspects arrested. The Nigeria Revenue Service reports collecting ₦38.87 trillion by 25 November, reaching 95.5% of its annual target. INEC continues to warn against fake mock-election results, while opposition leaders remain under pressure to explain how they will agree on a credible 2027 strategy. Internationally, Spain's provisional election results give the right-wing PP and Vox bloc a parliamentary majority; a magnitude 7.4 earthquake struck Alaska's Aleutian Islands, but the tsunami warning was cancelled. Oil prices rose modestly on Monday but remained on course for a monthly decline. Diplomatic discussions involving Donald Trump, European leaders and Ukraine are also in focus ahead of a planned US-Russia meeting. BREAKING UPDATE: France's Court of Appeal has sentenced former president Nicolas Sarkozy to five years in prison for association de malfaiteurs in the Libya campaign-financing case. His lawyer announced an appeal to the Court of Cassation. No immediate detention order was issued.",
   "editorialNote": "This midday edition reflects reporting available on Monday, 30 November 2026. Police allegations remain subject to investigation and due process; election figures are identified as provisional where applicable; official statements and reported claims are attributed to their sources. Illustrative and file photographs are labelled. RadiantWaves will update developing stories as further verified information becomes available.",
   "featured": {
     "title": "Lagos police rescue 165 job seekers from suspected fake recruitment camps",
@@ -32,6 +32,7 @@
     "radiantWavesView": "Job seekers should confirm vacancies directly with employers and avoid recruiters who demand unusual payments or restrict their freedom."
   },
   "breaking": [
+    "BREAKING – FRANCE: Former president Nicolas Sarkozy sentenced to five years in prison on appeal in Libya campaign-financing case; defence announces appeal to the Court of Cassation. No immediate detention order was issued.",
     "Lagos: Police say 165 job seekers have been rescued from suspected fake recruitment camps in Ikorodu; three suspects arrested.",
     "INEC: Commission rejects purported mock-election results circulating online, saying the exercise used dummy names.",
     "Abuja: Opposition summit discussions continue; no consensus candidate has been confirmed in reports reviewed.",
@@ -41,6 +42,36 @@
     "Oil: Brent and WTI edge higher but remain on track for monthly losses, Reuters reports."
   ],
   "topStories": [
+    {
+      "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
+      "category": "Europe",
+      "date": "2026-11-30",
+      "image": "assets/european-parliament.jpg",
+      "imageCaption": "Illustrative file photograph: French and European political institutions. Not a photograph of Nicolas Sarkozy.",
+      "summary": "France's Court of Appeal has sentenced former president Nicolas Sarkozy to five years in prison for criminal conspiracy in the Libya campaign-financing case. His lawyer says he will appeal to the Court of Cassation. No immediate detention order was issued.",
+      "content": "The Paris Court of Appeal on Monday, 30 November 2026, upheld Nicolas Sarkozy's conviction for 'association de malfaiteurs' in the case concerning alleged Libyan financing of his 2007 presidential campaign, sentencing the former French president to five years in prison. His lawyer, Christophe Ingrain, announced that the defence would immediately lodge an appeal to the Court of Cassation. The appeal concerns the legal correctness of the judgment; it is not a fresh trial of the facts. The court did not issue an immediate or deferred detention order, meaning Sarkozy was not taken into custody after the ruling. Sarkozy has consistently denied that Libyan money financed his campaign. French reporting says he was also acquitted on separate charges of passive corruption and illegal campaign financing in this appeal.",
+      "whyItMatters": "The ruling is a major development in French political and judicial history, involving a former head of state and a long-running investigation into alleged foreign financing of a presidential campaign.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
+        },
+        {
+          "name": "LCP",
+          "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+        },
+        {
+          "name": "Le Parisien",
+          "url": "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-pour-le-financement-libyen-de-sa-campagne-electorale-de-2007-30-11-2026-EOPUHCGSQ5FS5KGGGUHIIWFJFA.php"
+        },
+        {
+          "name": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel"
+        }
+      ],
+      "whatHappensNext": "The defence is expected to file its appeal to the Court of Cassation. The court will examine points of law, not conduct a new trial on the facts.",
+      "radiantWavesView": "The sentence must not be confused with immediate imprisonment: no detention order was issued after the appeal judgment. The cassation appeal and subsequent legal review remain the next steps."
+    },
     {
       "title": "Lagos police rescue 165 job seekers from suspected fake recruitment camps",
       "category": "Nigeria",
@@ -262,6 +293,36 @@
     }
   ],
   "europeNews": [
+    {
+      "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
+      "category": "Europe",
+      "date": "2026-11-30",
+      "image": "assets/european-parliament.jpg",
+      "imageCaption": "Illustrative file photograph: French and European political institutions. Not a photograph of Nicolas Sarkozy.",
+      "summary": "France's Court of Appeal has sentenced former president Nicolas Sarkozy to five years in prison for criminal conspiracy in the Libya campaign-financing case. His lawyer says he will appeal to the Court of Cassation. No immediate detention order was issued.",
+      "content": "The Paris Court of Appeal on Monday, 30 November 2026, upheld Nicolas Sarkozy's conviction for 'association de malfaiteurs' in the case concerning alleged Libyan financing of his 2007 presidential campaign, sentencing the former French president to five years in prison. His lawyer, Christophe Ingrain, announced that the defence would immediately lodge an appeal to the Court of Cassation. The appeal concerns the legal correctness of the judgment; it is not a fresh trial of the facts. The court did not issue an immediate or deferred detention order, meaning Sarkozy was not taken into custody after the ruling. Sarkozy has consistently denied that Libyan money financed his campaign. French reporting says he was also acquitted on separate charges of passive corruption and illegal campaign financing in this appeal.",
+      "whyItMatters": "The ruling is a major development in French political and judicial history, involving a former head of state and a long-running investigation into alleged foreign financing of a presidential campaign.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
+        },
+        {
+          "name": "LCP",
+          "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+        },
+        {
+          "name": "Le Parisien",
+          "url": "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-pour-le-financement-libyen-de-sa-campagne-electorale-de-2007-30-11-2026-EOPUHCGSQ5FS5KGGGUHIIWFJFA.php"
+        },
+        {
+          "name": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel"
+        }
+      ],
+      "whatHappensNext": "The defence is expected to file its appeal to the Court of Cassation. The court will examine points of law, not conduct a new trial on the facts.",
+      "radiantWavesView": "The sentence must not be confused with immediate imprisonment: no detention order was issued after the appeal judgment. The cassation appeal and subsequent legal review remain the next steps."
+    },
     {
       "title": "Spain's right-wing bloc secures provisional parliamentary majority",
       "category": "Europe",
@@ -732,6 +793,11 @@
   },
   "breakingHistory": [
     {
+      "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
+      "date": "2026-11-30",
+      "summary": "The Paris Court of Appeal upheld his conviction for association de malfaiteurs in the Libya campaign-financing case. No immediate detention order was issued."
+    },
+    {
       "title": "Lagos police rescue 165 job seekers from suspected fake recruitment camps",
       "date": "2026-11-30",
       "summary": "Police say 165 people were rescued in Ikorodu and three suspects arrested."
@@ -798,20 +864,33 @@
   "thoughtForToday": "A headline attracts attention; verified facts, public accountability and meaningful follow-through build trust.",
   "footerSlogan": "Connecting You Deeper to the World's Most Important Stories",
   "publicInterestFeature": {
-    "title": "Beyond the Statement: What happens to the 165 people rescued in Ikorodu?",
-    "category": "Beyond the Statement",
+    "title": "BREAKING: Nicolas Sarkozy sentenced to five years in prison on appeal; announces cassation appeal",
+    "category": "Europe",
     "date": "2026-11-30",
-    "image": "assets/africa.jpeg",
-    "imageCaption": "Illustrative file photograph: community safety.",
-    "summary": "The rescue operation is an important first step. The public-interest questions now include safe accommodation, medical and psychosocial support, family tracing and a thorough investigation.",
-    "content": "Police reports say 165 job seekers were rescued from four camps. Authorities should explain how survivors are being protected and how alleged perpetrators will be brought before the courts.",
-    "whyItMatters": "Rescue must be followed by protection, support and accountability.",
+    "image": "assets/european-parliament.jpg",
+    "imageCaption": "Illustrative file photograph: French and European political institutions. Not a photograph of Nicolas Sarkozy.",
+    "summary": "France's Court of Appeal has sentenced former president Nicolas Sarkozy to five years in prison for criminal conspiracy in the Libya campaign-financing case. His lawyer says he will appeal to the Court of Cassation. No immediate detention order was issued.",
+    "content": "The Paris Court of Appeal on Monday, 30 November 2026, upheld Nicolas Sarkozy's conviction for 'association de malfaiteurs' in the case concerning alleged Libyan financing of his 2007 presidential campaign, sentencing the former French president to five years in prison. His lawyer, Christophe Ingrain, announced that the defence would immediately lodge an appeal to the Court of Cassation. The appeal concerns the legal correctness of the judgment; it is not a fresh trial of the facts. The court did not issue an immediate or deferred detention order, meaning Sarkozy was not taken into custody after the ruling. Sarkozy has consistently denied that Libyan money financed his campaign. French reporting says he was also acquitted on separate charges of passive corruption and illegal campaign financing in this appeal.",
+    "whyItMatters": "The ruling is a major development in French political and judicial history, involving a former head of state and a long-running investigation into alleged foreign financing of a presidential campaign.",
     "sources": [
       {
-        "name": "TVC News",
-        "url": "https://www.tvcnews.tv/lagos-police-rescue-165-job-seekers-from-fake-recruitment-syndicate-arrest-three-suspects/"
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/"
+      },
+      {
+        "name": "LCP",
+        "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+      },
+      {
+        "name": "Le Parisien",
+        "url": "https://www.leparisien.fr/faits-divers/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-pour-le-financement-libyen-de-sa-campagne-electorale-de-2007-30-11-2026-EOPUHCGSQ5FS5KGGGUHIIWFJFA.php"
+      },
+      {
+        "name": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel"
       }
     ],
-    "whatHappensNext": "Follow official updates on survivor support and the criminal investigation."
+    "whatHappensNext": "The defence is expected to file its appeal to the Court of Cassation. The court will examine points of law, not conduct a new trial on the facts.",
+    "radiantWavesView": "The sentence must not be confused with immediate imprisonment: no detention order was issued after the appeal judgment. The cassation appeal and subsequent legal review remain the next steps."
   }
 }

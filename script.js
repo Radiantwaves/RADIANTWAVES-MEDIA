@@ -322,23 +322,7 @@ function renderSources(item) {
             "Source"
         );
 
-        const url = safeUrl(
-            getFirstValue(source, ["url", "link"], "")
-        );
-
-        if (!url) {
-            return `<li>${escapeHTML(name)}</li>`;
-        }
-
-        return `
-            <li>
-                <a href="${escapeHTML(url)}"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    ${escapeHTML(name)}
-                </a>
-            </li>
-        `;
+        return `<li>${escapeHTML(name)}</li>`;
     }).join("");
 
     return `
@@ -413,9 +397,8 @@ function renderNewsCard(item, options = {}) {
         ""
     );
 
-    const sourceUrl = safeUrl(
-        getFirstValue(item, ["url", "link", "sourceUrl"], "")
-    );
+    // External source links are intentionally not displayed to readers.
+    const sourceUrl = "";
 
     const whyItMatters = getFirstValue(
         item,
@@ -1041,9 +1024,7 @@ function renderLeaders(data) {
             getFirstValue(leader, ["image", "photo"], "")
         );
 
-        const source = safeUrl(
-            getFirstValue(leader, ["url", "sourceUrl"], "")
-        );
+        // Source records are retained internally; no outbound source link is shown.
 
         return `
             <article class="leader-card">

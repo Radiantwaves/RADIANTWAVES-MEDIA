@@ -89,12 +89,17 @@ function safeImage(value) {
 
     if (!image) return "";
 
+    // Resolve local image files from the website root, not the current page path.
+    // This prevents broken images when visitors open nested pages or routes.
     if (
         image.startsWith("assets/") ||
         image.startsWith("./assets/") ||
-        image.startsWith("images/")
+        image.startsWith("images/") ||
+        image.startsWith("./images/") ||
+        image === "logo.png" ||
+        image.startsWith("./logo.png")
     ) {
-        return image;
+        return "/" + image.replace(/^\.\//, "");
     }
 
     return safeUrl(image);

@@ -1693,6 +1693,10 @@ function renderAll(data) {
     // issue cannot prevent the adverts from appearing.
     renderAdverts(data);
 
+    // Render opportunities immediately so they remain visible even if a later
+    // newsroom section encounters a rendering problem.
+    renderOpportunities(data);
+
     renderHero(data);
     renderBreaking(data);
     renderSummary(data);
@@ -1705,7 +1709,6 @@ function renderAll(data) {
     renderElectionWatch(data);
     renderHistory(data);
     renderArchives(data);
-    renderOpportunities(data);
     renderQuestionAndQuote(data);
 }
 

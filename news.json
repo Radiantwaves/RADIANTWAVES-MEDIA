@@ -4,10 +4,10 @@
   "editionTime": "Midday",
   "hero": {
     "title": "SATURDAY MIDDAY NEWS: Plateau attacks raise alarm; INEC opens ward-level PVC collection; reserves fall; Gambia votes",
-    "description": "RadiantWaves Media's Saturday midday global edition examines fresh security developments in Nigeria, the 2027 election process, the economy, energy infrastructure, The Gambia's presidential election and the war in Ukraine.",
-    "marquee": "PLATEAU: Deadly attacks reported; casualty figures remain unverified • INEC: PVC collection at wards 7–13 December • LABOUR: N70,000 allowance payment promised by 14 December • ECONOMY: Reserves down $1.04bn • POWER: Osogbo–Ikeja West line restored • GAMBIA: Presidential election underway"
+    "description": "RadiantWaves Media's Saturday midday global edition examines fresh security developments in Nigeria, the 2027 election process, the economy, energy infrastructure, The Gambia's presidential election and the war in Ukraine. This edition also includes United States labour-market developments and African technology innovation.",
+    "marquee": "PLATEAU: Deadly attacks reported; casualty figures remain unverified • INEC: PVC collection at wards 7–13 December • LABOUR: N70,000 allowance payment promised by 14 December • ECONOMY: Reserves down $1.04bn • POWER: Osogbo–Ikeja West line restored • GAMBIA: Presidential election underway • USA: Employers cut 6,000 jobs in November • TECHNOLOGY: Tech Revolution Africa 3.0 targets 6,500 attendees"
   },
-  "morningSummary": "Saturday's midday edition leads with fresh reports of deadly attacks in Plateau State. Residents and community representatives report deaths, burnt homes and displacement, but police had not confirmed a casualty figure in reports reviewed. INEC has announced ward-level PVC collection nationwide from 7 to 13 December. A Kaduna court has ordered INEC to remove ADC governorship aspirant Isa Ashiru from its candidate list. Atiku has proposed a $10 billion revolving fund for productive sectors if elected. Nigeria's external reserves fell by about $1.04 billion between 23 November and 3 December, while the Osogbo–Ikeja West transmission line has been restored. The Gambia is voting in a presidential election, and the war in Ukraine continues with fresh reports of casualties in Kyiv.",
+  "morningSummary": "Saturday's midday edition leads with fresh reports of deadly attacks in Plateau State. Residents and community representatives report deaths, burnt homes and displacement, but police had not confirmed a casualty figure in reports reviewed. INEC has announced ward-level PVC collection nationwide from 7 to 13 December. A Kaduna court has ordered INEC to remove ADC governorship aspirant Isa Ashiru from its candidate list. Atiku has proposed a $10 billion revolving fund for productive sectors if elected. Nigeria's external reserves fell by about $1.04 billion between 23 November and 3 December, while the Osogbo–Ikeja West transmission line has been restored. The Gambia is voting in a presidential election, and the war in Ukraine continues with fresh reports of casualties in Kyiv. The USA section now includes the latest November employment report, while Technology and Innovation covers the upcoming Tech Revolution Africa conference and ecosystem development for African startups.",
   "editorialNote": "This midday bulletin separates verified official actions from campaign proposals, community casualty estimates and claims by parties to the Ukraine war. Plateau casualty figures remain unverified. The Gambia's election is underway; no result is declared in this edition.",
   "featured": {
     "title": "Plateau communities report deadly attacks as residents seek urgent protection",
@@ -323,7 +323,28 @@
       ]
     }
   ],
-  "usaNews": [],
+  "usaNews": [
+    {
+      "title": "US employers cut 6,000 jobs in November as hiring weakens and unemployment falls to 4%",
+      "category": "USA",
+      "date": "2026-12-05",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative image representing economic and labour-market conditions; not a photograph of the US jobs report.",
+      "summary": "The Associated Press reports that US employers unexpectedly shed 6,000 jobs in November, while the unemployment rate edged down to 4% as 178,000 people left the workforce.",
+      "content": "The United States labour market delivered a mixed signal in the November employment report released on Friday. The Associated Press reports that employers cut 6,000 jobs, against economists' expectations of a substantial increase, while revisions removed a further 78,000 jobs from September and October payroll figures. The unemployment rate nevertheless fell to 4%, its lowest level since January 2025, partly because 178,000 people left the workforce. Hotels, restaurants and bars recorded more than 26,000 job losses, while transportation and warehousing firms shed nearly 13,000 and government agencies cut 12,000. Manufacturing added 13,000 jobs and construction gained 8,000. Average hourly wages rose 3% over the year, the slowest annual increase in almost six years. Economists cautioned that monthly payroll figures are volatile and subject to revision, so the report should be assessed alongside future data.",
+      "whyItMatters": "Hiring, wage growth and labour-force participation influence household income, consumer spending and Federal Reserve decisions on interest rates.",
+      "whatHappensNext": "Watch for the next inflation data, the Federal Reserve meeting and revisions to the employment figures.",
+      "radiantWavesView": "A falling unemployment rate does not tell the whole story when participation and payroll employment move in different directions. The figures should be read together.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "US Bureau of Labor Statistics"
+        }
+      ]
+    }
+  ],
   "asiaNews": [],
   "europeNews": [],
   "africaNews": [
@@ -564,7 +585,28 @@
       ]
     }
   ],
-  "technologyNews": [],
+  "technologyNews": [
+    {
+      "title": "Tech Revolution Africa 3.0 targets 6,500 participants for Lagos digital-economy conference",
+      "category": "Technology",
+      "date": "2026-12-05",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of digital infrastructure and data-centre technology; not a photograph of the conference venue.",
+      "summary": "Organisers expect more than 6,500 technology professionals, investors and policymakers from over 30 countries at the 25–27 February 2027 Lagos conference.",
+      "content": "Tech Revolution Africa (TRA) 3.0 is targeting more than 6,500 participants from over 30 countries for its three-day conference and exhibition in Lagos from 25 to 27 February 2027. The Guardian reports that the event is expected to bring together more than 100 speakers and 50 exhibitors at the Landmark Event Centre. Under the theme 'Built to Last', the programme will examine how African technology businesses can move beyond early-stage growth towards sustainable operations, resilient infrastructure and long-term value creation. Planned discussions include artificial intelligence, fintech, banking, venture capital, digital infrastructure, government policy, talent development and the creator economy. Organisers say the event will include workshops, product demonstrations, startup showcases, networking and deal rooms. The attendance and exhibitor figures are targets announced by organisers, not confirmed attendance figures.",
+      "whyItMatters": "African technology companies face challenges involving reliable electricity, affordable connectivity, computing infrastructure, skilled workers, funding and regulation. These issues shape whether innovation can become sustainable businesses.",
+      "whatHappensNext": "Watch for the confirmed speaker list, participating companies, programme details and evidence of partnerships or investment outcomes.",
+      "radiantWavesView": "Technology events should be judged not only by attendance, but by the practical partnerships, skills, investment and products that continue after the conference.",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria"
+        },
+        {
+          "name": "Tech Revolution Africa organisers"
+        }
+      ]
+    }
+  ],
   "editorial": [
     {
       "title": "Editorial: Plateau's communities need protection, transparency and accountability",
@@ -1150,6 +1192,25 @@
       "dateVerified": "2026-12-05",
       "status": "Applications open",
       "applicationUrl": "https://waawfoundation.org/scholarship/"
+    }
+  ],
+  "technologyInnovation": [
+    {
+      "title": "Nigerian technology professional urges stronger ecosystem links to support African startups",
+      "category": "Technology",
+      "date": "2026-12-03",
+      "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/Mebude-e1796324717892.jpg",
+      "imageCaption": "Portrait of technology entrepreneur and talent-development professional Adetola Mebude. Photo: Vanguard.",
+      "summary": "Adetola Mebude says African startups need stronger connections among founders, talent, research institutions, businesses and technology partners to build sustainable companies.",
+      "content": "Technology entrepreneur and talent-development professional Adetola Mebude has called for closer collaboration among founders, institutions, businesses, researchers and technology stakeholders to strengthen Africa's startup ecosystem. In an interview published by Vanguard, Mebude said innovation depends on more than launching digital products: founders must understand users, solve real problems, protect data and build capabilities that competitors cannot easily copy. His experience includes work with Wennovation Hub and Co-Creation Hub, supporting early-stage founders and learning initiatives. He also contributed to curriculum and evaluation work for Nigeria's 3 Million Technical Talent programme. Mebude argues that sustainable businesses need research, user-experience testing, talent development, institutional partnerships and credible revenue models. His comments are professional recommendations, not a government policy announcement.",
+      "whyItMatters": "The quality of startup ecosystems depends on skills, research, financing, institutions and customer trust as well as individual entrepreneurs.",
+      "whatHappensNext": "Watch for practical partnerships, founder-support programmes, skills initiatives and measurable outcomes for African technology businesses.",
+      "radiantWavesView": "Innovation policy should connect education, research, enterprise and workforce development so that new ideas can become useful and sustainable services.",
+      "sources": [
+        {
+          "name": "Vanguard Newspapers"
+        }
+      ]
     }
   ]
 }

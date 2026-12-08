@@ -1,53 +1,395 @@
 {
-  "edition": "Evening News Bulletin",
+  "edition": "Night News Bulletin",
   "date": "Tuesday, 8 December 2026",
-  "editionTime": "Evening",
+  "editionTime": "Night",
   "hero": {
-    "title": "EVENING NEWS: Plateau death toll report rises, France invokes Article 49.3, Kenya court blocks US health pact",
-    "description": "RadiantWaves Media Tuesday Evening Global Edition: Nigeria's security and trade developments, France's budget confrontation, a major Kenyan health-funding ruling, US policy uncertainty and global technology markets.",
-    "marquee": "PLATEAU: Guardian reports death toll has risen to 102; figures remain attributed • FRANCE: Lecornu invokes Article 49.3 on social-security budget • KENYA: High Court nullifies US health pact over constitutional and patient-data concerns • NIGERIA: Q3 trade surplus rises 63% to ₦9.57tn, but non-oil exports remain weak • USA: Trump warns of overseas troop withdrawals and aid cuts if funding lapses • MARKETS: Investors weigh AI valuations ahead of Fed decision",
-    "image": "assets/leaders/tinubu.jpg",
-    "imageCaption": "File portrait of President Bola Tinubu. It illustrates the federal response to the Plateau attacks and does not depict the affected communities. Photo: State House / RadiantWaves archive."
+    "title": "NIGHT NEWS: Atiku unveils ADC manifesto, Obi–Kwankwaso publish rival plan, Tinubu signs state police amendment",
+    "description": "RadiantWaves Media Tuesday Night Global Edition: expanded Nigerian opposition coverage, the new state-policing law, Plateau security, and breaking developments from the Middle East, Europe, the United States and Sudan.",
+    "marquee": "NIGERIA: Atiku pledges fuel subsidy restoration and state policing in ADC manifesto • OPPOSITION: Obi–Kwankwaso unveil NDC manifesto; coalition talks remain divided • ELECTIONS: Atiku urges Edo voters to monitor INEC result uploads • SECURITY: Tinubu signs constitutional amendment creating pathway for state police • PLATEAU: Guardian reports 102 deaths; figures remain attributed • GAZA: Storms damage 103,600 tents, affecting 220,000 people • IRAN: Tehran says direct US contacts halted but diplomacy remains possible • USA: Treasury sanctions alleged Iranian oil network",
+    "image": "assets/leaders/atiku.jpg",
+    "imageCaption": "File photograph of Atiku Abubakar. It illustrates the leading opposition campaign story and does not depict the manifesto launch. Photo: RadiantWaves archive."
   },
   "morningSummary": "Tuesday's leading developments: in Plateau State, the Presidency confirms President Bola Tinubu has ordered an investigation and additional security deployment after a community association reported that 98 victims had been buried and 11 people remained missing. The community figure is not a final independently verified official count. A new FAO–WFP outlook projects 33.5 million Nigerians could face acute food insecurity at Crisis level or worse between June and August 2027, while humanitarian food-security assistance reportedly fell 74 per cent between 2022 and 2025. NITDA has launched an automated .gov.ng portal to improve verification and security of official government websites. In the United States, lawmakers are examining Nvidia's export-control processes following testimony about limited visibility over some overseas AI-chip destinations. Across Africa, South Africa's port operator continues recovery work after a cyber incident disrupted five terminals. Commonwealth Shared Scholarships 2027/28 close today at 16:00 GMT.",
-  "editorialNote": "Evening verification note: Plateau casualty figures differ by source and reporting stage. The Guardian reports 102; earlier AP, Amnesty International Nigeria and Berom Youth Moulders Association figures were different. Do not present 102 as a final official count. France's Article 49.3 use triggers the possibility of no-confidence motions; votes are pending. Kenya's High Court ruling nullifies the health agreement; the government says it will comply while considering an appeal. Nigeria's trade figures are NBS Q3 2026 data. Trump's statements and any unsigned Pentagon proposals are not evidence of implemented troop withdrawals or aid suspensions.",
+  "editorialNote": "Night editorial verification: Atiku's fuel-subsidy and security commitments are campaign proposals, not enacted policy. Obi–Kwankwaso's economic figures are manifesto targets, not forecasts or achieved outcomes. No unified opposition candidate has been agreed in the reports reviewed. The 10-party CPPL list reported by The Guardian did not name the PDP or Labour Party; this does not establish their permanent exclusion from future talks. Atiku's Edo rally took place on 8 December; his Cross River campaign event is scheduled for 9 December and must not be reported as already held. Tinubu signed the state-police constitutional amendment, but state police services are not automatically operational; enabling laws and safeguards remain necessary. Plateau casualty figures differ by source and remain attributed. US sanctions and indictment claims are allegations by US authorities, not court findings. Israel's proposed government still requires a Knesset confidence vote.",
   "featured": {
-    "title": "Plateau attacks: reported death toll rises to 102 as security deployment is reviewed",
+    "title": "Atiku unveils ADC manifesto, pledges to restore fuel subsidy and decentralise policing",
     "category": "Nigeria",
     "date": "2026-12-08",
-    "image": "assets/leaders/tinubu.jpg",
-    "imageCaption": "File portrait of President Bola Tinubu. It illustrates the federal response and does not depict the attacks or victims. Photo: State House / RadiantWaves archive.",
-    "summary": "The reported death toll from attacks in Barkin Ladi and Riyom has risen to 102, according to The Guardian. Authorities say additional troops and police units are being deployed; the final casualty figure remains subject to verification.",
-    "content": "The Guardian reported on 8 December that the number of people reportedly killed in attacks on communities in Barkin Ladi and Riyom local government areas had risen to 102, with 11 additional bodies reportedly discovered as searches continued. Earlier figures differed: the Associated Press cited at least 72 deaths from Amnesty International Nigeria, while the Berom Youth Moulders Association had reported 98 people buried and 11 missing. These figures come from different sources and reporting stages and should not be treated as a single independently verified official count. The Presidency has confirmed that President Bola Tinubu ordered an investigation and additional security deployment. The Defence Minister said commanders and deployments were being reviewed, while the Inspector-General of Police ordered additional units and joint operations. The identity of those responsible and their motives have not been established in the material reviewed.",
-    "whyItMatters": "The priority is immediate civilian protection, transparent casualty verification, support for affected families and an impartial investigation that identifies perpetrators and any sponsors.",
-    "whatHappensNext": "Watch for an updated official casualty assessment, the results of security deployment reviews, arrests supported by evidence and humanitarian assistance for displaced residents.",
-    "radiantWavesView": "Security announcements must be measured by whether communities are protected and perpetrators are brought before the law. Conflicting casualty figures should remain clearly attributed until independently reconciled.",
+    "image": "assets/leaders/atiku.jpg",
+    "imageCaption": "File photograph of former Vice-President Atiku Abubakar. It identifies the candidate discussed in this report and does not depict the manifesto launch. Photo: RadiantWaves archive.",
+    "summary": "Atiku Abubakar has launched the ADC's 2027 manifesto, promising to restore fuel subsidies, reduce government waste, simplify taxes and give states greater control over policing.",
+    "content": "Former Vice-President Atiku Abubakar, the African Democratic Congress presidential candidate, presented his 2027 manifesto on Tuesday. Reuters reports that he pledged to restore fuel subsidies, arguing that petrol prices of about ₦1,500 per litre are unaffordable for many households. The manifesto also proposes simplifying taxes, reducing inflation, cutting what the campaign describes as wasteful government spending and preparing the economy for artificial-intelligence-driven change. On security, Atiku proposes greater state control over policing, classifying banditry and kidnapping as terrorism offences and establishing special terrorism courts. He says the programme is intended to ease the cost of living and strengthen security. These are campaign proposals, not adopted government policies; the manifesto's fiscal cost, funding sources and implementation timetable will be important to scrutiny.",
+    "whyItMatters": "The proposals address fuel costs, public spending, taxation and insecurity, issues that directly affect households, businesses and public finances. Restoring a broad fuel subsidy would require a clear funding and accountability framework.",
+    "whatHappensNext": "Watch for the full costed manifesto, clarification of how any subsidy would be financed, the proposed state-policing safeguards and responses from the APC and other candidates.",
+    "radiantWavesView": "Campaign promises should be assessed against published costs, funding sources, delivery timelines and measurable outcomes. The public deserves a clear explanation of how affordability would be improved without creating unsustainable fiscal pressure.",
     "sources": [
       {
-        "name": "The Guardian Nigeria, 8 December 2026"
+        "name": "Reuters, 8 December 2026"
       },
       {
-        "name": "PUNCH, 8 December 2026"
-      },
-      {
-        "name": "The Presidency / State House, 7 December 2026"
-      },
-      {
-        "name": "Associated Press, 7 December 2026"
+        "name": "Galaxy Television, 8 December 2026"
       }
     ]
   },
   "breaking": [
-    "PLATEAU: The Guardian reports 102 deaths in attacks across Barkin Ladi and Riyom; figures remain attributed as searches and security operations continue.",
-    "FRANCE: Prime Minister Sébastien Lecornu invokes Article 49.3 to advance the 2027 social-security budget without a vote; no-confidence motions are expected.",
-    "KENYA: High Court nullifies US health cooperation agreement over public participation and medical-data-sharing provisions; government says it will comply while considering an appeal.",
-    "NIGERIA ECONOMY: Q3 2026 trade surplus rises 63.42% to ₦9.57tn, but non-oil exports account for only 9.76% of total exports.",
-    "USA: Trump warns a funding lapse could prompt overseas troop withdrawals and a halt to foreign aid; no such withdrawals have been confirmed.",
-    "MARKETS: US stocks edge higher as investors assess AI valuations and await the Federal Reserve's final policy meeting of 2026.",
-    "TECHNOLOGY: US NSA is reportedly weighing possible restrictions on AI-powered cryptography work; no public ban has been announced.",
-    "SCHOLARSHIPS: Commonwealth Shared Scholarships 2027/28 deadline has passed today; applicants should check official portal status for any late submission or extension notice."
+    "NIGERIA / ADC: Atiku unveils manifesto, pledging to restore fuel subsidy, simplify taxes, cut government waste and expand state control over policing.",
+    "NIGERIA / NDC: Peter Obi and Rabiu Kwankwaso publish an 80-page manifesto promising a one-term presidency, lower deficits and single-digit inflation.",
+    "OPPOSITION UNITY: Atiku's camp says he is already the coalition candidate; Obi says he will not step down; a separate 10-party bloc is consulting on its own consensus option.",
+    "ELECTION WATCH: Atiku tells Edo voters to remain at polling units and monitor result uploads to INEC's IReV portal.",
+    "SECURITY: Tinubu signs the Sixth Alteration Act 2026, creating a constitutional pathway for state police services; implementation still requires state-level arrangements.",
+    "PLATEAU: The Guardian reports 102 deaths in Barkin Ladi and Riyom attacks; earlier sources gave different figures and verification remains necessary.",
+    "GAZA: Reuters reports more than 103,600 tents flooded or damaged, affecting over 220,000 displaced people.",
+    "IRAN / USA: Tehran says direct contacts with Washington have stopped but it remains open to diplomacy involving Vice-President JD Vance.",
+    "USA: Treasury announces sanctions against a network it accuses of transporting Iranian oil; allegations have not been tested in court.",
+    "TECHNOLOGY: US prosecutors allege a Singapore-based company helped divert Nvidia AI servers to China; the case remains before the courts."
   ],
   "topStories": [
+    {
+      "title": "Atiku unveils ADC manifesto, pledges to restore fuel subsidy and decentralise policing",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku.jpg",
+      "imageCaption": "File photograph of former Vice-President Atiku Abubakar. It identifies the candidate discussed in this report and does not depict the manifesto launch. Photo: RadiantWaves archive.",
+      "summary": "Atiku Abubakar has launched the ADC's 2027 manifesto, promising to restore fuel subsidies, reduce government waste, simplify taxes and give states greater control over policing.",
+      "content": "Former Vice-President Atiku Abubakar, the African Democratic Congress presidential candidate, presented his 2027 manifesto on Tuesday. Reuters reports that he pledged to restore fuel subsidies, arguing that petrol prices of about ₦1,500 per litre are unaffordable for many households. The manifesto also proposes simplifying taxes, reducing inflation, cutting what the campaign describes as wasteful government spending and preparing the economy for artificial-intelligence-driven change. On security, Atiku proposes greater state control over policing, classifying banditry and kidnapping as terrorism offences and establishing special terrorism courts. He says the programme is intended to ease the cost of living and strengthen security. These are campaign proposals, not adopted government policies; the manifesto's fiscal cost, funding sources and implementation timetable will be important to scrutiny.",
+      "whyItMatters": "The proposals address fuel costs, public spending, taxation and insecurity, issues that directly affect households, businesses and public finances. Restoring a broad fuel subsidy would require a clear funding and accountability framework.",
+      "whatHappensNext": "Watch for the full costed manifesto, clarification of how any subsidy would be financed, the proposed state-policing safeguards and responses from the APC and other candidates.",
+      "radiantWavesView": "Campaign promises should be assessed against published costs, funding sources, delivery timelines and measurable outcomes. The public deserves a clear explanation of how affordability would be improved without creating unsustainable fiscal pressure.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "Galaxy Television, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria opposition unity remains unresolved as ADC–NDC rivalry meets a separate 10-party bloc",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku2.jpg",
+      "imageCaption": "File photograph of Atiku Abubakar, one of the figures in the opposition coalition discussions. It does not depict the Abuja meetings. Photo: RadiantWaves archive.",
+      "summary": "Opposition leaders have not agreed on a single 2027 presidential candidate. Atiku's camp says he is already the coalition candidate, while Peter Obi says he will remain in the race; a separate 10-party group is consulting on its own consensus option.",
+      "content": "Negotiations among Nigeria's opposition parties remain unsettled ahead of the 16 January 2027 presidential election. The Guardian reported that the second opposition summit produced a steering committee and documents on cooperation, but no common presidential candidate. Atiku's campaign spokesman Kenneth Okonkwo has argued that Atiku is already the coalition's candidate because the ADC provided the original platform. Peter Obi, now running on the Nigeria Democratic Congress platform, has said he will not withdraw for a consensus candidate. Oyo State Governor Seyi Makinde and other political figures have been involved in the wider discussions, while Donald Duke has publicly expressed willingness to accept a consensus arrangement. Separately, a Coalition of Political Party Leaders comprising 10 parties has begun consultations on a candidate it could support. The reported parties include the NNPP, Accord, ZLP, YPP, NRM, NDP, DLA and Boot Party, among others. The two coalition tracks have not announced a joint agreement. The PDP and Labour Party were not named in the Guardian's list of the 10-party bloc; no new formal national position from either party was confirmed in the reports reviewed.",
+      "whyItMatters": "The opposition's ability to agree on procedures, a candidate and a shared policy platform will shape how voters compare the alternatives to the ruling APC. Multiple coalitions also raise questions about ballot access, party structures and legal disputes.",
+      "whatHappensNext": "Watch for the steering committee's report, the 10-party bloc's next meeting, any written consensus rules and formal statements from the PDP and Labour Party.",
+      "radiantWavesView": "Coalition announcements should not be confused with a completed merger or a legally binding joint ticket. Voters need to see transparent selection rules, policy commitments and respect for each party's internal processes.",
+      "sources": [
+        {
+          "name": "The Guardian, 4 December 2026"
+        },
+        {
+          "name": "Premium Times, 3 December 2026"
+        },
+        {
+          "name": "TheCable, 30 November 2026"
+        }
+      ]
+    },
+    {
+      "title": "Obi and Kwankwaso publish NDC manifesto, promise one-term presidency and economic reset",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/obi.jpg",
+      "imageCaption": "File photograph of Peter Obi. It is an archive portrait and does not depict the manifesto presentation. Photo: RadiantWaves archive.",
+      "summary": "Peter Obi and running mate Rabiu Kwankwaso have presented an 80-page NDC programme promising a single four-year term, lower deficits, single-digit inflation, stronger public services and expanded electricity supply.",
+      "content": "Peter Obi and Rabiu Musa Kwankwaso, the Nigeria Democratic Congress presidential and vice-presidential candidates, have published an 80-page manifesto titled Nigeria Will Be OK. Reuters reports that the pair have agreed to a one-term, four-year presidency if elected on 16 January 2027. The programme targets a fiscal deficit below 3 per cent of GDP from about 6.4 per cent, a reduction in debt-servicing costs, single-digit inflation and double-digit economic growth. It proposes retaining a unified exchange rate and central-bank independence while shifting the economy towards production. Other commitments include state police with safeguards, expanded electricity supply, increased education and health spending, lower food inflation, direct local-government funding and electronic transmission of election results. These are campaign targets, not guaranteed outcomes. The manifesto's assumptions, implementation sequence and funding plan will require independent scrutiny.",
+      "whyItMatters": "The proposals cover public finances, energy, food prices, health, education and local government. The one-term pledge and power-sharing arrangement with Kwankwaso are also central features of the ticket's political offer.",
+      "whatHappensNext": "Watch for detailed costing, financing assumptions, policy explanations from both candidates and comparisons with the ADC and APC manifestos.",
+      "radiantWavesView": "Manifesto targets should be assessed for realism, affordability, institutional safeguards and measurable delivery. The same standards should apply to every candidate.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "PUNCH, 8 December 2026"
+        },
+        {
+          "name": "Authority, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Tinubu signs constitutional amendment creating pathway for state police services",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File portrait of President Bola Tinubu. It is an archive image and does not show the signing ceremony. Photo: RadiantWaves archive.",
+      "summary": "President Bola Tinubu has signed the Sixth Alteration Act 2026, moving policing to the Concurrent Legislative List and allowing states to establish police services alongside the federal police.",
+      "content": "President Bola Tinubu signed the constitutional amendment establishing a framework for State Police Services on Tuesday, according to PUNCH, Reuters and the International Centre for Investigative Reporting. The Sixth Alteration Act, 2026 moves policing from the Exclusive Legislative List to the Concurrent Legislative List, creating a constitutional pathway for states to establish their own police formations alongside the federal police. The change follows approval by state Houses of Assembly. The signing does not mean every state police service is already operational: states will need enabling laws, institutional arrangements, funding, recruitment and oversight. The detailed safeguards, national minimum standards and cooperation between federal and state authorities will be important to implementation.",
+      "whyItMatters": "The reform could change how security is organised across Nigeria, with potential implications for local intelligence and response times as well as risks of political interference, uneven standards and accountability failures.",
+      "whatHappensNext": "Watch for the text of the Sixth Alteration Act, federal implementation guidance, state-level legislation, independent complaints mechanisms and safeguards for operational autonomy.",
+      "radiantWavesView": "Decentralised policing can only strengthen public safety if officers are professionally trained, adequately funded, accountable to law and protected from partisan control.",
+      "sources": [
+        {
+          "name": "PUNCH, 8 December 2026"
+        },
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "ICIR, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Atiku tells Edo voters to monitor result uploads and defend their ballots",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku2.jpg",
+      "imageCaption": "File photograph of Atiku Abubakar from the RadiantWaves archive. It is not a photograph of the 8 December Benin City rally.",
+      "summary": "At the ADC rally in Benin City, Atiku urged voters to remain at polling units and check that results are uploaded to INEC's IReV portal after voting.",
+      "content": "Atiku Abubakar addressed ADC supporters at the Baptist Convention Ground in Benin City on Tuesday, urging voters to remain at their polling units after casting ballots and monitor the transmission of results to the Independent National Electoral Commission's Result Viewing Portal. The Sun reported that Atiku warned that failure to observe the process could create opportunities for manipulation. The rally forms part of the ADC's mobilisation ahead of the presidential election scheduled for 16 January 2027. The call places election transparency and voter participation at the centre of the campaign. INEC's official procedures, the legal role of IReV and the safeguards for collation remain matters voters should understand independently of campaign claims.",
+      "whyItMatters": "Public confidence depends on transparent procedures, accessible information and peaceful participation by voters, party agents and election officials.",
+      "whatHappensNext": "Watch for INEC's updated guidance on result viewing, the ADC's next campaign engagements and responses from other parties on election transparency.",
+      "radiantWavesView": "Voters have a legitimate interest in observing the process, but allegations of manipulation should be supported by evidence and addressed through lawful electoral procedures.",
+      "sources": [
+        {
+          "name": "The Sun, 8 December 2026"
+        },
+        {
+          "name": "Blueprint, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Atiku challenges Shettima to prove claim that he is contesting for financial gain",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku.jpg",
+      "imageCaption": "File photograph of Atiku Abubakar. The image is an archive portrait, not a photograph of the exchange with the Vice-President.",
+      "summary": "Atiku has asked Vice-President Kashim Shettima to provide evidence for his reported claim that the ADC candidate is seeking the presidency to make money, or withdraw the allegation and apologise.",
+      "content": "Atiku Abubakar has challenged Vice-President Kashim Shettima to substantiate or withdraw a reported allegation that he is contesting the 2027 presidential election for financial gain. In a statement issued through media adviser Paul Ibe, Atiku described the allegation as false and said his business interests were established outside public office. He also rejected the suggestion that opposition candidates intended to plunge the country into anarchy, arguing that lawful political competition and demands for electoral transparency should not be portrayed as threats to national security. Shettima's remarks were made at an APC campaign event in Abeokuta, according to reports. The competing statements are political claims; no evidence supporting the allegation of personal financial motive was presented in the material reviewed.",
+      "whyItMatters": "The exchange shows how the campaign debate is shifting between policy differences, personal accusations and concerns about the language used by senior political figures.",
+      "whatHappensNext": "Watch for any response from the Vice-President or Presidency and whether the candidates return to detailed debate on the economy, security, jobs and electricity.",
+      "radiantWavesView": "Political allegations should be reported with clear attribution. Serious claims about motives or plans for disorder require evidence, while campaign scrutiny should remain peaceful and issue-based.",
+      "sources": [
+        {
+          "name": "PUNCH, 8 December 2026"
+        },
+        {
+          "name": "THISDAY, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Plateau attacks: security deployment review follows reports of 102 deaths",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File portrait of President Bola Tinubu. It illustrates the federal response and does not depict the affected communities. Photo: State House / RadiantWaves archive.",
+      "summary": "The Guardian reports that the death toll attributed to attacks in Barkin Ladi and Riyom has risen to 102. Earlier sources reported different figures; the total remains subject to official verification.",
+      "content": "The Guardian reported on 8 December that the number of people reportedly killed in attacks in Barkin Ladi and Riyom local government areas had risen to 102, following the discovery of additional bodies. Earlier figures differed: the Associated Press cited at least 72 deaths from Amnesty International Nigeria, while the Berom Youth Moulders Association reported 98 people buried and 11 missing. These are separate reports and should not be combined into a single verified official total. The Presidency has confirmed that President Tinubu ordered an investigation and additional security deployment. The Defence Minister and police leadership have also discussed changes to deployment and joint operations. The identity of those responsible and their motives have not been established in the reports reviewed.",
+      "whyItMatters": "The priority is civilian protection, transparent casualty verification, assistance for affected families and an impartial investigation.",
+      "whatHappensNext": "Watch for an updated official casualty assessment, deployment details, arrests supported by evidence and humanitarian support for affected residents.",
+      "radiantWavesView": "Security announcements must be measured by whether communities are protected and perpetrators are brought before the law. Conflicting casualty figures should remain clearly attributed.",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria, 8 December 2026"
+        },
+        {
+          "name": "Associated Press, 7 December 2026"
+        },
+        {
+          "name": "The Presidency, 7 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "NNPP leadership dispute: Supreme Court adjourns appeal to September 2027",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/obi.jpg",
+      "imageCaption": "Illustrative file portrait of a Nigerian opposition political figure; it does not depict the Supreme Court hearing or NNPP leadership meeting.",
+      "summary": "The Supreme Court has adjourned an appeal over the NNPP leadership dispute until 25 September 2027, leaving an earlier Court of Appeal judgment in place pending further proceedings.",
+      "content": "The Supreme Court has adjourned until 25 September 2027 an appeal concerning the leadership dispute within the New Nigeria Peoples Party, according to a statement attributed to the party's National Secretary and reported by Kapital FM. The statement says the court considered the appeal not urgent. The NNPP faction aligned with founder Boniface Aniebonam says the March 2026 Court of Appeal judgment recognises its leadership structure and National Working Committee. The Kwankwaso group is identified as the appellant. The party says it will pursue related proceedings in the Federal Capital Territory High Court, while a separate case involving Kano Governor Abba Kabir Yusuf is due for mention on 10 December. These details are based on the party statement; the full court record should be consulted before drawing legal conclusions.",
+      "whyItMatters": "The dispute affects party administration, candidate endorsement and the political position of figures associated with the NNPP ahead of the 2027 elections.",
+      "whatHappensNext": "Watch for the court proceedings scheduled for 10 December in Kano, any further filings and clarification from both sides of the NNPP dispute.",
+      "radiantWavesView": "Party leadership claims should be distinguished from final judicial determinations. The court record and INEC's official recognition processes remain central.",
+      "sources": [
+        {
+          "name": "Kapital FM, 8 December 2026"
+        },
+        {
+          "name": "Nigeria Info, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Iran says direct US contacts have stopped but diplomacy with Vance remains possible",
+      "category": "World",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative photograph representing Middle East diplomacy and regional tensions; it does not depict the reported interview or a specific negotiation.",
+      "summary": "Iranian Foreign Minister Abbas Araghchi says Tehran has halted direct communication with Washington but remains open to negotiations involving US Vice-President JD Vance and intermediaries.",
+      "content": "Iranian Foreign Minister Abbas Araghchi said in an interview released on Monday that direct contacts with Washington had stopped, while Tehran remained willing to pursue diplomacy with US Vice-President JD Vance and his team. Anadolu reported that Araghchi said communication was now being conducted through mediators and that he remained open to negotiations. He also denied Iranian involvement in the downing of a US fighter jet near the Strait of Hormuz, while US Central Command's preliminary assessment reportedly pointed to friendly fire. The claims come amid sanctions, military tensions and concerns about shipping through the strategic waterway. The interview represents the Iranian government's account; US officials' position and any formal diplomatic response should be followed separately.",
+      "whyItMatters": "The status of US-Iran communication affects regional security, energy markets, shipping routes and the risk of renewed military confrontation.",
+      "whatHappensNext": "Watch for statements from the White House, State Department and US Central Command, as well as any resumption of mediated talks or changes to shipping conditions.",
+      "radiantWavesView": "Statements from either government should be reported as attributed positions. Diplomatic openings are not the same as an agreed ceasefire or settlement.",
+      "sources": [
+        {
+          "name": "Anadolu Agency, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Gaza storms flood or damage more than 103,000 tents, affecting over 220,000 people",
+      "category": "Africa",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative photograph representing displacement and humanitarian conditions in Gaza; it is not a photograph of the latest storm. File image: RadiantWaves archive.",
+      "summary": "Reuters reports that heavy rain and strong winds have flooded or damaged around 103,600 tents in Gaza over the past week, affecting more than 220,000 people across displacement sites.",
+      "content": "More than 103,600 tents sheltering displaced Palestinians in Gaza have been flooded or damaged by heavy rain and strong winds over the past week, according to local authorities cited by Reuters. The reported damage has affected more than 220,000 people, and over 1,000 displacement sites have been declared disaster areas. Authorities have called for humanitarian corridors and the entry of heavy machinery, pumps, fuel, prefabricated shelters and construction materials. Al Jazeera's reporting from Gaza describes families trying to remove floodwater from tents and salvage bedding and clothing. The figures come from local authorities and humanitarian reporting; needs and damage assessments may change as access improves.",
+      "whyItMatters": "The weather emergency compounds displacement, damaged housing, limited sanitation and pressure on medical services. Children, older people and people with disabilities face particular risks in flooded temporary shelters.",
+      "whatHappensNext": "Watch for OCHA and humanitarian agency assessments, access for shelter supplies and machinery, and emergency support for families in affected camps.",
+      "radiantWavesView": "Humanitarian response must prioritise safe shelter, clean water, sanitation, medical access and protection for displaced civilians, irrespective of political or military affiliation.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "Al Jazeera, 7 December 2026"
+        },
+        {
+          "name": "The Guardian, 7 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Israel: Eisenkot's proposed government awaits Knesset confidence vote",
+      "category": "World",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative image representing Israeli political developments; it does not depict the Knesset vote or the proposed cabinet.",
+      "summary": "Opposition leader Gadi Eisenkot says he has formed a government and notified President Isaac Herzog. The Knesset must hold a confidence vote within seven days; the proposed coalition does not yet have a confirmed majority.",
+      "content": "Israeli opposition leader Gadi Eisenkot has notified President Isaac Herzog that he has formed a government, moving the country towards a possible change of administration. The Associated Press reports that the proposed coalition has agreements covering 47 seats, below the 61-seat majority in the 120-member Knesset. It may rely on outside support or abstentions from Arab-led parties while negotiations with ultra-Orthodox factions continue. The Knesset must vote within seven days of the notification. If Eisenkot fails to secure approval, Benjamin Netanyahu could be given another opportunity to form a government, or new elections could follow. The announcement is therefore a step in the formation process, not confirmation that Eisenkot has taken office.",
+      "whyItMatters": "The vote could reshape Israel's domestic political direction and influence decisions on the Gaza ceasefire, regional security, judicial reform and relations with Palestinian communities.",
+      "whatHappensNext": "Watch for the Knesset confidence vote, coalition negotiations and any formal transfer of power.",
+      "radiantWavesView": "Formation announcements should be distinguished from parliamentary approval. The next decisive procedural step is the confidence vote.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "The Times of Israel, 7 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Sudan: IOM records 1,830 new displacements across Kordofan in one day",
+      "category": "Africa",
+      "date": "2026-12-08",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/05/03/thumbs_b_c_60dd05ec071c30c8ca0876109eb3d5e8.jpg",
+      "imageCaption": "Archive photograph of displaced Sudanese families in North Kordofan, published by Anadolu Agency in May 2026. It is not a photograph of the latest displacement. Photo: Anadolu Agency.",
+      "summary": "The International Organization for Migration says 1,830 people fled areas across North, West and South Kordofan on 6 December as insecurity worsened.",
+      "content": "The International Organization for Migration says its displacement tracking teams recorded 1,830 people leaving communities in Sudan's three Kordofan states on 6 December. The agency's breakdown was 1,075 people from North Kordofan, 315 from West Kordofan and 440 from South Kordofan. Some families moved within their own state while others crossed into another locality. The IOM described the situation as tense and volatile and said it was monitoring developments. It estimated that about 382,252 people had been displaced from the three Kordofan states during the year to 25 October 2026. These figures reflect recorded displacement movements and are not a complete count of everyone forced from home.",
+      "whyItMatters": "Repeated displacement disrupts access to healthcare, education, food and livelihoods while increasing pressure on host communities and humanitarian agencies.",
+      "whatHappensNext": "Watch for further IOM displacement tracking, safe humanitarian access and measures to protect civilians.",
+      "radiantWavesView": "Displacement figures should always include their date and geographic scope. Civilian protection and humanitarian access remain urgent priorities.",
+      "sources": [
+        {
+          "name": "International Organization for Migration, 8 December 2026"
+        },
+        {
+          "name": "Anadolu Agency, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "US sanctions network accused of helping transport Iranian oil",
+      "category": "USA",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative image of oil shipping and the Middle East energy trade; it does not depict a sanctioned vessel or company.",
+      "summary": "The US Treasury has announced sanctions against a network it says helped move Iranian oil through front companies and deceptive shipping practices. The allegations have not been tested in court.",
+      "content": "The US Treasury Department announced new sanctions on Tuesday targeting a network it accuses of facilitating the transport of Iranian oil. The Associated Press reported that the department identified Viktor Baranskyi, a Ukrainian-born figure who later became a Russian national, as allegedly leading front companies involved in moving hundreds of millions of dollars' worth of oil. US officials also alleged that the network used deceptive shipping practices. The sanctions form part of Washington's broader campaign to restrict Iranian oil revenue. The allegations are the US government's stated basis for the measures and should not be presented as judicial findings. The development comes amid wider US-Iran tensions and uncertainty over diplomatic contacts.",
+      "whyItMatters": "Sanctions can affect shipping, insurance, energy trading and financial institutions, with possible implications for oil supply and regional diplomacy.",
+      "whatHappensNext": "Watch for any response from the named individuals or companies, further Treasury designations and the effect on oil transport and insurance.",
+      "radiantWavesView": "Sanctions announcements should be reported with clear attribution and without treating government allegations as court-established facts.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of the Treasury, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "US indictment alleges Nvidia AI servers were diverted to China",
+      "category": "Technology",
+      "date": "2026-12-08",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of AI computing infrastructure; it does not depict the accused company, servers or alleged shipment.",
+      "summary": "US prosecutors allege that a Chinese electronics executive working with Singapore-based Megaspeed conspired to divert servers containing Nvidia AI chips to China.",
+      "content": "The US Justice Department has unsealed an indictment alleging that a Chinese electronics executive working on behalf of Singapore-based cloud computing company Megaspeed conspired with other businessmen to divert servers containing Nvidia's high-performance artificial-intelligence chips to China. The Associated Press reports that prosecutors describe the case as a significant chip-diversion prosecution. The allegations remain allegations in an indictment and must be tested in court. The case comes amid US export controls designed to limit China's access to advanced computing technology and renewed debate over enforcement, supply-chain oversight and the global AI race.",
+      "whyItMatters": "The case could influence export-control enforcement, semiconductor supply chains and the relationship between US technology policy and international trade.",
+      "whatHappensNext": "Watch for court proceedings, responses from the accused parties and any new export-control guidance from the US government.",
+      "radiantWavesView": "Technology controls should be enforced through transparent legal processes, while companies need strong supply-chain compliance and clear reporting obligations.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of Justice"
+        }
+      ]
+    },
+    {
+      "title": "UK MPs approve initial £3bn plan to repair crumbling Palace of Westminster",
+      "category": "Europe",
+      "date": "2026-12-08",
+      "image": "assets/europe-energy.jpg",
+      "imageCaption": "Illustrative photograph of European public infrastructure; it does not depict the Palace of Westminster restoration works.",
+      "summary": "British lawmakers have voted for an initial £3 billion refurbishment plan for the Houses of Parliament, with a larger final bill expected as the restoration project develops.",
+      "content": "British lawmakers voted on Tuesday to approve an initial £3 billion plan to refurbish the Palace of Westminster, according to Reuters. The work is intended to address deteriorating infrastructure in one of the country's most recognisable public buildings. The initial sum is not the final projected cost, and further expenditure is expected as the scale and timetable of the restoration become clearer. The project raises questions about heritage protection, parliamentary continuity, public procurement and the long-term cost of maintaining historic public institutions.",
+      "whyItMatters": "The decision involves public spending, preservation of a major heritage site and the practical arrangements needed to keep parliamentary work operating during extensive repairs.",
+      "whatHappensNext": "Watch for the detailed project timetable, procurement arrangements, updated cost estimates and decisions about temporary parliamentary accommodation.",
+      "radiantWavesView": "Large public restoration projects require transparent cost control, independent oversight and clear explanations of how public money is being spent.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Federal Government approves 30% salary increase for health workers from January 2027",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/market.jpeg",
+      "imageCaption": "Illustrative photograph representing Nigeria's health workforce and public services; it does not depict the announcement or a specific hospital.",
+      "summary": "Media reports say the Federal Government has approved a 30 per cent salary increase for health workers from January 2027. The full circular, eligible cadres and implementation details require confirmation.",
+      "content": "Reports on Tuesday said the Federal Government had approved a 30 per cent salary increase for health workers, with implementation expected from January 2027. The available reports did not provide the complete circular, list of eligible cadres, treatment of allowances or details of how the increase will be funded across federal health institutions. The announcement should therefore be treated as a reported approval pending publication of the official implementation document. Health unions, professional bodies and employers will need clarity on which staff are covered and how payroll changes will be applied.",
+      "whyItMatters": "Pay and retention affect staffing levels, service continuity and the ability of public hospitals to recruit and retain skilled health professionals.",
+      "whatHappensNext": "Watch for a formal circular from the relevant ministries, details of eligible workers, the effective date and confirmation of implementation in federal health institutions.",
+      "radiantWavesView": "Workers and the public need transparent information on eligibility, funding and payment dates. An announcement should not be confused with money already received by staff.",
+      "sources": [
+        {
+          "name": "Galaxy Television, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Global markets remain cautious as investors assess AI valuations and await Federal Reserve",
+      "category": "Business",
+      "date": "2026-12-08",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative photograph representing international financial markets; it does not depict a specific trading session.",
+      "summary": "Investors are weighing technology-sector valuations, Nvidia-related export-control concerns and the Federal Reserve's final policy meeting of the year.",
+      "content": "Global markets remained sensitive to technology-sector developments on Tuesday. The Associated Press reported that investors were assessing the scale of spending on artificial-intelligence infrastructure and whether future revenue can justify current valuations. A US indictment alleging diversion of Nvidia AI servers to China has added another layer of scrutiny to semiconductor supply chains. Investors are also awaiting the Federal Reserve's final policy meeting of the year, with interest-rate expectations influencing bond yields, currencies and equity valuations. Market movements remain fluid and should not be interpreted as a settled judgement on the long-term prospects of AI.",
+      "whyItMatters": "Market volatility can affect pension funds, investment portfolios, business financing and currencies, including those in emerging economies.",
+      "whatHappensNext": "Watch for the Federal Reserve statement, corporate disclosures, export-control developments and evidence of returns on AI infrastructure spending.",
+      "radiantWavesView": "Investment narratives should be tested against financial results, transparent disclosures and sustainable productivity gains.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "Reuters, 8 December 2026"
+        }
+      ]
+    },
     {
       "title": "Plateau attacks: reported death toll rises to 102 as security deployment is reviewed",
       "category": "Nigeria",
@@ -319,279 +661,126 @@
           "name": "Associated Press, 8 December 2026"
         }
       ]
-    },
+    }
+  ],
+  "worldNews": [
     {
-      "title": "SERAP urges Ebonyi governor to withdraw reported police petition against eight citizens",
-      "category": "Technology",
+      "title": "Iran says direct US contacts have stopped but diplomacy with Vance remains possible",
+      "category": "World",
       "date": "2026-12-08",
-      "image": "https://pbs.twimg.com/media/HA92dt0bsAIjnYQ.jpg",
-      "imageCaption": "Photograph of NITDA officials at a digital-government meeting. This image illustrates Nigerian digital-governance coverage, not the SERAP case. Photo: NITDA.",
-      "summary": "SERAP says the reported petition seeking police action over critical publications and social-media posts threatens freedom of expression and urges Governor Francis Nwifuru to withdraw it.",
-      "content": "The Socio-Economic Rights and Accountability Project has called on Ebonyi State Governor Francis Nwifuru to withdraw a reported petition submitted by the state Ministry of Information and State Orientation to the police concerning eight citizens. SERAP says the petition reportedly seeks investigation and possible prosecution over publications, including social-media posts and statements critical of public officials. The organisation argues that criminal law and police powers should not be used to intimidate people for peaceful criticism. The petition's full contents and the government's response should be established before conclusions are drawn. The case raises questions about digital speech, public accountability and the boundary between lawful criticism and offences defined by law.",
-      "whyItMatters": "The dispute highlights the importance of protecting freedom of expression while ensuring genuine threats or unlawful conduct are handled through fair legal processes.",
-      "whatHappensNext": "Watch for a response from the Ebonyi State Government, police clarification on the petition and any court proceedings.",
-      "radiantWavesView": "Digital rights include the ability to criticise public authorities without intimidation. Allegations must be tested through transparent procedures and due process.",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative photograph representing Middle East diplomacy and regional tensions; it does not depict the reported interview or a specific negotiation.",
+      "summary": "Iranian Foreign Minister Abbas Araghchi says Tehran has halted direct communication with Washington but remains open to negotiations involving US Vice-President JD Vance and intermediaries.",
+      "content": "Iranian Foreign Minister Abbas Araghchi said in an interview released on Monday that direct contacts with Washington had stopped, while Tehran remained willing to pursue diplomacy with US Vice-President JD Vance and his team. Anadolu reported that Araghchi said communication was now being conducted through mediators and that he remained open to negotiations. He also denied Iranian involvement in the downing of a US fighter jet near the Strait of Hormuz, while US Central Command's preliminary assessment reportedly pointed to friendly fire. The claims come amid sanctions, military tensions and concerns about shipping through the strategic waterway. The interview represents the Iranian government's account; US officials' position and any formal diplomatic response should be followed separately.",
+      "whyItMatters": "The status of US-Iran communication affects regional security, energy markets, shipping routes and the risk of renewed military confrontation.",
+      "whatHappensNext": "Watch for statements from the White House, State Department and US Central Command, as well as any resumption of mediated talks or changes to shipping conditions.",
+      "radiantWavesView": "Statements from either government should be reported as attributed positions. Diplomatic openings are not the same as an agreed ceasefire or settlement.",
       "sources": [
         {
-          "name": "SERAP open letter, 7 December 2026"
-        },
-        {
-          "name": "Ripples Nigeria, 8 December 2026"
-        },
-        {
-          "name": "Vanguard, 8 December 2026"
+          "name": "Anadolu Agency, 8 December 2026"
         }
       ]
     },
     {
-      "title": "NITDA launches automated .gov.ng portal to strengthen security of Nigerian government websites",
-      "category": "Technology",
+      "title": "Gaza storms flood or damage more than 103,000 tents, affecting over 220,000 people",
+      "category": "Africa",
       "date": "2026-12-08",
-      "image": "https://consumerconnectng.com/wp-content/uploads/2026/12/NITDA-at-Launch-of-GOV-NG-Domain-cc.jpg",
-      "imageCaption": "Photograph of NITDA officials and stakeholders at the launch workshop for the automated .gov.ng domain portal. Photo: ConsumerConnect / NITDA.",
-      "summary": "NITDA has introduced an automated .gov.ng domain-registration portal intended to simplify verification, improve official website security and protect the digital identity of government institutions.",
-      "content": "The National Information Technology Development Agency has launched an automated .gov.ng domain-registration portal, according to its stakeholder sensitisation workshop reported on 8 December. The initiative is designed to simplify registration, strengthen institutional verification and help citizens identify authentic government websites. NITDA says a properly governed .gov.ng domain ecosystem can reduce impersonation risks, improve accountability and support more coordinated digital public services. The portal's practical impact will depend on how quickly ministries, departments and agencies adopt it, how verification is enforced and whether outdated or fraudulent domains are addressed.",
-      "whyItMatters": "Government websites are used for public information, identity, payments and essential services. Stronger domain governance can reduce impersonation and improve public confidence, but it is only one part of cybersecurity.",
-      "whatHappensNext": "Watch for implementation guidance, the list of eligible institutions, adoption figures and public advice on identifying official government websites.",
-      "radiantWavesView": "Digital trust requires more than a secure web address: institutions must also protect data, maintain systems, respond to vulnerabilities and communicate transparently when incidents occur.",
-      "sources": [
-        {
-          "name": "NITDA"
-        },
-        {
-          "name": "Voice of Nigeria, 7 December 2026"
-        },
-        {
-          "name": "ConsumerConnect, 8 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Plateau killings: Presidency orders investigation as community reports 98 victims buried",
-      "category": "Nigeria",
-      "date": "2026-12-08",
-      "image": "assets/leaders/tinubu.jpg",
-      "imageCaption": "File portrait of President Bola Tinubu. It illustrates the government response, not the attacks or burial. Photo: RadiantWaves archive.",
-      "summary": "A community association says 98 people were buried after attacks in Barkin Ladi and 11 remain missing. The Presidency separately confirms that Tinubu has ordered an investigation and additional security deployment.",
-      "content": "The Berom Youth Moulders Association says 98 people killed in attacks in Barkin Ladi Local Government Area were buried on Sunday and 11 others remain missing. The association's reported figures have not been independently confirmed as a final official toll. The Associated Press reported that Amnesty International Nigeria had earlier cited at least 72 deaths, while the community association gave a higher figure. The Presidency's 7 December statement confirms that President Bola Tinubu ordered a full investigation and directed the military, police and intelligence agencies to deploy additional personnel and arrest those responsible. Governor Caleb Mutfwang has announced movement restrictions in the affected area. The identity of the attackers and their motive have not been established in the reports reviewed.",
-      "whyItMatters": "The immediate priorities are civilian protection, humanitarian support for affected families, transparent casualty verification and lawful investigation.",
-      "whatHappensNext": "Watch for an independently verified casualty assessment, security deployment details, humanitarian assistance and information about displaced residents.",
-      "radiantWavesView": "Presidential directives must be assessed by measurable protection, transparent investigations and support reaching affected communities. The reported casualty figure remains attributed, not a final official count.",
-      "sources": [
-        {
-          "name": "The State House, 7 December 2026"
-        },
-        {
-          "name": "Associated Press, 7 December 2026"
-        },
-        {
-          "name": "Amnesty International Nigeria"
-        },
-        {
-          "name": "Berom Youth Moulders Association"
-        }
-      ]
-    },
-    {
-      "title": "33.5 million Nigerians projected to face acute food insecurity as humanitarian food aid falls",
-      "category": "Nigeria",
-      "date": "2026-12-08",
-      "image": "https://punchng.com/cdn-cgi/image/width%3D768%2Cquality%3D75%2Cformat%3Dauto%2Cfit%3Dscale-down/https%3A/cdn.punchng.com/wp-content/uploads/2016/04/14224457/Foodstuffs.jpg",
-      "imageCaption": "File photograph of foodstuffs in a Nigerian market, published in 2016. It illustrates food prices and household food access; it is not a photograph of the 2026–27 hunger assessment. Photo: PUNCH archive.",
-      "summary": "A FAO–WFP outlook projects 33.5 million people across 26 states and the FCT could face crisis-level food insecurity or worse between June and August 2027. Food-security humanitarian assistance reportedly fell 74 per cent between 2022 and 2025.",
-      "content": "A Food and Agriculture Organization–World Food Programme Hunger Hotspots report projects that 33.5 million Nigerians, about 16 per cent of the population analysed across 26 states and the Federal Capital Territory, could face acute food insecurity at Crisis level or worse between June and August 2027. The PUNCH reported on 8 December that humanitarian assistance for food security and nutrition fell from US$505 million in 2022 to US$130 million in 2025, a decline of approximately 74 per cent. The FAO is seeking US$95 million in 2027 to assist 3.5 million Nigerians through emergency and resilience programmes. The report identifies conflict, displacement, high food prices, insecurity along trade corridors and disrupted farming as key pressures. The projection is a warning about the coming lean season, not a count of people currently experiencing famine.",
-      "whyItMatters": "The projection points to pressure on household purchasing power, farming livelihoods, nutrition services and humanitarian operations, especially in conflict-affected northern states.",
-      "whatHappensNext": "Watch for government and donor funding commitments, the FAO appeal response, food-price trends, agricultural production and updated Cadre Harmonisé assessments.",
-      "radiantWavesView": "Food insecurity cannot be addressed through emergency aid alone. Protection of farming communities, functioning markets, nutrition services and support for resilient livelihoods are all essential.",
-      "sources": [
-        {
-          "name": "FAO–WFP Hunger Hotspots Outlook, December 2026–May 2027"
-        },
-        {
-          "name": "FAO Global Emergency and Resilience Appeal 2027"
-        },
-        {
-          "name": "The PUNCH, 8 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "NITDA launches automated .gov.ng portal to strengthen security of Nigerian government websites",
-      "category": "Technology",
-      "date": "2026-12-08",
-      "image": "https://consumerconnectng.com/wp-content/uploads/2026/12/NITDA-at-Launch-of-GOV-NG-Domain-cc.jpg",
-      "imageCaption": "Photograph of NITDA officials and stakeholders at the launch workshop for the automated .gov.ng domain portal. Photo: ConsumerConnect / NITDA.",
-      "summary": "NITDA has introduced an automated .gov.ng domain-registration portal intended to simplify verification, improve official website security and protect the digital identity of government institutions.",
-      "content": "The National Information Technology Development Agency has launched an automated .gov.ng domain-registration portal, according to its stakeholder sensitisation workshop reported on 8 December. The initiative is designed to simplify registration, strengthen institutional verification and help citizens identify authentic government websites. NITDA says a properly governed .gov.ng domain ecosystem can reduce impersonation risks, improve accountability and support more coordinated digital public services. The portal's practical impact will depend on how quickly ministries, departments and agencies adopt it, how verification is enforced and whether outdated or fraudulent domains are addressed.",
-      "whyItMatters": "Government websites are used for public information, identity, payments and essential services. Stronger domain governance can reduce impersonation and improve public confidence, but it is only one part of cybersecurity.",
-      "whatHappensNext": "Watch for implementation guidance, the list of eligible institutions, adoption figures and public advice on identifying official government websites.",
-      "radiantWavesView": "Digital trust requires more than a secure web address: institutions must also protect data, maintain systems, respond to vulnerabilities and communicate transparently when incidents occur.",
-      "sources": [
-        {
-          "name": "NITDA"
-        },
-        {
-          "name": "Voice of Nigeria, 7 December 2026"
-        },
-        {
-          "name": "ConsumerConnect, 8 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "US lawmakers examine Nvidia's controls after release of testimony on AI-chip exports to China",
-      "category": "USA",
-      "date": "2026-12-08",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200",
-      "imageCaption": "Illustrative close-up of electronic circuitry, not a photograph of Nvidia's chips or the congressional interview.",
-      "summary": "Reuters reports that a 183-page transcript of Nvidia general counsel Tim Teter's testimony describes gaps in export-control oversight and limited visibility over some overseas GPU destinations.",
-      "content": "US House committees have released a 183-page transcript of an interview with Nvidia general counsel Tim Teter as lawmakers examine how advanced AI chips reached China despite US export restrictions. Reuters reported on 8 December that Teter said responsibility for export controls was shared across several departments and that Nvidia could not track the location or end user of every overseas GPU. He said the company was enrolling more than 100,000 GPUs in its Fleet Intelligence system. Teter also described Nvidia's decision to block customer Megaspeed and its Malaysian affiliate after an inspection could not be completed satisfactorily. The testimony raises questions about compliance systems and enforcement, but it does not by itself establish that Nvidia knowingly violated export laws.",
-      "whyItMatters": "The case sits at the intersection of US national security, global semiconductor supply chains, AI competition and the practical enforcement of export restrictions.",
-      "whatHappensNext": "Watch for further congressional findings, any response from Nvidia, regulatory action and changes to US licensing or chip-tracking requirements.",
-      "radiantWavesView": "Export controls are only effective when rules, corporate compliance systems and enforcement work together. Allegations and testimony must be distinguished from formal legal findings.",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative photograph representing displacement and humanitarian conditions in Gaza; it is not a photograph of the latest storm. File image: RadiantWaves archive.",
+      "summary": "Reuters reports that heavy rain and strong winds have flooded or damaged around 103,600 tents in Gaza over the past week, affecting more than 220,000 people across displacement sites.",
+      "content": "More than 103,600 tents sheltering displaced Palestinians in Gaza have been flooded or damaged by heavy rain and strong winds over the past week, according to local authorities cited by Reuters. The reported damage has affected more than 220,000 people, and over 1,000 displacement sites have been declared disaster areas. Authorities have called for humanitarian corridors and the entry of heavy machinery, pumps, fuel, prefabricated shelters and construction materials. Al Jazeera's reporting from Gaza describes families trying to remove floodwater from tents and salvage bedding and clothing. The figures come from local authorities and humanitarian reporting; needs and damage assessments may change as access improves.",
+      "whyItMatters": "The weather emergency compounds displacement, damaged housing, limited sanitation and pressure on medical services. Children, older people and people with disabilities face particular risks in flooded temporary shelters.",
+      "whatHappensNext": "Watch for OCHA and humanitarian agency assessments, access for shelter supplies and machinery, and emergency support for families in affected camps.",
+      "radiantWavesView": "Humanitarian response must prioritise safe shelter, clean water, sanitation, medical access and protection for displaced civilians, irrespective of political or military affiliation.",
       "sources": [
         {
           "name": "Reuters, 8 December 2026"
         },
         {
-          "name": "US House Foreign Affairs Committee"
+          "name": "Al Jazeera, 7 December 2026"
         },
         {
-          "name": "US House Select Committee on the Chinese Communist Party"
+          "name": "The Guardian, 7 December 2026"
         }
       ]
     },
     {
-      "title": "South Africa continues phased recovery of port terminals after cyber incident",
+      "title": "Israel: Eisenkot's proposed government awaits Knesset confidence vote",
+      "category": "World",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative image representing Israeli political developments; it does not depict the Knesset vote or the proposed cabinet.",
+      "summary": "Opposition leader Gadi Eisenkot says he has formed a government and notified President Isaac Herzog. The Knesset must hold a confidence vote within seven days; the proposed coalition does not yet have a confirmed majority.",
+      "content": "Israeli opposition leader Gadi Eisenkot has notified President Isaac Herzog that he has formed a government, moving the country towards a possible change of administration. The Associated Press reports that the proposed coalition has agreements covering 47 seats, below the 61-seat majority in the 120-member Knesset. It may rely on outside support or abstentions from Arab-led parties while negotiations with ultra-Orthodox factions continue. The Knesset must vote within seven days of the notification. If Eisenkot fails to secure approval, Benjamin Netanyahu could be given another opportunity to form a government, or new elections could follow. The announcement is therefore a step in the formation process, not confirmation that Eisenkot has taken office.",
+      "whyItMatters": "The vote could reshape Israel's domestic political direction and influence decisions on the Gaza ceasefire, regional security, judicial reform and relations with Palestinian communities.",
+      "whatHappensNext": "Watch for the Knesset confidence vote, coalition negotiations and any formal transfer of power.",
+      "radiantWavesView": "Formation announcements should be distinguished from parliamentary approval. The next decisive procedural step is the confidence vote.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "The Times of Israel, 7 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Sudan: IOM records 1,830 new displacements across Kordofan in one day",
       "category": "Africa",
       "date": "2026-12-08",
-      "image": "https://www.sanews.gov.za/sites/default/files/styles/story_800w/public/images/news_story_template/202612/transnetprt-pier-1-picture-website.jpg?itok=Y4ZJ0MdI",
-      "imageCaption": "Photograph of Durban Container Terminal Pier 1, supplied by South African Government News. It shows the port facility, not the cyber incident.",
-      "summary": "Transnet says recovery work is under way after malicious software disrupted its NAVIS terminal operating system and affected five container terminals.",
-      "content": "Transnet Port Terminals declared force majeure on 6 December after malicious software led it to isolate the NAVIS terminal operating system as a precaution. The operator said the threat had been contained and recovery work had begun across five container terminals nationally. The Durban Gateway Terminal was not affected because it uses separate systems. South African authorities and Transnet have described a phased restoration process; the company has not yet established in the cited statement that every terminal and service has returned to normal. The incident highlights the exposure of trade infrastructure to cyber disruption.",
-      "whyItMatters": "Port interruptions can delay cargo, increase logistics costs and affect exporters and importers across the region.",
-      "whatHappensNext": "Watch for Transnet's confirmation of full restoration, forensic findings, data-integrity checks and plans to strengthen operational technology security.",
-      "radiantWavesView": "Critical infrastructure needs tested recovery plans, secure system separation and clear public updates. A contained threat does not automatically mean normal operations have resumed.",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/05/03/thumbs_b_c_60dd05ec071c30c8ca0876109eb3d5e8.jpg",
+      "imageCaption": "Archive photograph of displaced Sudanese families in North Kordofan, published by Anadolu Agency in May 2026. It is not a photograph of the latest displacement. Photo: Anadolu Agency.",
+      "summary": "The International Organization for Migration says 1,830 people fled areas across North, West and South Kordofan on 6 December as insecurity worsened.",
+      "content": "The International Organization for Migration says its displacement tracking teams recorded 1,830 people leaving communities in Sudan's three Kordofan states on 6 December. The agency's breakdown was 1,075 people from North Kordofan, 315 from West Kordofan and 440 from South Kordofan. Some families moved within their own state while others crossed into another locality. The IOM described the situation as tense and volatile and said it was monitoring developments. It estimated that about 382,252 people had been displaced from the three Kordofan states during the year to 25 October 2026. These figures reflect recorded displacement movements and are not a complete count of everyone forced from home.",
+      "whyItMatters": "Repeated displacement disrupts access to healthcare, education, food and livelihoods while increasing pressure on host communities and humanitarian agencies.",
+      "whatHappensNext": "Watch for further IOM displacement tracking, safe humanitarian access and measures to protect civilians.",
+      "radiantWavesView": "Displacement figures should always include their date and geographic scope. Civilian protection and humanitarian access remain urgent priorities.",
       "sources": [
         {
-          "name": "Transnet Port Terminals media statement, 6 December 2026"
+          "name": "International Organization for Migration, 8 December 2026"
         },
         {
-          "name": "South African Government News"
-        },
-        {
-          "name": "Associated Press"
+          "name": "Anadolu Agency, 8 December 2026"
         }
       ]
     },
     {
-      "title": "Human Rights Watch alleges UAE-linked training of Colombian fighters for Sudan's RSF",
-      "category": "Africa",
-      "date": "2026-12-07",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6afb596b6410f-1794857323.jpg?quality=80&resize=770%2C513",
-      "imageCaption": "File photograph published by Al Jazeera showing a Sudanese Rapid Support Forces fighter; it does not depict the alleged training sites or the individuals interviewed by Human Rights Watch. Photo: Hussein Malla/AP.",
-      "summary": "Human Rights Watch says interviews with Colombian contractors and former RSF officers point to training and operational support linked to the UAE. Abu Dhabi has repeatedly denied supporting either side in Sudan's war.",
-      "content": "Human Rights Watch has published findings alleging that the United Arab Emirates trained Colombian military contractors who were deployed to fight alongside Sudan's paramilitary Rapid Support Forces. In its 7 December explainer, Al Jazeera reported that the rights group based its investigation on interviews with seven Colombian fighters and 11 former RSF officers, among other sources. The accounts described training at facilities in the UAE and alleged instructions linked to Emirati personnel. The allegations have not been independently adjudicated. The UAE has repeatedly denied providing weapons, drones or mercenaries to either side in Sudan's conflict and says its role is humanitarian. The RSF and Sudanese Armed Forces have both faced accusations of serious violations during the war. Human Rights Watch has called for scrutiny and investigations.",
-      "whyItMatters": "The allegations, if substantiated, would raise serious questions about external involvement in Sudan's war and the responsibility of states to prevent support for abuses. The conflict continues to devastate civilians and obstruct humanitarian relief.",
-      "whatHappensNext": "Watch for any detailed UAE response to the specific findings, further evidence from Human Rights Watch, independent investigations and diplomatic action by governments concerned.",
-      "radiantWavesView": "RadiantWaves reports the findings as allegations by a named human-rights organisation, not as an established legal finding. The UAE's denials and the need for independent verification must remain part of the coverage.",
+      "title": "US sanctions network accused of helping transport Iranian oil",
+      "category": "USA",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative image of oil shipping and the Middle East energy trade; it does not depict a sanctioned vessel or company.",
+      "summary": "The US Treasury has announced sanctions against a network it says helped move Iranian oil through front companies and deceptive shipping practices. The allegations have not been tested in court.",
+      "content": "The US Treasury Department announced new sanctions on Tuesday targeting a network it accuses of facilitating the transport of Iranian oil. The Associated Press reported that the department identified Viktor Baranskyi, a Ukrainian-born figure who later became a Russian national, as allegedly leading front companies involved in moving hundreds of millions of dollars' worth of oil. US officials also alleged that the network used deceptive shipping practices. The sanctions form part of Washington's broader campaign to restrict Iranian oil revenue. The allegations are the US government's stated basis for the measures and should not be presented as judicial findings. The development comes amid wider US-Iran tensions and uncertainty over diplomatic contacts.",
+      "whyItMatters": "Sanctions can affect shipping, insurance, energy trading and financial institutions, with possible implications for oil supply and regional diplomacy.",
+      "whatHappensNext": "Watch for any response from the named individuals or companies, further Treasury designations and the effect on oil transport and insurance.",
+      "radiantWavesView": "Sanctions announcements should be reported with clear attribution and without treating government allegations as court-established facts.",
       "sources": [
         {
-          "name": "Human Rights Watch, 7 December 2026"
+          "name": "Associated Press, 8 December 2026"
         },
         {
-          "name": "Al Jazeera, 7 December 2026"
+          "name": "US Department of the Treasury, 8 December 2026"
         }
       ]
     },
     {
-      "title": "UN warns renewed fighting in eastern DR Congo is driving fresh displacement",
-      "category": "Africa",
-      "date": "2026-12-07",
-      "image": "https://cdn.who.int/media/images/default-source/emergencies-and-disasters/2026---ebola-outbreak---drc/response-to-ebola-outbreak-in-dr-congo-2026.tmb-1200v.jpg",
-      "imageCaption": "WHO photograph of health personnel supporting the 2026 Ebola response in the Democratic Republic of the Congo; not a photograph of the latest displacement.",
-      "summary": "UNICEF says renewed violence in South Kivu has forced families to flee towards Burundi, warning that children and displaced communities need urgent protection and assistance.",
-      "content": "The United Nations Children's Fund has warned that violence has again intensified in eastern Democratic Republic of the Congo, a year after earlier fighting drove large numbers of people from their homes. A UN news brief published on 7 December says families have fled South Kivu towards Burundi, where children and caregivers face risks linked to displacement, interrupted schooling, poor shelter and limited access to basic services. The renewed insecurity adds pressure to an already fragile humanitarian situation and complicates public-health work in the region. Humanitarian agencies have called for safe access and sustained support for affected families. This development is separate from the Ebola response story already being tracked in the bulletin.",
-      "whyItMatters": "Repeated displacement puts children at risk of family separation, disease, interrupted education and exploitation. Humanitarian access is essential to prevent further deterioration.",
-      "whatHappensNext": "Watch for UNHCR and UNICEF displacement updates, access for aid organisations and any regional diplomatic or security response.",
-      "radiantWavesView": "RadiantWaves will continue to distinguish verified humanitarian updates from unconfirmed claims and highlight the needs of displaced civilians.",
-      "sources": [
-        {
-          "name": "UNICEF"
-        },
-        {
-          "name": "United Nations News, 7 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "133 countries pledge renewed commitment to international humanitarian law at Jordan conference",
-      "category": "World",
-      "date": "2026-12-07",
-      "image": "https://cdn.jwplayer.com/v2/media/WOI0SMJ9/poster.jpg?thumbnail_version=1&width=320",
-      "imageCaption": "Image from The National's video report showing world leaders renewing calls to uphold humanitarian law at the Jordan summit. Video: The National.",
-      "summary": "More than 130 countries have backed a renewed commitment to the laws of war at a high-level conference in Jordan, as the UN chief warns of widespread violations affecting civilians.",
-      "content": "More than 130 countries took part in the Humanity in War conference near the Dead Sea in Jordan, where governments renewed their commitment to international humanitarian law. The National reported that 133 states backed a joint communiqué intended to place the laws of war at the centre of military professionalism and state responsibility. UN Secretary-General António Guterres warned that the world faces a full-scale assault on humanitarian law, citing civilian killings, attacks on hospitals and schools, obstruction of aid and the use of hunger in conflict. The conference brought attention to conflicts including Gaza, Ukraine, Sudan and Myanmar. The declaration is a political commitment; its effectiveness will depend on whether governments translate it into compliance, independent investigations and accountability for violations.",
-      "whyItMatters": "International humanitarian law is intended to protect civilians, medical personnel, detainees and humanitarian operations during armed conflict. Public pledges matter only if they change conduct on the ground.",
-      "whatHappensNext": "Watch for the conference declaration's implementation steps, national commitments, humanitarian access and independent reporting of alleged violations.",
-      "radiantWavesView": "RadiantWaves supports consistent application of humanitarian law in every conflict. Civilian protection should not depend on political alliances or the identity of the parties involved.",
-      "sources": [
-        {
-          "name": "The National, 7 December 2026"
-        },
-        {
-          "name": "Anadolu Agency, 7 December 2026"
-        },
-        {
-          "name": "Al Jazeera, 7 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Le Pen signals she may avoid toppling government as France's 2027 budget talks intensify",
+      "title": "UK MPs approve initial £3bn plan to repair crumbling Palace of Westminster",
       "category": "Europe",
-      "date": "2026-12-07",
-      "image": "assets/leaders/marine-le-pen.jpg",
-      "imageCaption": "File portrait of Marine Le Pen; not a photograph of her latest comments. Photo: RadiantWaves archive.",
-      "summary": "Marine Le Pen says a 'bad' 2027 budget is better than no budget, suggesting the National Rally may avoid bringing down Lecornu's government if that would prolong the budget crisis.",
-      "content": "Marine Le Pen said on Monday that a flawed 2027 budget would be preferable to leaving France without an approved budget, according to Reuters. Her comments come as Prime Minister Sébastien Lecornu seeks a parliamentary route through the state and social-security budget negotiations. The National Rally's position is politically significant because its votes could influence whether the government survives motions of no confidence. Le Pen's remarks do not constitute a formal agreement with the government or an endorsement of its budget proposals. The final outcome will depend on parliamentary negotiations, amendments and the government's choice of procedure.",
-      "whyItMatters": "The budget dispute affects the stability of the government, public spending, taxes, pensions and confidence in France's fiscal management.",
-      "whatHappensNext": "Watch for the National Rally's formal voting position, parliamentary amendments and any government decision to use Article 49.3.",
-      "radiantWavesView": "RadiantWaves treats Le Pen's comments as a political signal, not a confirmed deal or guarantee that the budget will pass.",
+      "date": "2026-12-08",
+      "image": "assets/europe-energy.jpg",
+      "imageCaption": "Illustrative photograph of European public infrastructure; it does not depict the Palace of Westminster restoration works.",
+      "summary": "British lawmakers have voted for an initial £3 billion refurbishment plan for the Houses of Parliament, with a larger final bill expected as the restoration project develops.",
+      "content": "British lawmakers voted on Tuesday to approve an initial £3 billion plan to refurbish the Palace of Westminster, according to Reuters. The work is intended to address deteriorating infrastructure in one of the country's most recognisable public buildings. The initial sum is not the final projected cost, and further expenditure is expected as the scale and timetable of the restoration become clearer. The project raises questions about heritage protection, parliamentary continuity, public procurement and the long-term cost of maintaining historic public institutions.",
+      "whyItMatters": "The decision involves public spending, preservation of a major heritage site and the practical arrangements needed to keep parliamentary work operating during extensive repairs.",
+      "whatHappensNext": "Watch for the detailed project timetable, procurement arrangements, updated cost estimates and decisions about temporary parliamentary accommodation.",
+      "radiantWavesView": "Large public restoration projects require transparent cost control, independent oversight and clear explanations of how public money is being spent.",
       "sources": [
         {
-          "name": "Reuters, 7 December 2026"
-        },
-        {
-          "name": "Le Figaro, 7 December 2026"
+          "name": "Reuters, 8 December 2026"
         }
       ]
     },
-    {
-      "title": "SSANU declares trade dispute over withheld salaries and outstanding university entitlements",
-      "category": "Education",
-      "date": "2026-12-07",
-      "image": "https://www.thestar.ng/oalsejee/2022/12/82056023-B9D5-48E4-AFE9-BC61CC658687.jpeg",
-      "imageCaption": "Archive photograph of a Nigerian university staff meeting; it is not an image of the union's December 2026 meeting.",
-      "summary": "The Senior Staff Association of Nigerian Universities says it will formally declare a trade dispute over two months of withheld salaries from the 2022 strike and other unpaid entitlements.",
-      "content": "SSANU says it has resolved to formally declare a trade dispute with the Federal Government through the Ministry of Labour and Employment over two months of salaries withheld following the 2022 industrial action. In a communiqué from its 57th National Executive Council meeting at Usmanu Danfodiyo University, Sokoto, the union also demanded outstanding arrears from the 25 and 35 per cent salary awards approved in 2023, payment of the ₦70,000 transport allowance, and resolution of discrepancies in other allowances. The union acknowledged that funds had been released for some Consolidated Non-Teaching Tools Allowance arrears covering January to October 2026, but said payment shortfalls and other issues remain. SSANU has warned it may use lawful trade-union mechanisms if the outstanding matters are not resolved. The declaration of a trade dispute should not be confused with confirmation that a strike has begun.",
-      "whyItMatters": "The dispute could affect university administration and student services if negotiations deteriorate. It also raises broader questions about implementation of agreements and the financial position of non-teaching staff.",
-      "whatHappensNext": "Watch for formal notification to the Labour Ministry, a government response, negotiations and any separate strike notice.",
-      "radiantWavesView": "RadiantWaves will report any industrial action only when the union formally announces it, and will distinguish outstanding claims from amounts confirmed as paid.",
-      "sources": [
-        {
-          "name": "The Nation, 7 December 2026"
-        },
-        {
-          "name": "THISDAY, 7 December 2026"
-        },
-        {
-          "name": "New National Star"
-        }
-      ]
-    }
-  ],
-  "worldNews": [
     {
       "title": "Kenyan court nullifies US health funding pact over constitutional and medical-data concerns",
       "category": "Africa",
@@ -845,6 +1034,66 @@
   ],
   "usaNews": [
     {
+      "title": "US sanctions network accused of helping transport Iranian oil",
+      "category": "USA",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative image of oil shipping and the Middle East energy trade; it does not depict a sanctioned vessel or company.",
+      "summary": "The US Treasury has announced sanctions against a network it says helped move Iranian oil through front companies and deceptive shipping practices. The allegations have not been tested in court.",
+      "content": "The US Treasury Department announced new sanctions on Tuesday targeting a network it accuses of facilitating the transport of Iranian oil. The Associated Press reported that the department identified Viktor Baranskyi, a Ukrainian-born figure who later became a Russian national, as allegedly leading front companies involved in moving hundreds of millions of dollars' worth of oil. US officials also alleged that the network used deceptive shipping practices. The sanctions form part of Washington's broader campaign to restrict Iranian oil revenue. The allegations are the US government's stated basis for the measures and should not be presented as judicial findings. The development comes amid wider US-Iran tensions and uncertainty over diplomatic contacts.",
+      "whyItMatters": "Sanctions can affect shipping, insurance, energy trading and financial institutions, with possible implications for oil supply and regional diplomacy.",
+      "whatHappensNext": "Watch for any response from the named individuals or companies, further Treasury designations and the effect on oil transport and insurance.",
+      "radiantWavesView": "Sanctions announcements should be reported with clear attribution and without treating government allegations as court-established facts.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of the Treasury, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "US indictment alleges Nvidia AI servers were diverted to China",
+      "category": "Technology",
+      "date": "2026-12-08",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of AI computing infrastructure; it does not depict the accused company, servers or alleged shipment.",
+      "summary": "US prosecutors allege that a Chinese electronics executive working with Singapore-based Megaspeed conspired to divert servers containing Nvidia AI chips to China.",
+      "content": "The US Justice Department has unsealed an indictment alleging that a Chinese electronics executive working on behalf of Singapore-based cloud computing company Megaspeed conspired with other businessmen to divert servers containing Nvidia's high-performance artificial-intelligence chips to China. The Associated Press reports that prosecutors describe the case as a significant chip-diversion prosecution. The allegations remain allegations in an indictment and must be tested in court. The case comes amid US export controls designed to limit China's access to advanced computing technology and renewed debate over enforcement, supply-chain oversight and the global AI race.",
+      "whyItMatters": "The case could influence export-control enforcement, semiconductor supply chains and the relationship between US technology policy and international trade.",
+      "whatHappensNext": "Watch for court proceedings, responses from the accused parties and any new export-control guidance from the US government.",
+      "radiantWavesView": "Technology controls should be enforced through transparent legal processes, while companies need strong supply-chain compliance and clear reporting obligations.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of Justice"
+        }
+      ]
+    },
+    {
+      "title": "Global markets remain cautious as investors assess AI valuations and await Federal Reserve",
+      "category": "Business",
+      "date": "2026-12-08",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative photograph representing international financial markets; it does not depict a specific trading session.",
+      "summary": "Investors are weighing technology-sector valuations, Nvidia-related export-control concerns and the Federal Reserve's final policy meeting of the year.",
+      "content": "Global markets remained sensitive to technology-sector developments on Tuesday. The Associated Press reported that investors were assessing the scale of spending on artificial-intelligence infrastructure and whether future revenue can justify current valuations. A US indictment alleging diversion of Nvidia AI servers to China has added another layer of scrutiny to semiconductor supply chains. Investors are also awaiting the Federal Reserve's final policy meeting of the year, with interest-rate expectations influencing bond yields, currencies and equity valuations. Market movements remain fluid and should not be interpreted as a settled judgement on the long-term prospects of AI.",
+      "whyItMatters": "Market volatility can affect pension funds, investment portfolios, business financing and currencies, including those in emerging economies.",
+      "whatHappensNext": "Watch for the Federal Reserve statement, corporate disclosures, export-control developments and evidence of returns on AI infrastructure spending.",
+      "radiantWavesView": "Investment narratives should be tested against financial results, transparent disclosures and sustainable productivity gains.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "Reuters, 8 December 2026"
+        }
+      ]
+    },
+    {
       "title": "Wall Street steadies as investors weigh AI valuations and await Federal Reserve decision",
       "category": "Business",
       "date": "2026-12-08",
@@ -1002,6 +1251,43 @@
   ],
   "asiaNews": [
     {
+      "title": "Iran says direct US contacts have stopped but diplomacy with Vance remains possible",
+      "category": "World",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative photograph representing Middle East diplomacy and regional tensions; it does not depict the reported interview or a specific negotiation.",
+      "summary": "Iranian Foreign Minister Abbas Araghchi says Tehran has halted direct communication with Washington but remains open to negotiations involving US Vice-President JD Vance and intermediaries.",
+      "content": "Iranian Foreign Minister Abbas Araghchi said in an interview released on Monday that direct contacts with Washington had stopped, while Tehran remained willing to pursue diplomacy with US Vice-President JD Vance and his team. Anadolu reported that Araghchi said communication was now being conducted through mediators and that he remained open to negotiations. He also denied Iranian involvement in the downing of a US fighter jet near the Strait of Hormuz, while US Central Command's preliminary assessment reportedly pointed to friendly fire. The claims come amid sanctions, military tensions and concerns about shipping through the strategic waterway. The interview represents the Iranian government's account; US officials' position and any formal diplomatic response should be followed separately.",
+      "whyItMatters": "The status of US-Iran communication affects regional security, energy markets, shipping routes and the risk of renewed military confrontation.",
+      "whatHappensNext": "Watch for statements from the White House, State Department and US Central Command, as well as any resumption of mediated talks or changes to shipping conditions.",
+      "radiantWavesView": "Statements from either government should be reported as attributed positions. Diplomatic openings are not the same as an agreed ceasefire or settlement.",
+      "sources": [
+        {
+          "name": "Anadolu Agency, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "US indictment alleges Nvidia AI servers were diverted to China",
+      "category": "Technology",
+      "date": "2026-12-08",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of AI computing infrastructure; it does not depict the accused company, servers or alleged shipment.",
+      "summary": "US prosecutors allege that a Chinese electronics executive working with Singapore-based Megaspeed conspired to divert servers containing Nvidia AI chips to China.",
+      "content": "The US Justice Department has unsealed an indictment alleging that a Chinese electronics executive working on behalf of Singapore-based cloud computing company Megaspeed conspired with other businessmen to divert servers containing Nvidia's high-performance artificial-intelligence chips to China. The Associated Press reports that prosecutors describe the case as a significant chip-diversion prosecution. The allegations remain allegations in an indictment and must be tested in court. The case comes amid US export controls designed to limit China's access to advanced computing technology and renewed debate over enforcement, supply-chain oversight and the global AI race.",
+      "whyItMatters": "The case could influence export-control enforcement, semiconductor supply chains and the relationship between US technology policy and international trade.",
+      "whatHappensNext": "Watch for court proceedings, responses from the accused parties and any new export-control guidance from the US government.",
+      "radiantWavesView": "Technology controls should be enforced through transparent legal processes, while companies need strong supply-chain compliance and clear reporting obligations.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of Justice"
+        }
+      ]
+    },
+    {
       "title": "China tunnel fire kills 26, prompting scrutiny of transport safety",
       "category": "Asia",
       "date": "2026-12-06",
@@ -1023,6 +1309,43 @@
     }
   ],
   "europeNews": [
+    {
+      "title": "UK MPs approve initial £3bn plan to repair crumbling Palace of Westminster",
+      "category": "Europe",
+      "date": "2026-12-08",
+      "image": "assets/europe-energy.jpg",
+      "imageCaption": "Illustrative photograph of European public infrastructure; it does not depict the Palace of Westminster restoration works.",
+      "summary": "British lawmakers have voted for an initial £3 billion refurbishment plan for the Houses of Parliament, with a larger final bill expected as the restoration project develops.",
+      "content": "British lawmakers voted on Tuesday to approve an initial £3 billion plan to refurbish the Palace of Westminster, according to Reuters. The work is intended to address deteriorating infrastructure in one of the country's most recognisable public buildings. The initial sum is not the final projected cost, and further expenditure is expected as the scale and timetable of the restoration become clearer. The project raises questions about heritage protection, parliamentary continuity, public procurement and the long-term cost of maintaining historic public institutions.",
+      "whyItMatters": "The decision involves public spending, preservation of a major heritage site and the practical arrangements needed to keep parliamentary work operating during extensive repairs.",
+      "whatHappensNext": "Watch for the detailed project timetable, procurement arrangements, updated cost estimates and decisions about temporary parliamentary accommodation.",
+      "radiantWavesView": "Large public restoration projects require transparent cost control, independent oversight and clear explanations of how public money is being spent.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Israel: Eisenkot's proposed government awaits Knesset confidence vote",
+      "category": "World",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative image representing Israeli political developments; it does not depict the Knesset vote or the proposed cabinet.",
+      "summary": "Opposition leader Gadi Eisenkot says he has formed a government and notified President Isaac Herzog. The Knesset must hold a confidence vote within seven days; the proposed coalition does not yet have a confirmed majority.",
+      "content": "Israeli opposition leader Gadi Eisenkot has notified President Isaac Herzog that he has formed a government, moving the country towards a possible change of administration. The Associated Press reports that the proposed coalition has agreements covering 47 seats, below the 61-seat majority in the 120-member Knesset. It may rely on outside support or abstentions from Arab-led parties while negotiations with ultra-Orthodox factions continue. The Knesset must vote within seven days of the notification. If Eisenkot fails to secure approval, Benjamin Netanyahu could be given another opportunity to form a government, or new elections could follow. The announcement is therefore a step in the formation process, not confirmation that Eisenkot has taken office.",
+      "whyItMatters": "The vote could reshape Israel's domestic political direction and influence decisions on the Gaza ceasefire, regional security, judicial reform and relations with Palestinian communities.",
+      "whatHappensNext": "Watch for the Knesset confidence vote, coalition negotiations and any formal transfer of power.",
+      "radiantWavesView": "Formation announcements should be distinguished from parliamentary approval. The next decisive procedural step is the confidence vote.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "The Times of Israel, 7 December 2026"
+        }
+      ]
+    },
     {
       "title": "France: Lecornu uses Article 49.3 to advance 2027 social-security budget",
       "category": "Europe",
@@ -1217,6 +1540,69 @@
     }
   ],
   "africaNews": [
+    {
+      "title": "Sudan: IOM records 1,830 new displacements across Kordofan in one day",
+      "category": "Africa",
+      "date": "2026-12-08",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/05/03/thumbs_b_c_60dd05ec071c30c8ca0876109eb3d5e8.jpg",
+      "imageCaption": "Archive photograph of displaced Sudanese families in North Kordofan, published by Anadolu Agency in May 2026. It is not a photograph of the latest displacement. Photo: Anadolu Agency.",
+      "summary": "The International Organization for Migration says 1,830 people fled areas across North, West and South Kordofan on 6 December as insecurity worsened.",
+      "content": "The International Organization for Migration says its displacement tracking teams recorded 1,830 people leaving communities in Sudan's three Kordofan states on 6 December. The agency's breakdown was 1,075 people from North Kordofan, 315 from West Kordofan and 440 from South Kordofan. Some families moved within their own state while others crossed into another locality. The IOM described the situation as tense and volatile and said it was monitoring developments. It estimated that about 382,252 people had been displaced from the three Kordofan states during the year to 25 October 2026. These figures reflect recorded displacement movements and are not a complete count of everyone forced from home.",
+      "whyItMatters": "Repeated displacement disrupts access to healthcare, education, food and livelihoods while increasing pressure on host communities and humanitarian agencies.",
+      "whatHappensNext": "Watch for further IOM displacement tracking, safe humanitarian access and measures to protect civilians.",
+      "radiantWavesView": "Displacement figures should always include their date and geographic scope. Civilian protection and humanitarian access remain urgent priorities.",
+      "sources": [
+        {
+          "name": "International Organization for Migration, 8 December 2026"
+        },
+        {
+          "name": "Anadolu Agency, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Gaza storms flood or damage more than 103,000 tents, affecting over 220,000 people",
+      "category": "Africa",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative photograph representing displacement and humanitarian conditions in Gaza; it is not a photograph of the latest storm. File image: RadiantWaves archive.",
+      "summary": "Reuters reports that heavy rain and strong winds have flooded or damaged around 103,600 tents in Gaza over the past week, affecting more than 220,000 people across displacement sites.",
+      "content": "More than 103,600 tents sheltering displaced Palestinians in Gaza have been flooded or damaged by heavy rain and strong winds over the past week, according to local authorities cited by Reuters. The reported damage has affected more than 220,000 people, and over 1,000 displacement sites have been declared disaster areas. Authorities have called for humanitarian corridors and the entry of heavy machinery, pumps, fuel, prefabricated shelters and construction materials. Al Jazeera's reporting from Gaza describes families trying to remove floodwater from tents and salvage bedding and clothing. The figures come from local authorities and humanitarian reporting; needs and damage assessments may change as access improves.",
+      "whyItMatters": "The weather emergency compounds displacement, damaged housing, limited sanitation and pressure on medical services. Children, older people and people with disabilities face particular risks in flooded temporary shelters.",
+      "whatHappensNext": "Watch for OCHA and humanitarian agency assessments, access for shelter supplies and machinery, and emergency support for families in affected camps.",
+      "radiantWavesView": "Humanitarian response must prioritise safe shelter, clean water, sanitation, medical access and protection for displaced civilians, irrespective of political or military affiliation.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "Al Jazeera, 7 December 2026"
+        },
+        {
+          "name": "The Guardian, 7 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "NNPP leadership dispute: Supreme Court adjourns appeal to September 2027",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/obi.jpg",
+      "imageCaption": "Illustrative file portrait of a Nigerian opposition political figure; it does not depict the Supreme Court hearing or NNPP leadership meeting.",
+      "summary": "The Supreme Court has adjourned an appeal over the NNPP leadership dispute until 25 September 2027, leaving an earlier Court of Appeal judgment in place pending further proceedings.",
+      "content": "The Supreme Court has adjourned until 25 September 2027 an appeal concerning the leadership dispute within the New Nigeria Peoples Party, according to a statement attributed to the party's National Secretary and reported by Kapital FM. The statement says the court considered the appeal not urgent. The NNPP faction aligned with founder Boniface Aniebonam says the March 2026 Court of Appeal judgment recognises its leadership structure and National Working Committee. The Kwankwaso group is identified as the appellant. The party says it will pursue related proceedings in the Federal Capital Territory High Court, while a separate case involving Kano Governor Abba Kabir Yusuf is due for mention on 10 December. These details are based on the party statement; the full court record should be consulted before drawing legal conclusions.",
+      "whyItMatters": "The dispute affects party administration, candidate endorsement and the political position of figures associated with the NNPP ahead of the 2027 elections.",
+      "whatHappensNext": "Watch for the court proceedings scheduled for 10 December in Kano, any further filings and clarification from both sides of the NNPP dispute.",
+      "radiantWavesView": "Party leadership claims should be distinguished from final judicial determinations. The court record and INEC's official recognition processes remain central.",
+      "sources": [
+        {
+          "name": "Kapital FM, 8 December 2026"
+        },
+        {
+          "name": "Nigeria Info, 8 December 2026"
+        }
+      ]
+    },
     {
       "title": "Kenyan court nullifies US health funding pact over constitutional and medical-data concerns",
       "category": "Africa",
@@ -1463,6 +1849,195 @@
     }
   ],
   "nigeriaNews": [
+    {
+      "title": "Atiku unveils ADC manifesto, pledges to restore fuel subsidy and decentralise policing",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku.jpg",
+      "imageCaption": "File photograph of former Vice-President Atiku Abubakar. It identifies the candidate discussed in this report and does not depict the manifesto launch. Photo: RadiantWaves archive.",
+      "summary": "Atiku Abubakar has launched the ADC's 2027 manifesto, promising to restore fuel subsidies, reduce government waste, simplify taxes and give states greater control over policing.",
+      "content": "Former Vice-President Atiku Abubakar, the African Democratic Congress presidential candidate, presented his 2027 manifesto on Tuesday. Reuters reports that he pledged to restore fuel subsidies, arguing that petrol prices of about ₦1,500 per litre are unaffordable for many households. The manifesto also proposes simplifying taxes, reducing inflation, cutting what the campaign describes as wasteful government spending and preparing the economy for artificial-intelligence-driven change. On security, Atiku proposes greater state control over policing, classifying banditry and kidnapping as terrorism offences and establishing special terrorism courts. He says the programme is intended to ease the cost of living and strengthen security. These are campaign proposals, not adopted government policies; the manifesto's fiscal cost, funding sources and implementation timetable will be important to scrutiny.",
+      "whyItMatters": "The proposals address fuel costs, public spending, taxation and insecurity, issues that directly affect households, businesses and public finances. Restoring a broad fuel subsidy would require a clear funding and accountability framework.",
+      "whatHappensNext": "Watch for the full costed manifesto, clarification of how any subsidy would be financed, the proposed state-policing safeguards and responses from the APC and other candidates.",
+      "radiantWavesView": "Campaign promises should be assessed against published costs, funding sources, delivery timelines and measurable outcomes. The public deserves a clear explanation of how affordability would be improved without creating unsustainable fiscal pressure.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "Galaxy Television, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Atiku tells Edo voters to monitor result uploads and defend their ballots",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku2.jpg",
+      "imageCaption": "File photograph of Atiku Abubakar from the RadiantWaves archive. It is not a photograph of the 8 December Benin City rally.",
+      "summary": "At the ADC rally in Benin City, Atiku urged voters to remain at polling units and check that results are uploaded to INEC's IReV portal after voting.",
+      "content": "Atiku Abubakar addressed ADC supporters at the Baptist Convention Ground in Benin City on Tuesday, urging voters to remain at their polling units after casting ballots and monitor the transmission of results to the Independent National Electoral Commission's Result Viewing Portal. The Sun reported that Atiku warned that failure to observe the process could create opportunities for manipulation. The rally forms part of the ADC's mobilisation ahead of the presidential election scheduled for 16 January 2027. The call places election transparency and voter participation at the centre of the campaign. INEC's official procedures, the legal role of IReV and the safeguards for collation remain matters voters should understand independently of campaign claims.",
+      "whyItMatters": "Public confidence depends on transparent procedures, accessible information and peaceful participation by voters, party agents and election officials.",
+      "whatHappensNext": "Watch for INEC's updated guidance on result viewing, the ADC's next campaign engagements and responses from other parties on election transparency.",
+      "radiantWavesView": "Voters have a legitimate interest in observing the process, but allegations of manipulation should be supported by evidence and addressed through lawful electoral procedures.",
+      "sources": [
+        {
+          "name": "The Sun, 8 December 2026"
+        },
+        {
+          "name": "Blueprint, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Atiku challenges Shettima to prove claim that he is contesting for financial gain",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku.jpg",
+      "imageCaption": "File photograph of Atiku Abubakar. The image is an archive portrait, not a photograph of the exchange with the Vice-President.",
+      "summary": "Atiku has asked Vice-President Kashim Shettima to provide evidence for his reported claim that the ADC candidate is seeking the presidency to make money, or withdraw the allegation and apologise.",
+      "content": "Atiku Abubakar has challenged Vice-President Kashim Shettima to substantiate or withdraw a reported allegation that he is contesting the 2027 presidential election for financial gain. In a statement issued through media adviser Paul Ibe, Atiku described the allegation as false and said his business interests were established outside public office. He also rejected the suggestion that opposition candidates intended to plunge the country into anarchy, arguing that lawful political competition and demands for electoral transparency should not be portrayed as threats to national security. Shettima's remarks were made at an APC campaign event in Abeokuta, according to reports. The competing statements are political claims; no evidence supporting the allegation of personal financial motive was presented in the material reviewed.",
+      "whyItMatters": "The exchange shows how the campaign debate is shifting between policy differences, personal accusations and concerns about the language used by senior political figures.",
+      "whatHappensNext": "Watch for any response from the Vice-President or Presidency and whether the candidates return to detailed debate on the economy, security, jobs and electricity.",
+      "radiantWavesView": "Political allegations should be reported with clear attribution. Serious claims about motives or plans for disorder require evidence, while campaign scrutiny should remain peaceful and issue-based.",
+      "sources": [
+        {
+          "name": "PUNCH, 8 December 2026"
+        },
+        {
+          "name": "THISDAY, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria opposition unity remains unresolved as ADC–NDC rivalry meets a separate 10-party bloc",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/atiku2.jpg",
+      "imageCaption": "File photograph of Atiku Abubakar, one of the figures in the opposition coalition discussions. It does not depict the Abuja meetings. Photo: RadiantWaves archive.",
+      "summary": "Opposition leaders have not agreed on a single 2027 presidential candidate. Atiku's camp says he is already the coalition candidate, while Peter Obi says he will remain in the race; a separate 10-party group is consulting on its own consensus option.",
+      "content": "Negotiations among Nigeria's opposition parties remain unsettled ahead of the 16 January 2027 presidential election. The Guardian reported that the second opposition summit produced a steering committee and documents on cooperation, but no common presidential candidate. Atiku's campaign spokesman Kenneth Okonkwo has argued that Atiku is already the coalition's candidate because the ADC provided the original platform. Peter Obi, now running on the Nigeria Democratic Congress platform, has said he will not withdraw for a consensus candidate. Oyo State Governor Seyi Makinde and other political figures have been involved in the wider discussions, while Donald Duke has publicly expressed willingness to accept a consensus arrangement. Separately, a Coalition of Political Party Leaders comprising 10 parties has begun consultations on a candidate it could support. The reported parties include the NNPP, Accord, ZLP, YPP, NRM, NDP, DLA and Boot Party, among others. The two coalition tracks have not announced a joint agreement. The PDP and Labour Party were not named in the Guardian's list of the 10-party bloc; no new formal national position from either party was confirmed in the reports reviewed.",
+      "whyItMatters": "The opposition's ability to agree on procedures, a candidate and a shared policy platform will shape how voters compare the alternatives to the ruling APC. Multiple coalitions also raise questions about ballot access, party structures and legal disputes.",
+      "whatHappensNext": "Watch for the steering committee's report, the 10-party bloc's next meeting, any written consensus rules and formal statements from the PDP and Labour Party.",
+      "radiantWavesView": "Coalition announcements should not be confused with a completed merger or a legally binding joint ticket. Voters need to see transparent selection rules, policy commitments and respect for each party's internal processes.",
+      "sources": [
+        {
+          "name": "The Guardian, 4 December 2026"
+        },
+        {
+          "name": "Premium Times, 3 December 2026"
+        },
+        {
+          "name": "TheCable, 30 November 2026"
+        }
+      ]
+    },
+    {
+      "title": "Obi and Kwankwaso publish NDC manifesto, promise one-term presidency and economic reset",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/obi.jpg",
+      "imageCaption": "File photograph of Peter Obi. It is an archive portrait and does not depict the manifesto presentation. Photo: RadiantWaves archive.",
+      "summary": "Peter Obi and running mate Rabiu Kwankwaso have presented an 80-page NDC programme promising a single four-year term, lower deficits, single-digit inflation, stronger public services and expanded electricity supply.",
+      "content": "Peter Obi and Rabiu Musa Kwankwaso, the Nigeria Democratic Congress presidential and vice-presidential candidates, have published an 80-page manifesto titled Nigeria Will Be OK. Reuters reports that the pair have agreed to a one-term, four-year presidency if elected on 16 January 2027. The programme targets a fiscal deficit below 3 per cent of GDP from about 6.4 per cent, a reduction in debt-servicing costs, single-digit inflation and double-digit economic growth. It proposes retaining a unified exchange rate and central-bank independence while shifting the economy towards production. Other commitments include state police with safeguards, expanded electricity supply, increased education and health spending, lower food inflation, direct local-government funding and electronic transmission of election results. These are campaign targets, not guaranteed outcomes. The manifesto's assumptions, implementation sequence and funding plan will require independent scrutiny.",
+      "whyItMatters": "The proposals cover public finances, energy, food prices, health, education and local government. The one-term pledge and power-sharing arrangement with Kwankwaso are also central features of the ticket's political offer.",
+      "whatHappensNext": "Watch for detailed costing, financing assumptions, policy explanations from both candidates and comparisons with the ADC and APC manifestos.",
+      "radiantWavesView": "Manifesto targets should be assessed for realism, affordability, institutional safeguards and measurable delivery. The same standards should apply to every candidate.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "PUNCH, 8 December 2026"
+        },
+        {
+          "name": "Authority, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Tinubu signs constitutional amendment creating pathway for state police services",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File portrait of President Bola Tinubu. It is an archive image and does not show the signing ceremony. Photo: RadiantWaves archive.",
+      "summary": "President Bola Tinubu has signed the Sixth Alteration Act 2026, moving policing to the Concurrent Legislative List and allowing states to establish police services alongside the federal police.",
+      "content": "President Bola Tinubu signed the constitutional amendment establishing a framework for State Police Services on Tuesday, according to PUNCH, Reuters and the International Centre for Investigative Reporting. The Sixth Alteration Act, 2026 moves policing from the Exclusive Legislative List to the Concurrent Legislative List, creating a constitutional pathway for states to establish their own police formations alongside the federal police. The change follows approval by state Houses of Assembly. The signing does not mean every state police service is already operational: states will need enabling laws, institutional arrangements, funding, recruitment and oversight. The detailed safeguards, national minimum standards and cooperation between federal and state authorities will be important to implementation.",
+      "whyItMatters": "The reform could change how security is organised across Nigeria, with potential implications for local intelligence and response times as well as risks of political interference, uneven standards and accountability failures.",
+      "whatHappensNext": "Watch for the text of the Sixth Alteration Act, federal implementation guidance, state-level legislation, independent complaints mechanisms and safeguards for operational autonomy.",
+      "radiantWavesView": "Decentralised policing can only strengthen public safety if officers are professionally trained, adequately funded, accountable to law and protected from partisan control.",
+      "sources": [
+        {
+          "name": "PUNCH, 8 December 2026"
+        },
+        {
+          "name": "Reuters, 8 December 2026"
+        },
+        {
+          "name": "ICIR, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "NNPP leadership dispute: Supreme Court adjourns appeal to September 2027",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/obi.jpg",
+      "imageCaption": "Illustrative file portrait of a Nigerian opposition political figure; it does not depict the Supreme Court hearing or NNPP leadership meeting.",
+      "summary": "The Supreme Court has adjourned an appeal over the NNPP leadership dispute until 25 September 2027, leaving an earlier Court of Appeal judgment in place pending further proceedings.",
+      "content": "The Supreme Court has adjourned until 25 September 2027 an appeal concerning the leadership dispute within the New Nigeria Peoples Party, according to a statement attributed to the party's National Secretary and reported by Kapital FM. The statement says the court considered the appeal not urgent. The NNPP faction aligned with founder Boniface Aniebonam says the March 2026 Court of Appeal judgment recognises its leadership structure and National Working Committee. The Kwankwaso group is identified as the appellant. The party says it will pursue related proceedings in the Federal Capital Territory High Court, while a separate case involving Kano Governor Abba Kabir Yusuf is due for mention on 10 December. These details are based on the party statement; the full court record should be consulted before drawing legal conclusions.",
+      "whyItMatters": "The dispute affects party administration, candidate endorsement and the political position of figures associated with the NNPP ahead of the 2027 elections.",
+      "whatHappensNext": "Watch for the court proceedings scheduled for 10 December in Kano, any further filings and clarification from both sides of the NNPP dispute.",
+      "radiantWavesView": "Party leadership claims should be distinguished from final judicial determinations. The court record and INEC's official recognition processes remain central.",
+      "sources": [
+        {
+          "name": "Kapital FM, 8 December 2026"
+        },
+        {
+          "name": "Nigeria Info, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Plateau attacks: security deployment review follows reports of 102 deaths",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File portrait of President Bola Tinubu. It illustrates the federal response and does not depict the affected communities. Photo: State House / RadiantWaves archive.",
+      "summary": "The Guardian reports that the death toll attributed to attacks in Barkin Ladi and Riyom has risen to 102. Earlier sources reported different figures; the total remains subject to official verification.",
+      "content": "The Guardian reported on 8 December that the number of people reportedly killed in attacks in Barkin Ladi and Riyom local government areas had risen to 102, following the discovery of additional bodies. Earlier figures differed: the Associated Press cited at least 72 deaths from Amnesty International Nigeria, while the Berom Youth Moulders Association reported 98 people buried and 11 missing. These are separate reports and should not be combined into a single verified official total. The Presidency has confirmed that President Tinubu ordered an investigation and additional security deployment. The Defence Minister and police leadership have also discussed changes to deployment and joint operations. The identity of those responsible and their motives have not been established in the reports reviewed.",
+      "whyItMatters": "The priority is civilian protection, transparent casualty verification, assistance for affected families and an impartial investigation.",
+      "whatHappensNext": "Watch for an updated official casualty assessment, deployment details, arrests supported by evidence and humanitarian support for affected residents.",
+      "radiantWavesView": "Security announcements must be measured by whether communities are protected and perpetrators are brought before the law. Conflicting casualty figures should remain clearly attributed.",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria, 8 December 2026"
+        },
+        {
+          "name": "Associated Press, 7 December 2026"
+        },
+        {
+          "name": "The Presidency, 7 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Federal Government approves 30% salary increase for health workers from January 2027",
+      "category": "Nigeria",
+      "date": "2026-12-08",
+      "image": "assets/market.jpeg",
+      "imageCaption": "Illustrative photograph representing Nigeria's health workforce and public services; it does not depict the announcement or a specific hospital.",
+      "summary": "Media reports say the Federal Government has approved a 30 per cent salary increase for health workers from January 2027. The full circular, eligible cadres and implementation details require confirmation.",
+      "content": "Reports on Tuesday said the Federal Government had approved a 30 per cent salary increase for health workers, with implementation expected from January 2027. The available reports did not provide the complete circular, list of eligible cadres, treatment of allowances or details of how the increase will be funded across federal health institutions. The announcement should therefore be treated as a reported approval pending publication of the official implementation document. Health unions, professional bodies and employers will need clarity on which staff are covered and how payroll changes will be applied.",
+      "whyItMatters": "Pay and retention affect staffing levels, service continuity and the ability of public hospitals to recruit and retain skilled health professionals.",
+      "whatHappensNext": "Watch for a formal circular from the relevant ministries, details of eligible workers, the effective date and confirmation of implementation in federal health institutions.",
+      "radiantWavesView": "Workers and the public need transparent information on eligibility, funding and payment dates. An announcement should not be confused with money already received by staff.",
+      "sources": [
+        {
+          "name": "Galaxy Television, 8 December 2026"
+        }
+      ]
+    },
     {
       "title": "Plateau attacks: reported death toll rises to 102 as security deployment is reviewed",
       "category": "Nigeria",
@@ -1797,6 +2372,63 @@
   ],
   "businessNews": [
     {
+      "title": "Global markets remain cautious as investors assess AI valuations and await Federal Reserve",
+      "category": "Business",
+      "date": "2026-12-08",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative photograph representing international financial markets; it does not depict a specific trading session.",
+      "summary": "Investors are weighing technology-sector valuations, Nvidia-related export-control concerns and the Federal Reserve's final policy meeting of the year.",
+      "content": "Global markets remained sensitive to technology-sector developments on Tuesday. The Associated Press reported that investors were assessing the scale of spending on artificial-intelligence infrastructure and whether future revenue can justify current valuations. A US indictment alleging diversion of Nvidia AI servers to China has added another layer of scrutiny to semiconductor supply chains. Investors are also awaiting the Federal Reserve's final policy meeting of the year, with interest-rate expectations influencing bond yields, currencies and equity valuations. Market movements remain fluid and should not be interpreted as a settled judgement on the long-term prospects of AI.",
+      "whyItMatters": "Market volatility can affect pension funds, investment portfolios, business financing and currencies, including those in emerging economies.",
+      "whatHappensNext": "Watch for the Federal Reserve statement, corporate disclosures, export-control developments and evidence of returns on AI infrastructure spending.",
+      "radiantWavesView": "Investment narratives should be tested against financial results, transparent disclosures and sustainable productivity gains.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "Reuters, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "US sanctions network accused of helping transport Iranian oil",
+      "category": "USA",
+      "date": "2026-12-08",
+      "image": "assets/middleeast.jpeg",
+      "imageCaption": "Illustrative image of oil shipping and the Middle East energy trade; it does not depict a sanctioned vessel or company.",
+      "summary": "The US Treasury has announced sanctions against a network it says helped move Iranian oil through front companies and deceptive shipping practices. The allegations have not been tested in court.",
+      "content": "The US Treasury Department announced new sanctions on Tuesday targeting a network it accuses of facilitating the transport of Iranian oil. The Associated Press reported that the department identified Viktor Baranskyi, a Ukrainian-born figure who later became a Russian national, as allegedly leading front companies involved in moving hundreds of millions of dollars' worth of oil. US officials also alleged that the network used deceptive shipping practices. The sanctions form part of Washington's broader campaign to restrict Iranian oil revenue. The allegations are the US government's stated basis for the measures and should not be presented as judicial findings. The development comes amid wider US-Iran tensions and uncertainty over diplomatic contacts.",
+      "whyItMatters": "Sanctions can affect shipping, insurance, energy trading and financial institutions, with possible implications for oil supply and regional diplomacy.",
+      "whatHappensNext": "Watch for any response from the named individuals or companies, further Treasury designations and the effect on oil transport and insurance.",
+      "radiantWavesView": "Sanctions announcements should be reported with clear attribution and without treating government allegations as court-established facts.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of the Treasury, 8 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "UK MPs approve initial £3bn plan to repair crumbling Palace of Westminster",
+      "category": "Europe",
+      "date": "2026-12-08",
+      "image": "assets/europe-energy.jpg",
+      "imageCaption": "Illustrative photograph of European public infrastructure; it does not depict the Palace of Westminster restoration works.",
+      "summary": "British lawmakers have voted for an initial £3 billion refurbishment plan for the Houses of Parliament, with a larger final bill expected as the restoration project develops.",
+      "content": "British lawmakers voted on Tuesday to approve an initial £3 billion plan to refurbish the Palace of Westminster, according to Reuters. The work is intended to address deteriorating infrastructure in one of the country's most recognisable public buildings. The initial sum is not the final projected cost, and further expenditure is expected as the scale and timetable of the restoration become clearer. The project raises questions about heritage protection, parliamentary continuity, public procurement and the long-term cost of maintaining historic public institutions.",
+      "whyItMatters": "The decision involves public spending, preservation of a major heritage site and the practical arrangements needed to keep parliamentary work operating during extensive repairs.",
+      "whatHappensNext": "Watch for the detailed project timetable, procurement arrangements, updated cost estimates and decisions about temporary parliamentary accommodation.",
+      "radiantWavesView": "Large public restoration projects require transparent cost control, independent oversight and clear explanations of how public money is being spent.",
+      "sources": [
+        {
+          "name": "Reuters, 8 December 2026"
+        }
+      ]
+    },
+    {
       "title": "Nigeria's Q3 trade surplus rises 63% to ₦9.57 trillion, but exports remain oil-dependent",
       "category": "Nigeria",
       "date": "2026-12-08",
@@ -2016,6 +2648,26 @@
     }
   ],
   "technologyNews": [
+    {
+      "title": "US indictment alleges Nvidia AI servers were diverted to China",
+      "category": "Technology",
+      "date": "2026-12-08",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of AI computing infrastructure; it does not depict the accused company, servers or alleged shipment.",
+      "summary": "US prosecutors allege that a Chinese electronics executive working with Singapore-based Megaspeed conspired to divert servers containing Nvidia AI chips to China.",
+      "content": "The US Justice Department has unsealed an indictment alleging that a Chinese electronics executive working on behalf of Singapore-based cloud computing company Megaspeed conspired with other businessmen to divert servers containing Nvidia's high-performance artificial-intelligence chips to China. The Associated Press reports that prosecutors describe the case as a significant chip-diversion prosecution. The allegations remain allegations in an indictment and must be tested in court. The case comes amid US export controls designed to limit China's access to advanced computing technology and renewed debate over enforcement, supply-chain oversight and the global AI race.",
+      "whyItMatters": "The case could influence export-control enforcement, semiconductor supply chains and the relationship between US technology policy and international trade.",
+      "whatHappensNext": "Watch for court proceedings, responses from the accused parties and any new export-control guidance from the US government.",
+      "radiantWavesView": "Technology controls should be enforced through transparent legal processes, while companies need strong supply-chain compliance and clear reporting obligations.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of Justice"
+        }
+      ]
+    },
     {
       "title": "US intelligence agency weighs possible limits on AI-powered cryptography research",
       "category": "Technology",
@@ -2435,29 +3087,29 @@
     ]
   },
   "electionWatch": {
-    "title": "Election Watch: Nigeria's PVC collection and The Gambia's declared result",
-    "date": "2026-12-07",
-    "summary": "INEC's ward-level PVC collection continues this week ahead of Nigeria's 2027 elections; The Gambia's IEC has declared Adama Barrow re-elected with 309,774 votes.",
-    "content": "INEC says outstanding Permanent Voter Cards can be collected at ward Registration Area Centres from 7 to 13 December, between 9am and 3pm daily. Cards must be collected in person. From 14 December, collection returns to INEC Local Government Area offices and FCT Area Council offices, excluding public holidays; the final certified register is due on 15 December. In The Gambia, the Independent Electoral Commission has declared Adama Barrow the winner of the 5 December presidential election with 309,774 votes (39.3 per cent), ahead of Ousainou Darboe with 272,222 votes (34.5 per cent). Barrow's third term renews debate over his earlier pledge to introduce a two-term limit and the failure of constitutional reform efforts. These are separate developments: one concerns voter access before Nigeria's election, the other a declared result in The Gambia.",
+    "title": "Election Watch: Nigeria's 2027 presidential campaigns and voter transparency",
+    "date": "2026-12-08",
+    "summary": "The 16 January 2027 presidential election is approaching. Atiku Abubakar is campaigning for the ADC, Peter Obi and Rabiu Kwankwaso are running on the NDC platform, and President Tinubu is seeking a second term for the APC. Opposition groups have not agreed on one consensus candidate.",
+    "content": "Atiku Abubakar's ADC manifesto, released on 8 December, proposes restoring fuel subsidies, simplifying taxes, cutting government waste and expanding state-level policing. At the party's Benin City rally, Atiku urged voters to remain at polling units and monitor the upload of results to INEC's Result Viewing Portal. Peter Obi and Rabiu Kwankwaso have published an NDC manifesto promising a one-term presidency, lower fiscal deficits, single-digit inflation, expanded electricity and increased spending on health and education. The APC's Bola Tinubu is seeking a second term and signed the constitutional amendment creating a pathway for state police services. Opposition coalition talks remain unsettled: Atiku's campaign says he is already the coalition candidate, Obi says he will not step down, and a separate 10-party group is consulting on a consensus option. The NNPP leadership dispute remains before the courts, with a Supreme Court appeal adjourned to September 2027 according to a party statement. Campaign pledges are not government policy; voters should compare published manifestos, costs, delivery plans and candidates' records. INEC's official guidance remains the authoritative source for voter registration, PVC collection and election procedures.",
     "sources": [
       {
-        "name": "Independent National Electoral Commission"
+        "name": "Reuters, 8 December 2026"
       },
       {
-        "name": "Reuters"
+        "name": "The Guardian Nigeria, 4 December 2026"
       },
       {
-        "name": "Associated Press"
+        "name": "PUNCH, 8 December 2026"
       },
       {
-        "name": "African Press Agency"
+        "name": "INEC"
       }
     ],
     "image": "assets/news/inec-voter-registration.jpg",
-    "imageCaption": "File photograph illustrating voter registration and PVC collection in Nigeria; not a photograph of today's exercise."
+    "imageCaption": "File photograph illustrating voter registration and PVC collection in Nigeria; not a photograph of the 8 December campaign events."
   },
   "leadersWatch": {
-    "title": "Leaders Watch: Monday Night Global Briefing",
+    "title": "Leaders Watch: Tuesday Night Global Briefing",
     "description": "Profiles and developments involving Nigeria's political leaders and key global decision-makers. Campaign promises are identified as proposals, not government policy.",
     "leaders": [
       {
@@ -2465,27 +3117,27 @@
         "role": "President of Nigeria",
         "country": "Nigeria",
         "image": "assets/leaders/tinubu.jpg",
-        "headline": "Orders investigation and additional security deployment after Plateau attacks",
-        "update": "The Presidency says Tinubu has directed a full investigation and more security personnel to Plateau State. A community leader told The PUNCH that 98 victims had been buried and 11 remained missing; the casualty and destruction figures remain attributed, not a final official count.",
-        "latestUpdate": "The Presidency and APC figures have challenged the political significance of Obasanjo's endorsement of Obi and Kwankwaso. The administration's policy and economic record remain central to the 2027 debate."
+        "headline": "Signs constitutional amendment creating pathway for state police",
+        "update": "Tinubu signed the Sixth Alteration Act 2026, moving policing to the Concurrent Legislative List and allowing states to establish their own police services alongside the federal police. State-level enabling laws and oversight arrangements remain necessary.",
+        "latestUpdate": "The Presidency has also ordered additional security deployment and investigation after attacks in Plateau State. The reported death toll differs by source and is not a final official count."
       },
       {
         "name": "Atiku Abubakar",
         "role": "Former Vice-President",
         "country": "Nigeria",
         "image": "assets/leaders/atiku.jpg",
-        "headline": "Obasanjo asks him to step aside",
-        "update": "Obasanjo's open letter urges Atiku to withdraw from the 2027 race and support a younger generation of leaders. The appeal does not alter Atiku's candidacy; no formal response was confirmed in the reports reviewed.",
-        "latestUpdate": "Atiku has proposed a $10bn revolving fund for agriculture, manufacturing and small businesses, alongside earlier jobs and enterprise proposals. These remain campaign commitments."
+        "headline": "Launches ADC manifesto and campaigns in Edo",
+        "update": "Atiku's 8 December manifesto pledges fuel-subsidy restoration, lower inflation, simpler taxes and state-level policing. At the Benin City rally he urged voters to monitor results on INEC's IReV portal. These are campaign commitments, not implemented policy.",
+        "latestUpdate": "Atiku has challenged Vice-President Shettima to substantiate or withdraw the reported allegation that he is contesting for financial gain. He is scheduled to take the ADC 'Affordable Life' campaign to Cross River on 9 December; that event has not yet taken place."
       },
       {
         "name": "Peter Obi",
         "role": "Former Governor of Anambra State",
         "country": "Nigeria",
         "image": "assets/leaders/obi.jpg",
-        "headline": "Obasanjo backs possible Obi–Kwankwaso combination",
-        "update": "Obasanjo has urged Nigerians to consider Peter Obi and Rabiu Kwankwaso as a possible 2027 leadership team. This is an endorsement, not confirmation of a newly agreed joint ticket.",
-        "latestUpdate": "Obasanjo has endorsed a possible Obi–Kwankwaso combination. No formal joint ticket acceptance or nomination is confirmed in this edition."
+        "headline": "Publishes NDC manifesto with Rabiu Kwankwaso",
+        "update": "Obi and running mate Kwankwaso have published an 80-page programme promising a one-term presidency, lower deficits, single-digit inflation, expanded electricity supply and increased health and education spending. These are manifesto targets, not guaranteed outcomes.",
+        "latestUpdate": "Obi says he will remain in the presidential race and has not accepted a consensus withdrawal arrangement. The opposition coalition discussions have not produced a single agreed candidate."
       },
       {
         "name": "Seyi Makinde",
@@ -2500,18 +3152,18 @@
         "role": "President of the United States",
         "country": "United States",
         "image": "assets/leaders/trump.jpg",
-        "headline": "Federal Reserve rate debate intensifies",
-        "update": "Reuters reports Secretary of State Marco Rubio told NATO allies Russia is not showing serious commitment to ending the war. The report is based on people familiar with the discussions.",
-        "latestUpdate": "Trump criticised the Federal Reserve on Sunday and called for a large rate cut. Markets expect the central bank to raise rates at its 9 December meeting; no decision had been announced at the time of this edition."
+        "headline": "US sanctions Iran oil network amid government funding dispute",
+        "update": "The US Treasury announced sanctions against a network it alleges helped transport Iranian oil. AP also reports a US indictment alleging diversion of Nvidia AI servers to China.",
+        "latestUpdate": "Trump has warned that a funding lapse could affect overseas troop deployments and foreign aid. A reported draft Pentagon memo is not the same as a completed troop withdrawal or implemented aid suspension."
       },
       {
         "name": "Emmanuel Macron",
         "role": "President of France",
         "country": "France",
         "image": "assets/leaders/macron.jpg",
-        "headline": "Notre-Dame stained-glass unveiling and EU-Gulf diplomacy",
-        "update": "Macron is attending the unveiling of six contemporary stained-glass windows at Notre-Dame, a project that has revived debate over heritage conservation. European and Gulf officials have also discussed closer cooperation at the Doha Forum.",
-        "latestUpdate": " At the Doha Forum, European and Gulf leaders discussed stronger cooperation on security, energy and trade; this is a wider diplomatic discussion, not a new treaty."
+        "headline": "French budget confrontation continues",
+        "update": "Prime Minister Sébastien Lecornu has invoked Article 49.3 to advance the 2027 social-security budget without a vote. No-confidence motions are expected later this week.",
+        "latestUpdate": "The budget process and parliamentary votes remain pending."
       },
       {
         "name": "Mark Carney",
@@ -2526,16 +3178,18 @@
         "role": "Federal Chancellor",
         "country": "Germany",
         "image": "assets/leaders/merz.jpg",
-        "headline": "Germany steps up support for Ukraine air defence",
-        "update": "The Guardian reports Germany pledged additional IRIS-T air-defence missiles for Ukraine after a drone attack damaged its embassy in Kyiv. No new direct statement from the chancellor is separately included here."
+        "headline": "European governments monitor US funding dispute and Ukraine support",
+        "update": "The reported US draft Pentagon memo has raised questions for European allies about Ukraine assistance and the US military presence in Europe.",
+        "latestUpdate": "No new direct statement from the German chancellor is separately confirmed in this edition."
       },
       {
         "name": "Vladimir Putin",
         "role": "President of Russia",
         "country": "Russia",
         "image": "assets/leaders/putin.jpg",
-        "headline": "Russian attacks and diplomatic dispute over alleged transcript",
-        "update": "Associated Press reports civilian deaths in Thursday's attacks across Ukraine. Russia also summoned British and French ambassadors over an alleged transcript rejected by London and Paris as fabricated."
+        "headline": "Ukraine war and US policy uncertainty remain in focus",
+        "update": "The US government is weighing sanctions and export-control enforcement while a draft Pentagon memo reported by AP proposes changes to Ukraine support if a US funding shutdown occurs.",
+        "latestUpdate": "No new direct statement from Putin is independently confirmed in this edition."
       },
       {
         "name": "Xi Jinping",
@@ -2550,8 +3204,9 @@
         "role": "President of the European Commission",
         "country": "European Union",
         "image": "assets/leaders/von-der-leyen.jpg",
-        "headline": "European security and Ukraine diplomacy",
-        "update": "European security advisers have held talks with US officials on Ukraine, while EU officials have raised concerns about air-defence shortages. No new direct statement from the Commission president is separately confirmed in this edition."
+        "headline": "EU follows France's fiscal debate and regional security developments",
+        "update": "The ECB's chief economist has called for a credible French budget plan; the European debate also includes Ukraine security and energy costs.",
+        "latestUpdate": "No new direct statement from the Commission president is separately confirmed in this edition."
       },
       {
         "name": "Andy Burnham",
@@ -2703,6 +3358,11 @@
     }
   ],
   "archives": [
+    {
+      "title": "Tuesday 8 December 2026 – Night Global Edition",
+      "date": "2026-12-08",
+      "description": "Night edition with expanded Atiku/ADC manifesto and Edo rally coverage; Atiku-Shettima exchange; Obi-Kwankwaso NDC manifesto; opposition coalition divisions and 10-party bloc; NNPP leadership appeal; Tinubu signs state-police constitutional amendment; Plateau attacks; Gaza storm damage; Iran-US diplomatic developments; Israel government formation; Sudan displacement; US sanctions and Nvidia export-control case."
+    },
     {
       "title": "Tuesday 8 December 2026 – Evening Global Edition",
       "date": "2026-12-08",
@@ -2894,7 +3554,7 @@
       "description": "A 364-day temporary appointment in the health programme. Check the official notice for the professional requirements and nationality/residency conditions for this national-officer role.",
       "eligibility": "Health-sector qualifications and experience as stated in UNICEF vacancy #00139598; confirm all national-officer eligibility conditions on the official notice.",
       "deadline": "2026-12-07",
-      "dateVerified": "2026-12-07",
+      "dateVerified": "2026-12-08",
       "status": "Listed deadline passed on 7 December 2026. Treat as closed unless the official portal explicitly confirms an extension.",
       "applicationUrl": "https://jobs.unicef.org/jobs/health-specialist-no-3-ta-364-days-00139598-bauchi-nigeria-wcar-nigeria"
     },
@@ -2984,6 +3644,26 @@
     }
   ],
   "technologyInnovation": [
+    {
+      "title": "US indictment alleges Nvidia AI servers were diverted to China",
+      "category": "Technology",
+      "date": "2026-12-08",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of AI computing infrastructure; it does not depict the accused company, servers or alleged shipment.",
+      "summary": "US prosecutors allege that a Chinese electronics executive working with Singapore-based Megaspeed conspired to divert servers containing Nvidia AI chips to China.",
+      "content": "The US Justice Department has unsealed an indictment alleging that a Chinese electronics executive working on behalf of Singapore-based cloud computing company Megaspeed conspired with other businessmen to divert servers containing Nvidia's high-performance artificial-intelligence chips to China. The Associated Press reports that prosecutors describe the case as a significant chip-diversion prosecution. The allegations remain allegations in an indictment and must be tested in court. The case comes amid US export controls designed to limit China's access to advanced computing technology and renewed debate over enforcement, supply-chain oversight and the global AI race.",
+      "whyItMatters": "The case could influence export-control enforcement, semiconductor supply chains and the relationship between US technology policy and international trade.",
+      "whatHappensNext": "Watch for court proceedings, responses from the accused parties and any new export-control guidance from the US government.",
+      "radiantWavesView": "Technology controls should be enforced through transparent legal processes, while companies need strong supply-chain compliance and clear reporting obligations.",
+      "sources": [
+        {
+          "name": "Associated Press, 8 December 2026"
+        },
+        {
+          "name": "US Department of Justice"
+        }
+      ]
+    },
     {
       "title": "US intelligence agency weighs possible limits on AI-powered cryptography research",
       "category": "Technology",
@@ -3178,5 +3858,6 @@
     }
   ],
   "middaySummary": "Tuesday's midday edition leads with fresh security concerns in Nigeria's northeast: Vanguard reports that nine people were killed and others injured in a deadly incident on the Damboa–Maiduguri highway. The reported toll has not been independently confirmed in the material reviewed. The FAO–WFP outlook warns that 33.5 million Nigerians could face acute food insecurity at Crisis level or worse between June and August 2027. In Ghana, the government has announced a 2027 conference to help small-scale miners navigate licensing, alongside plans for body cameras and identification badges for enforcement officers. In Sudan, the IOM reports 1,830 new displacements across Kordofan in one day. In the United States, Trump has warned of overseas troop withdrawals and foreign-aid cuts if Congress fails to fund government; Reuters also reports an unsigned Pentagon draft memo concerning Ukraine aid and troops in Europe. In France, the ECB's chief economist says a credible fiscal plan is needed to restore market confidence.",
-  "eveningSummary": "Tuesday's Evening Edition leads with the reported rise in the death toll from attacks in Plateau State. The Guardian reports 102 deaths across Barkin Ladi and Riyom, while earlier reports from community representatives and Amnesty International gave different figures; the toll remains attributed pending an independently reconciled official assessment. President Bola Tinubu has ordered an investigation and additional security deployment, with further troop and police measures announced. In France, Prime Minister Sébastien Lecornu has invoked Article 49.3 to advance the 2027 social-security budget without a vote, setting up possible no-confidence motions later this week. In Kenya, the High Court has nullified a major US health cooperation agreement over constitutional public-participation and medical-data provisions; the government says it will comply while considering an appeal. Nigeria's Q3 trade surplus rose 63.42 per cent to ₦9.57 trillion, although petroleum still dominates exports and non-oil exports remain below 10 per cent. In the United States, President Donald Trump warns that a funding lapse could affect overseas troops and foreign aid, while markets remain cautious about AI valuations ahead of the Federal Reserve decision."
+  "eveningSummary": "Tuesday's Evening Edition leads with the reported rise in the death toll from attacks in Plateau State. The Guardian reports 102 deaths across Barkin Ladi and Riyom, while earlier reports from community representatives and Amnesty International gave different figures; the toll remains attributed pending an independently reconciled official assessment. President Bola Tinubu has ordered an investigation and additional security deployment, with further troop and police measures announced. In France, Prime Minister Sébastien Lecornu has invoked Article 49.3 to advance the 2027 social-security budget without a vote, setting up possible no-confidence motions later this week. In Kenya, the High Court has nullified a major US health cooperation agreement over constitutional public-participation and medical-data provisions; the government says it will comply while considering an appeal. Nigeria's Q3 trade surplus rose 63.42 per cent to ₦9.57 trillion, although petroleum still dominates exports and non-oil exports remain below 10 per cent. In the United States, President Donald Trump warns that a funding lapse could affect overseas troops and foreign aid, while markets remain cautious about AI valuations ahead of the Federal Reserve decision.",
+  "nightSummary": "Tuesday's Night Edition gives expanded attention to Nigeria's opposition parties and the 2027 election. Atiku Abubakar has launched the ADC manifesto, pledging to restore fuel subsidies, reduce government waste and expand state control over policing. At the ADC rally in Benin City, he urged voters to remain at polling units and monitor result uploads to INEC's IReV portal. He also challenged Vice-President Kashim Shettima to provide evidence for a reported allegation that he is contesting for financial gain. Peter Obi and Rabiu Kwankwaso have published an NDC manifesto promising a one-term presidency, lower deficits, single-digit inflation and expanded public services. Opposition unity remains unresolved: Atiku's camp says he is already the coalition candidate, Obi says he will not withdraw, and a separate 10-party group is consulting on a consensus candidate. Meanwhile, President Tinubu has signed the constitutional amendment creating a pathway for state police services. The edition also follows the reported Plateau death toll, Nigeria's trade figures, severe weather in Gaza, diplomatic tensions between Iran and the United States, Israel's government-formation process, Sudan displacement and new US sanctions and export-control cases."
 }

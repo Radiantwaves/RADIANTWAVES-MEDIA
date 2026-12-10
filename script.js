@@ -451,7 +451,7 @@ function renderNewsCard(item, options = {}) {
                      loading="lazy"
                      onerror="this.parentElement.classList.add('image-unavailable'); this.parentElement.setAttribute('data-fallback', 'Photograph unavailable'); this.remove()">
             </div>
-            ${imageCaption ? `<p class="image-caption">${escapeHTML(imageCaption)}</p>` : ""}
+            
         `
         : "";
 

@@ -1,7 +1,7 @@
 {
-  "edition": "Midday News Bulletin",
+  "edition": "Evening News Bulletin",
   "date": "Saturday, 12 December 2026",
-  "editionTime": "12:00",
+  "editionTime": "18:00",
   "hero": {
     "title": "MIDDAY NEWS: Joshua beats Fury; Nigeria allowance payments reported; Gulf maritime tensions rise",
     "description": "RadiantWaves Media Saturday Midday Global Bulletin: Nigerian public affairs, Africa, world diplomacy, business, technology and sport.",
@@ -30,18 +30,72 @@
     ]
   },
   "breaking": [
-    "SPORT: Anthony Joshua defeats Tyson Fury by majority decision in Cardiff to become a three-time world champion.",
-    "NIGERIA: Reports say Federal Government begins payment of ₦70,000 transport allowance; nationwide rollout details remain unclear.",
-    "G20: Presidency rejects claim Nigeria threatened the US over President Tinubu's safety in Miami.",
-    "GULF: Houthis threaten Jeddah port and Riyadh district; Saudi forces report intercepting missiles and a drone.",
-    "GULF OF ADEN: Commercial tanker comes under gunfire southwest of Aden; crew reported safe, attackers unidentified.",
-    "GHANA: Aisha Huang deported after serving a four-and-a-half-year prison sentence, Ghanaian media report.",
-    "UKRAINE: Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefire proposals and prisoner exchange are discussed.",
-    "USA: Senate passes stopgap funding bill, averting a federal government shutdown.",
-    "USA: AI-assisted cyberattacks disrupt unemployment and payment systems in more than a dozen states.",
-    "NIGERIA: Kogi school rescue numbers remain disputed as families await a verified list of recovered students."
+    "NIGERIA: Kimpact Development Initiative says it recorded 179 electoral-violence incidents and 31 deaths during 2026.",
+    "NIGERIA: Presidential candidates outline a youth agenda at a national policy dialogue as the 2027 campaign season develops.",
+    "NIGERIA: Federal Government targets five million households for cooking-gas access by 2030.",
+    "UK: Atomic Energy Authority confirms cybersecurity breach; some digital services suspended while recovery continues.",
+    "UKRAINE: Zelenskyy says Kyiv is ready to observe a proposed Christmas and New Year ceasefire; agreement with Russia remains unconfirmed.",
+    "SPORT: Anthony Joshua defeats Tyson Fury by majority decision in Cardiff to claim the WBA heavyweight title.",
+    "NIGERIA: Presidency rejects claim that Nigeria threatened the United States over President Tinubu's safety at the Miami G20.",
+    "GULF: Houthi threats against Saudi locations and a reported tanker attack near Yemen raise maritime-security concerns.",
+    "USA: Temporary federal funding measure averts an immediate government shutdown.",
+    "KOGI: Conflicting accounts persist over the number of abducted students rescued; families await a verified list."
   ],
   "topStories": [
+    {
+      "title": "KDI records 179 electoral violence incidents and 31 deaths in Nigeria during 2026",
+      "category": "Nigeria",
+      "date": "2026-12-12",
+      "image": "assets/leaders/seyi-makinde.jpg",
+      "imageCaption": "File photograph of Oyo State Governor Seyi Makinde is not related to this nationwide monitoring report; use only if the story card is explicitly about the political context.",
+      "summary": "The Kimpact Development Initiative says it documented 179 incidents of electoral violence and 31 deaths between January and December 2026, adding to concerns ahead of the January 2027 elections.",
+      "content": "The Kimpact Development Initiative (KDI) says it recorded 179 electoral-violence incidents resulting in 31 deaths between January and December 2026. The figures were reported by the News Agency of Nigeria on Saturday. The monitoring period includes incidents recorded before the January 2027 general election, so the findings should not be confused with a final election-day assessment. The report adds to earlier warnings from rights groups about intimidation, attacks and inflammatory political rhetoric. KDI's figures are the organisation's monitoring results; they are not a police or court determination of responsibility in each incident.",
+      "whyItMatters": "The findings raise concerns about voter safety, campaign freedom and the ability of authorities to prevent political violence before the national polls.",
+      "whatHappensNext": "Watch for the full KDI report, state-by-state breakdowns, police investigations and responses from political parties and electoral authorities.",
+      "radiantWavesView": "Political competition must not become a threat to public safety. Authorities should investigate attacks impartially and publish credible security updates; parties should condemn violence by their supporters.",
+      "sources": [
+        {
+          "name": "News Agency of Nigeria, 12 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "UK Atomic Energy Authority suspends some operations after cybersecurity breach",
+      "category": "Europe",
+      "date": "2026-12-12",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of digital and scientific infrastructure; not a photograph of the UKAEA breach or an identified attacker.",
+      "summary": "The UK Atomic Energy Authority says a cybersecurity incident forced it to suspend access to some services, including Microsoft email and Teams, while recovery work continues.",
+      "content": "The UK Atomic Energy Authority (UKAEA), which leads Britain's nuclear-fusion research, has confirmed a cybersecurity breach discovered earlier this week. The agency closed some Microsoft services as a precaution and said recovery was proceeding in phases. The National Cyber Security Centre is assisting. UKAEA said operational sites and activities remain safe and secure and that it had found no evidence pointing to a hostile state or criminal network. The cause and perpetrator have not been disclosed. The incident comes amid a wider series of cyber incidents affecting British public bodies and businesses.",
+      "whyItMatters": "The breach highlights the exposure of critical research institutions and the public services that depend on connected digital systems. It also underlines the importance of separating confirmed operational impact from speculation about who was responsible.",
+      "whatHappensNext": "Watch for UKAEA's recovery updates, any formal investigation findings and guidance from the National Cyber Security Centre.",
+      "radiantWavesView": "Critical research and infrastructure organisations need tested contingency arrangements, strong identity controls and transparent incident reporting. Attribution should wait for evidence.",
+      "sources": [
+        {
+          "name": "The Guardian, 12 December 2026"
+        },
+        {
+          "name": "UK Atomic Energy Authority statement, 11 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Zelenskyy says Ukraine is ready to observe proposed Christmas and New Year ceasefire",
+      "category": "World",
+      "date": "2026-12-12",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative regional conflict photograph; not a photograph of President Zelenskyy or a ceasefire agreement.",
+      "summary": "Ukraine's president says Kyiv is prepared to observe a proposed holiday truce, while Russia's position and the practical terms of any ceasefire remain unresolved.",
+      "content": "President Volodymyr Zelenskyy has said Ukraine is ready to support a Christmas and New Year ceasefire proposal discussed by US President Donald Trump. The proposal is not yet a confirmed, mutually agreed ceasefire. Questions remain over its start and end times, geographic scope, monitoring arrangements and what would happen if either side alleged a violation. Meanwhile, reports of further Russian attacks on Ukrainian energy infrastructure underline the difficulty of translating diplomatic statements into a pause in hostilities.",
+      "whyItMatters": "A temporary truce could reduce civilian risks during the winter holiday period, but without clear terms and verification it may be vulnerable to disputes and renewed attacks.",
+      "whatHappensNext": "Watch for formal statements from Moscow and Kyiv, any written terms and confirmation of monitoring arrangements.",
+      "radiantWavesView": "A ceasefire should be judged by verified compliance on the ground, protection of civilians and a clear mechanism for reporting violations—not by political announcements alone.",
+      "sources": [
+        {
+          "name": "Sky News, 12 December 2026"
+        }
+      ]
+    },
     {
       "title": "Ghana deports Chinese national Aisha Huang after serving prison sentence",
       "category": "Africa",
@@ -267,26 +321,6 @@
       "sources": [
         {
           "name": "European Council, G20 summit schedule, 14–15 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Federal Government begins payment of ₦70,000 transport allowance to civil servants, reports say",
-      "category": "Nigeria",
-      "date": "2026-12-12",
-      "image": "https://styrke.no/content/uploads/2026/04/645816595_1282136977346147_3567750875230363917_n.jpg",
-      "imageCaption": "Photograph of Nigerian Labour Congress leader Joe Ajaero and workers at an NLC rally; not a photograph of allowance payments.",
-      "summary": "Vanguard's Saturday headline says the Federal Government has begun paying the ₦70,000 transport intervention allowance, but the scale and timetable of payments remain unclear.",
-      "content": "A report carried in the Saturday 12 December Nigerian news cycle says the Federal Government has begun payment of the ₦70,000 transport intervention allowance to civil servants. The development follows a reported 11 December deadline for the commencement of payments. At the time of this edition, a comprehensive official payment schedule, the number of workers paid and confirmation that payments have reached all eligible federal employees had not been independently established. The allowance was introduced as a temporary response to higher transport costs. Workers and unions will be looking for clarity on eligibility, payment batches and whether arrears are included.",
-      "whyItMatters": "The allowance affects household budgets for federal workers facing higher commuting costs. A reported start to payments is not the same as confirmation that every eligible worker has received the benefit.",
-      "whatHappensNext": "Watch for a formal circular from the Office of the Accountant-General or relevant ministries, and statements from labour unions confirming receipt by members.",
-      "radiantWavesView": "Government should publish the eligibility rules and payment timetable, while unions should provide verifiable updates from affected workers rather than treating a headline as proof of universal payment.",
-      "sources": [
-        {
-          "name": "Vanguard, 12 December 2026"
-        },
-        {
-          "name": "Latest Nigerian News headline roundup, 12 December 2026"
         }
       ]
     },
@@ -568,55 +602,26 @@
           "name": "Hiiraan Online, as cited in regional reporting"
         }
       ]
-    },
-    {
-      "title": "Kogi school abduction: police say 11 rescued, but residents dispute the figure",
-      "category": "Nigeria",
-      "date": "2026-12-12",
-      "image": "assets/news/inec-voter-registration.jpg",
-      "imageCaption": "File photograph illustrating a Nigerian civic/community setting; it does not depict the affected school or rescue operation.",
-      "summary": "Police say 11 of the 25 abducted students have been rescued, but a community leader says residents have seen only four students return, leaving the rescue figure disputed.",
-      "content": "Conflicting accounts have emerged over the number of students rescued after gunmen abducted 25 pupils from schools in Ogga and Ogbom, Kogi State. The state Commissioner of Police, Naziru Kankarofi, said 11 students were recovered in two batches, leaving 14 in captivity. However, community leader Oladapo Mikky told PUNCH that residents had seen only four students return, alongside four farmers who were also abducted, and questioned the whereabouts of the other seven reportedly rescued. The attack on 8 December killed teacher Seun Abraham. Police initially reported 19 missing students before revising the figure to 25. The discrepancy over the rescue count has not been resolved publicly; families and communities need a verified list of those recovered and those still missing.",
-      "whyItMatters": "The disagreement affects families' ability to know who is safe and raises the need for transparent communication between security agencies and affected communities.",
-      "whatHappensNext": "Watch for a reconciled list from police and local authorities, confirmation of the students' welfare and continued operations to locate those still held.",
-      "radiantWavesView": "The safe return of every student is paramount. Authorities should publish a clear, verifiable account of each person rescued and those still missing, while avoiding speculation that could endanger the operation.",
-      "sources": [
-        {
-          "name": "Punch, 12 December 2026"
-        },
-        {
-          "name": "Reuters, 11 December 2026"
-        },
-        {
-          "name": "Premium Times, 10 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Nigeria demands investigation after citizen's death in South Africa; police await post-mortem",
-      "category": "Africa",
-      "date": "2026-12-10",
-      "image": "assets/leaders/ramaphosa.jpg",
-      "imageCaption": "File photograph of South African President Cyril Ramaphosa; not a photograph of the investigation.",
-      "summary": "Nigeria's diplomatic mission alleges that Peter Nonso Nnodu was shot by Mthatha municipal police. South African police say an inquest is open and the cause of death awaits post-mortem findings.",
-      "content": "Nigeria has demanded a thorough investigation into the death of Peter Nonso Nnodu, a 38-year-old Nigerian whose body was recovered from the Mthatha River in South Africa's Eastern Cape. The Nigerian Consulate-General says Nnodu was arrested on suspicion of drug possession and that no drugs were reportedly found on him. The consulate alleges he was shot while attempting to cross a river after being directed to travel with officers to a police station. South African police have said an inquest docket was opened after the body was recovered and that there were no visible injuries; a post-mortem is expected to establish the cause of death. Nigeria's High Commission has described the incident as an alleged extrajudicial killing and says it has raised the matter with South African authorities. Its claim that at least 120 Nigerians have been killed in South Africa over four years is the mission's figure and has not been independently established in this report. The diplomatic appeal also urges Nigerians in South Africa to remain calm and avoid retaliation.",
-      "whyItMatters": "The case tests the ability of both countries to protect citizens, establish facts through an independent investigation and maintain trust amid wider concerns about violence against migrants.",
-      "whatHappensNext": "The post-mortem, police inquest and any independent oversight findings will be central to determining how Nnodu died and whether anyone should face criminal or disciplinary action.",
-      "radiantWavesView": "Allegations involving police use of force require transparent, independent investigation. The presumption of innocence and due process must apply to everyone, and families deserve clear answers.",
-      "sources": [
-        {
-          "name": "BBC, 10 December 2026"
-        },
-        {
-          "name": "South African Police Service, as reported by Daily Dispatch, 8 December 2026"
-        },
-        {
-          "name": "Nigerian High Commission and Consulate-General statements, 9–10 December 2026"
-        }
-      ]
     }
   ],
   "worldNews": [
+    {
+      "title": "Zelenskyy says Ukraine is ready to observe proposed Christmas and New Year ceasefire",
+      "category": "World",
+      "date": "2026-12-12",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative regional conflict photograph; not a photograph of President Zelenskyy or a ceasefire agreement.",
+      "summary": "Ukraine's president says Kyiv is prepared to observe a proposed holiday truce, while Russia's position and the practical terms of any ceasefire remain unresolved.",
+      "content": "President Volodymyr Zelenskyy has said Ukraine is ready to support a Christmas and New Year ceasefire proposal discussed by US President Donald Trump. The proposal is not yet a confirmed, mutually agreed ceasefire. Questions remain over its start and end times, geographic scope, monitoring arrangements and what would happen if either side alleged a violation. Meanwhile, reports of further Russian attacks on Ukrainian energy infrastructure underline the difficulty of translating diplomatic statements into a pause in hostilities.",
+      "whyItMatters": "A temporary truce could reduce civilian risks during the winter holiday period, but without clear terms and verification it may be vulnerable to disputes and renewed attacks.",
+      "whatHappensNext": "Watch for formal statements from Moscow and Kyiv, any written terms and confirmation of monitoring arrangements.",
+      "radiantWavesView": "A ceasefire should be judged by verified compliance on the ground, protection of civilians and a clear mechanism for reporting violations—not by political announcements alone.",
+      "sources": [
+        {
+          "name": "Sky News, 12 December 2026"
+        }
+      ]
+    },
     {
       "title": "Houthis threaten Jeddah port and Riyadh as tanker comes under fire near Yemen",
       "category": "World",
@@ -715,26 +720,6 @@
       ]
     },
     {
-      "title": "Gadi Eisenkot sworn in as Israel's prime minister after 58–50 Knesset vote",
-      "category": "World",
-      "date": "2026-12-11",
-      "image": "assets/middleast.jpeg",
-      "imageCaption": "Illustrative file photograph representing Israeli politics; not a photograph of the swearing-in.",
-      "summary": "Gadi Eisenkot has become Israel's 15th prime minister after the Knesset approved his coalition 58–50, ending Benjamin Netanyahu's latest period in office.",
-      "content": "Gadi Eisenkot was sworn in as Israel's prime minister after his coalition won a 58–50 confidence vote in the Knesset, according to Le Monde and other reporting. The 66-year-old former military chief has promised national reconciliation, institutional reform and a different political direction. His coalition is fragile and relies on support from parties with differing positions, leaving questions over conscription, judicial reform, Gaza policy and the West Bank unresolved. Netanyahu has moved into opposition and has vowed to challenge the new government. The transfer of power is confirmed, but the new administration's ability to govern remains uncertain.",
-      "whyItMatters": "The leadership change could affect Israel's domestic institutions, relations with allies and approach to regional security and the Palestinians.",
-      "whatHappensNext": "Watch for the new cabinet's first decisions, coalition negotiations and policy statements on Gaza, conscription, judicial reform and settler violence.",
-      "radiantWavesView": "A new government must be judged by its policies and conduct, not only by the parliamentary vote that brought it to office. Accountability and civilian protection remain essential.",
-      "sources": [
-        {
-          "name": "Le Monde, 11 December 2026"
-        },
-        {
-          "name": "Associated Press, 11 December 2026"
-        }
-      ]
-    },
-    {
       "title": "Saudi Arabia reports injuries after projectile strike in Riyadh; details remain under investigation",
       "category": "World",
       "date": "2026-12-11",
@@ -766,23 +751,6 @@
         {
           "name": "Al Jazeera, 10 December 2026"
         },
-        {
-          "name": "Reuters, 10 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Saudi Arabia reports injuries after projectile strike in Riyadh; details remain under investigation",
-      "category": "World",
-      "date": "2026-12-11",
-      "image": "assets/middleast.jpeg",
-      "imageCaption": "Illustrative file photograph representing Saudi Arabia; not a photograph of the reported incident.",
-      "summary": "Saudi authorities have reported injuries after a projectile struck a prominent building in Riyadh, with the incident under investigation.",
-      "content": "Saudi Arabia reported that a projectile struck a prominent building in Riyadh, causing injuries, according to reports carried on 10 December. Initial accounts attributed the projectile to the Houthis, but responsibility and the full circumstances should be treated as claims pending independent confirmation. The report comes amid heightened regional maritime and security concerns. The material reviewed for this evening edition does not establish a complete independent assessment of damage or responsibility.",
-      "whyItMatters": "The incident raises concerns about civilian safety and the risk of wider regional escalation.",
-      "whatHappensNext": "Watch for official findings, security measures and independently verified information about responsibility and damage.",
-      "radiantWavesView": "Regional claims should be attributed carefully until independently verified; civilians and critical infrastructure must be protected.",
-      "sources": [
         {
           "name": "Reuters, 10 December 2026"
         }
@@ -1028,6 +996,26 @@
   ],
   "europeNews": [
     {
+      "title": "UK Atomic Energy Authority suspends some operations after cybersecurity breach",
+      "category": "Europe",
+      "date": "2026-12-12",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of digital and scientific infrastructure; not a photograph of the UKAEA breach or an identified attacker.",
+      "summary": "The UK Atomic Energy Authority says a cybersecurity incident forced it to suspend access to some services, including Microsoft email and Teams, while recovery work continues.",
+      "content": "The UK Atomic Energy Authority (UKAEA), which leads Britain's nuclear-fusion research, has confirmed a cybersecurity breach discovered earlier this week. The agency closed some Microsoft services as a precaution and said recovery was proceeding in phases. The National Cyber Security Centre is assisting. UKAEA said operational sites and activities remain safe and secure and that it had found no evidence pointing to a hostile state or criminal network. The cause and perpetrator have not been disclosed. The incident comes amid a wider series of cyber incidents affecting British public bodies and businesses.",
+      "whyItMatters": "The breach highlights the exposure of critical research institutions and the public services that depend on connected digital systems. It also underlines the importance of separating confirmed operational impact from speculation about who was responsible.",
+      "whatHappensNext": "Watch for UKAEA's recovery updates, any formal investigation findings and guidance from the National Cyber Security Centre.",
+      "radiantWavesView": "Critical research and infrastructure organisations need tested contingency arrangements, strong identity controls and transparent incident reporting. Attribution should wait for evidence.",
+      "sources": [
+        {
+          "name": "The Guardian, 12 December 2026"
+        },
+        {
+          "name": "UK Atomic Energy Authority statement, 11 December 2026"
+        }
+      ]
+    },
+    {
       "title": "Trump says Putin agrees to temporary holiday ceasefire as deadly attacks continue in Ukraine",
       "category": "World",
       "date": "2026-12-11",
@@ -1105,26 +1093,6 @@
       ]
     },
     {
-      "title": "France government survives two no-confidence votes; Lecornu invokes Article 49.3",
-      "category": "Europe",
-      "date": "2026-12-11",
-      "image": "assets/france-protests.jpg",
-      "imageCaption": "File photograph of France's National Assembly; not a photograph of Friday's votes.",
-      "summary": "Sébastien Lecornu's government survived two no-confidence motions on Friday, then invoked Article 49.3 to advance the social security budget without a conventional vote.",
-      "content": "The government received 125 and 172 votes respectively on the two motions, both below the 288 needed to bring it down, the Associated Press reports. The National Rally declined to back either motion after the government agreed to increase basic pensions in line with inflation and make concessions on retirees' tax treatment. Lecornu then invoked Article 49.3 to advance the social security budget without a conventional vote, exposing the minority government to further possible no-confidence motions. The separate state budget remains to be dealt with. The votes give the government temporary breathing space but do not settle France's deficit or political instability.",
-      "whyItMatters": "The budget affects pensions, public services, taxation and borrowing costs. The government's reliance on opposition support changes parliamentary bargaining ahead of the 2027 presidential election.",
-      "whatHappensNext": "Watch for fresh no-confidence motions, remaining stages of the state budget and details of pension and tax provisions.",
-      "radiantWavesView": "Survival of the votes is not broad parliamentary confidence. The government should publish clear fiscal assumptions and explain how savings affect households and services.",
-      "sources": [
-        {
-          "name": "Associated Press, 11 December 2026"
-        },
-        {
-          "name": "Le Monde, 11 December 2026"
-        }
-      ]
-    },
-    {
       "title": "European Union weighs tools to protect critical supplies amid trade tensions",
       "category": "Europe",
       "date": "2026-12-10",
@@ -1143,6 +1111,23 @@
     }
   ],
   "africaNews": [
+    {
+      "title": "KDI records 179 electoral violence incidents and 31 deaths in Nigeria during 2026",
+      "category": "Nigeria",
+      "date": "2026-12-12",
+      "image": "assets/leaders/seyi-makinde.jpg",
+      "imageCaption": "File photograph of Oyo State Governor Seyi Makinde is not related to this nationwide monitoring report; use only if the story card is explicitly about the political context.",
+      "summary": "The Kimpact Development Initiative says it documented 179 incidents of electoral violence and 31 deaths between January and December 2026, adding to concerns ahead of the January 2027 elections.",
+      "content": "The Kimpact Development Initiative (KDI) says it recorded 179 electoral-violence incidents resulting in 31 deaths between January and December 2026. The figures were reported by the News Agency of Nigeria on Saturday. The monitoring period includes incidents recorded before the January 2027 general election, so the findings should not be confused with a final election-day assessment. The report adds to earlier warnings from rights groups about intimidation, attacks and inflammatory political rhetoric. KDI's figures are the organisation's monitoring results; they are not a police or court determination of responsibility in each incident.",
+      "whyItMatters": "The findings raise concerns about voter safety, campaign freedom and the ability of authorities to prevent political violence before the national polls.",
+      "whatHappensNext": "Watch for the full KDI report, state-by-state breakdowns, police investigations and responses from political parties and electoral authorities.",
+      "radiantWavesView": "Political competition must not become a threat to public safety. Authorities should investigate attacks impartially and publish credible security updates; parties should condemn violence by their supporters.",
+      "sources": [
+        {
+          "name": "News Agency of Nigeria, 12 December 2026"
+        }
+      ]
+    },
     {
       "title": "Ghana deports Chinese national Aisha Huang after serving prison sentence",
       "category": "Africa",
@@ -1435,6 +1420,23 @@
   ],
   "nigeriaNews": [
     {
+      "title": "KDI records 179 electoral violence incidents and 31 deaths in Nigeria during 2026",
+      "category": "Nigeria",
+      "date": "2026-12-12",
+      "image": "assets/leaders/seyi-makinde.jpg",
+      "imageCaption": "File photograph of Oyo State Governor Seyi Makinde is not related to this nationwide monitoring report; use only if the story card is explicitly about the political context.",
+      "summary": "The Kimpact Development Initiative says it documented 179 incidents of electoral violence and 31 deaths between January and December 2026, adding to concerns ahead of the January 2027 elections.",
+      "content": "The Kimpact Development Initiative (KDI) says it recorded 179 electoral-violence incidents resulting in 31 deaths between January and December 2026. The figures were reported by the News Agency of Nigeria on Saturday. The monitoring period includes incidents recorded before the January 2027 general election, so the findings should not be confused with a final election-day assessment. The report adds to earlier warnings from rights groups about intimidation, attacks and inflammatory political rhetoric. KDI's figures are the organisation's monitoring results; they are not a police or court determination of responsibility in each incident.",
+      "whyItMatters": "The findings raise concerns about voter safety, campaign freedom and the ability of authorities to prevent political violence before the national polls.",
+      "whatHappensNext": "Watch for the full KDI report, state-by-state breakdowns, police investigations and responses from political parties and electoral authorities.",
+      "radiantWavesView": "Political competition must not become a threat to public safety. Authorities should investigate attacks impartially and publish credible security updates; parties should condemn violence by their supporters.",
+      "sources": [
+        {
+          "name": "News Agency of Nigeria, 12 December 2026"
+        }
+      ]
+    },
+    {
       "title": "Presidency rejects claim Nigeria threatened US over Tinubu's safety at Miami G20",
       "category": "Nigeria",
       "date": "2026-12-12",
@@ -1502,26 +1504,6 @@
       "sources": [
         {
           "name": "The Guardian Nigeria, 11 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Federal Government begins payment of ₦70,000 transport allowance to civil servants, reports say",
-      "category": "Nigeria",
-      "date": "2026-12-12",
-      "image": "https://styrke.no/content/uploads/2026/04/645816595_1282136977346147_3567750875230363917_n.jpg",
-      "imageCaption": "Photograph of Nigerian Labour Congress leader Joe Ajaero and workers at an NLC rally; not a photograph of allowance payments.",
-      "summary": "Vanguard's Saturday headline says the Federal Government has begun paying the ₦70,000 transport intervention allowance, but the scale and timetable of payments remain unclear.",
-      "content": "A report carried in the Saturday 12 December Nigerian news cycle says the Federal Government has begun payment of the ₦70,000 transport intervention allowance to civil servants. The development follows a reported 11 December deadline for the commencement of payments. At the time of this edition, a comprehensive official payment schedule, the number of workers paid and confirmation that payments have reached all eligible federal employees had not been independently established. The allowance was introduced as a temporary response to higher transport costs. Workers and unions will be looking for clarity on eligibility, payment batches and whether arrears are included.",
-      "whyItMatters": "The allowance affects household budgets for federal workers facing higher commuting costs. A reported start to payments is not the same as confirmation that every eligible worker has received the benefit.",
-      "whatHappensNext": "Watch for a formal circular from the Office of the Accountant-General or relevant ministries, and statements from labour unions confirming receipt by members.",
-      "radiantWavesView": "Government should publish the eligibility rules and payment timetable, while unions should provide verifiable updates from affected workers rather than treating a headline as proof of universal payment.",
-      "sources": [
-        {
-          "name": "Vanguard, 12 December 2026"
-        },
-        {
-          "name": "Latest Nigerian News headline roundup, 12 December 2026"
         }
       ]
     },
@@ -1684,26 +1666,6 @@
         },
         {
           "name": "PUNCH, 11 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Federal Government begins payment of ₦70,000 transport allowance to civil servants, reports say",
-      "category": "Nigeria",
-      "date": "2026-12-12",
-      "image": "https://styrke.no/content/uploads/2026/04/645816595_1282136977346147_3567750875230363917_n.jpg",
-      "imageCaption": "Photograph of Nigerian Labour Congress leader Joe Ajaero and workers at an NLC rally; not a photograph of allowance payments.",
-      "summary": "Vanguard's Saturday headline says the Federal Government has begun paying the ₦70,000 transport intervention allowance, but the scale and timetable of payments remain unclear.",
-      "content": "A report carried in the Saturday 12 December Nigerian news cycle says the Federal Government has begun payment of the ₦70,000 transport intervention allowance to civil servants. The development follows a reported 11 December deadline for the commencement of payments. At the time of this edition, a comprehensive official payment schedule, the number of workers paid and confirmation that payments have reached all eligible federal employees had not been independently established. The allowance was introduced as a temporary response to higher transport costs. Workers and unions will be looking for clarity on eligibility, payment batches and whether arrears are included.",
-      "whyItMatters": "The allowance affects household budgets for federal workers facing higher commuting costs. A reported start to payments is not the same as confirmation that every eligible worker has received the benefit.",
-      "whatHappensNext": "Watch for a formal circular from the Office of the Accountant-General or relevant ministries, and statements from labour unions confirming receipt by members.",
-      "radiantWavesView": "Government should publish the eligibility rules and payment timetable, while unions should provide verifiable updates from affected workers rather than treating a headline as proof of universal payment.",
-      "sources": [
-        {
-          "name": "Vanguard, 12 December 2026"
-        },
-        {
-          "name": "Latest Nigerian News headline roundup, 12 December 2026"
         }
       ]
     },
@@ -1959,6 +1921,23 @@
   ],
   "businessNews": [
     {
+      "title": "Nigeria targets five million households for cooking-gas access by 2030",
+      "category": "Business",
+      "date": "2026-12-12",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative photograph representing household energy access in Africa; not a photograph of a government distribution programme.",
+      "summary": "The Federal Government says it aims to extend cooking-gas access to five million households by 2030 as part of efforts to expand cleaner household energy.",
+      "content": "The Federal Government has announced a target of reaching five million households with cooking gas by 2030, according to a statement reported by the News Agency of Nigeria on Saturday. The target was presented as part of efforts to expand access to cleaner household energy. Achieving it will depend on affordability, reliable supply, cylinder availability, distribution infrastructure and safety education. The announcement is a policy target rather than evidence that the households have already received access.",
+      "whyItMatters": "Greater access to cleaner cooking options could reduce reliance on firewood and charcoal, but cost and safe handling remain major barriers for low-income households.",
+      "whatHappensNext": "Watch for details on funding, distribution partners, consumer affordability measures and safety programmes.",
+      "radiantWavesView": "A household-energy target needs transparent delivery milestones, reliable supply and practical affordability support so that families can use the fuel safely and consistently.",
+      "sources": [
+        {
+          "name": "News Agency of Nigeria, 12 December 2026"
+        }
+      ]
+    },
+    {
       "title": "Global investors prepare for central-bank decisions, earnings and G20 talks",
       "category": "Business",
       "date": "2026-12-11",
@@ -2105,6 +2084,26 @@
     }
   ],
   "technologyNews": [
+    {
+      "title": "UK Atomic Energy Authority suspends some operations after cybersecurity breach",
+      "category": "Europe",
+      "date": "2026-12-12",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative photograph of digital and scientific infrastructure; not a photograph of the UKAEA breach or an identified attacker.",
+      "summary": "The UK Atomic Energy Authority says a cybersecurity incident forced it to suspend access to some services, including Microsoft email and Teams, while recovery work continues.",
+      "content": "The UK Atomic Energy Authority (UKAEA), which leads Britain's nuclear-fusion research, has confirmed a cybersecurity breach discovered earlier this week. The agency closed some Microsoft services as a precaution and said recovery was proceeding in phases. The National Cyber Security Centre is assisting. UKAEA said operational sites and activities remain safe and secure and that it had found no evidence pointing to a hostile state or criminal network. The cause and perpetrator have not been disclosed. The incident comes amid a wider series of cyber incidents affecting British public bodies and businesses.",
+      "whyItMatters": "The breach highlights the exposure of critical research institutions and the public services that depend on connected digital systems. It also underlines the importance of separating confirmed operational impact from speculation about who was responsible.",
+      "whatHappensNext": "Watch for UKAEA's recovery updates, any formal investigation findings and guidance from the National Cyber Security Centre.",
+      "radiantWavesView": "Critical research and infrastructure organisations need tested contingency arrangements, strong identity controls and transparent incident reporting. Attribution should wait for evidence.",
+      "sources": [
+        {
+          "name": "The Guardian, 12 December 2026"
+        },
+        {
+          "name": "UK Atomic Energy Authority statement, 11 December 2026"
+        }
+      ]
+    },
     {
       "title": "AI-assisted cyberattacks disrupt government benefit systems across more than a dozen US states",
       "category": "USA",
@@ -3367,7 +3366,7 @@
     }
   ],
   "middaySummary": "Saturday's Midday News leads with Anthony Joshua's majority-decision victory over Tyson Fury in Cardiff, making him a three-time heavyweight world champion. In Nigeria, reports say the Federal Government has begun paying the ₦70,000 transport intervention allowance, although the nationwide rollout remains unclear. The Presidency has rejected a claim that Nigeria threatened the United States over President Tinubu's safety at the Miami G20. Across the Gulf, Houthi threats against Jeddah and Riyadh and a tanker attack near Yemen raise maritime-security concerns. Ghana has deported Aisha Huang after her prison sentence, according to Ghanaian media.",
-  "eveningSummary": "Friday evening's bulletin leads with Nigeria's security and election preparations, the reported deadline for the ₦70,000 federal workers' transport allowance, the Illela market fire, France's two no-confidence votes and developments in Sudan, Mozambique and Ukraine. France's government survived both motions before Sébastien Lecornu invoked Article 49.3 to advance the social security budget. The UN reports 54,880 people displaced in northern Mozambique in ten days. In Sudan, army chief Abdel Fattah al-Burhan rejected an externally imposed truce as the Security Council considered sanctions renewal. Saudi Arabia and Qatar have also made serious regional security allegations that remain subject to independent verification.",
+  "eveningSummary": "Saturday evening's bulletin leads with new Nigerian election-violence figures from Kimpact Development Initiative, which says it recorded 179 incidents and 31 deaths during 2026. Nigeria's political debate intensifies ahead of the January 2027 elections, while the Presidency continues to face scrutiny over the Miami G20 visit. In the UK, the Atomic Energy Authority confirms a cybersecurity breach affecting some services but says operational sites remain safe. Ukraine's president says Kyiv is ready to observe a proposed Christmas and New Year ceasefire, although no mutually agreed terms have been confirmed. Nigeria's cooking-gas access target and the day's major sports result are also covered.",
   "nightSummary": "Friday night's global edition leads with the rescue of 11 students abducted in Kogi State, with 14 still held; Seyi Makinde's latest explanation of his 2027 presidential challenge; the UN Security Council's two-month renewal of Sudan sanctions; and President Trump's announcement of proposed holiday ceasefires after a deadly day of attacks in Ukraine. France's government survived two no-confidence votes before invoking Article 49.3 on the social security budget. The UN's latest figures show 54,880 people displaced in Cabo Delgado in ten days. The G20 Leaders' Summit is scheduled for Miami on 14–15 December.",
   "middayHighlights": [
     {

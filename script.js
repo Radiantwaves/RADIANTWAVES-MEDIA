@@ -451,9 +451,12 @@ function renderNewsCard(item, options = {}) {
                      loading="lazy"
                      onerror="this.parentElement.classList.add('image-unavailable'); this.parentElement.setAttribute('data-fallback', 'Photograph unavailable'); this.remove()">
             </div>
-            
         `
-        : "";
+        : `
+            <div class="news-card-image image-unavailable" data-fallback="Photograph unavailable">
+                <div class="image-unavailable-label">Photograph unavailable</div>
+            </div>
+        `;
 
     const sourceHTML = sourceUrl
         ? `

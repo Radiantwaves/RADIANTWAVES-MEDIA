@@ -453,9 +453,7 @@ function renderNewsCard(item, options = {}) {
             </div>
         `
         : `
-            <div class="news-card-image image-unavailable" data-fallback="Photograph unavailable">
-                <div class="image-unavailable-label">Photograph unavailable</div>
-            </div>
+            <div class="news-card-image image-unavailable" data-fallback="Photograph unavailable"></div>
         `;
 
     const sourceHTML = sourceUrl

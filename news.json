@@ -1,92 +1,366 @@
 {
-  "edition": "Evening News Bulletin",
+  "edition": "Night News Bulletin",
   "date": "Wednesday, 16 December 2026",
-  "editionTime": "18:00",
-  "hero": {
-    "title": "EVENING NEWS: Nigeria grid collapses again; 1,000 prisoners exchanged; North Korea fires missiles",
-    "description": "RadiantWaves Media Wednesday Evening Global Bulletin: Nigeria's latest power crisis and expressway gridlock, a major Ukraine prisoner exchange, North Korean missile launches, European political developments and Africa's humanitarian challenges.",
-    "marquee": "EVENING UPDATE: NIGERIA GRID COLLAPSE • LAGOS–IBADAN EXPRESSWAY CRASH • 1,000 PRISONERS EXCHANGED • NORTH KOREA MISSILES • MACRON BACKS UKRAINE • SUDAN HUNGER CRISIS"
-  },
+  "editionTime": "22:00 WAT",
+  "hero": "NIGHT NEWS: Nigeria grid collapses again; Tinubu signs ₦66.45tn budget; UI tops national rankings",
   "morningSummary": "Wednesday's leading stories include renewed Russian attacks on Kyiv, a worsening coal-mine disaster in India, divisions exposed at the G20 summit, and major developments in Nigeria's refinery and election landscape. Across Africa, Somalia is seeking more time under its IMF programme while Kenya deepens strategic dialogue with the United States.",
-  "editorialNote": "Wednesday Evening Edition — 16 December 2026. Images use relevant, verified repository assets where available. Where an image is illustrative or a file photograph rather than the specific event, its caption says so. No shipping-container photographs are used as news illustrations.",
+  "editorialNote": "RadiantWaves Media separates confirmed facts, official claims and developing reports. File photographs are identified as such; illustrative images are not presented as photographs of the specific incident.",
   "featured": {
-    "title": "Swiss victims' lawyer warns Crans-Montana bar-fire trial may be years away",
-    "category": "Europe",
+    "title": "Nigeria's national grid collapses again as NISO identifies four transmission-line trips",
+    "category": "Nigeria",
     "date": "Wednesday, 16 December 2026",
-    "image": "assets/european-parliament.jpg",
-    "imageCaption": "European public institutions; illustrative file photograph, not the fire scene or court.",
-    "summary": "A lawyer representing victims of January's deadly bar fire in Crans-Montana says a criminal trial could be as much as eight years away.",
-    "content": "Reuters reports that the investigation is expected to be lengthy. The warning reflects the complexity of establishing responsibility and completing the criminal investigation; it is not a court timetable.",
-    "whyItMatters": "Families seeking accountability face a long wait, while questions about fire safety and venue oversight remain important.",
-    "whatHappensNext": "Watch for the investigation's progress, expert findings and any formal charging decisions.",
-    "radiantWavesView": "Victims deserve timely updates, a thorough investigation and transparent answers about safety failures.",
+    "image": "https://www.niso.org.ng/GetImageFromDB.ashx?NewsID=20",
+    "imageCaption": "NISO control-room briefing; official contextual image, not a photograph of the December 16 outage.",
+    "summary": "Nigeria suffered another major grid outage. NISO says four 330kV transmission lines tripped, removing 837.9MW from the Delta and Okpai generation complexes and triggering a wider system disturbance.",
+    "content": "The Nigerian Independent System Operator said the disturbance began at 13:05 on December 16. The Ughelli–Benin and Ughelli–Sapele lines tripped, removing 408.9MW from the Delta Complex. Okpai–Onitsha lines 1 and 2 also tripped, removing a further 429MW from the Okpai Complex. The combined initial loss was 837.9MW from a grid generating about 5,000MW, followed by further reactions across generating units and transmission lines. NISO said restoration began immediately at the National Control Centre in Osogbo and that investigations were continuing. Later readings showed partial recovery, but distribution allocation remained far below normal.",
+    "whyItMatters": "Repeated outages undermine homes, hospitals, schools, small businesses and industrial production, while forcing consumers to spend more on alternative power.",
+    "whatHappensNext": "NISO is expected to publish further restoration data and the outcome of its technical investigation. Consumers should follow their distribution companies for local supply updates.",
+    "radiantWavesView": "The public deserves a clear incident report, a transparent restoration timeline and measurable action to reduce repeated system failures.",
     "sources": [
       {
-        "name": "Reuters, 16 December 2026"
+        "name": "NISO statement, 16 December 2026"
+      },
+      {
+        "name": "TheCable, 16 December 2026"
+      },
+      {
+        "name": "Premium Times, 16 December 2026"
+      },
+      {
+        "name": "Vanguard, 16 December 2026"
       }
     ]
   },
   "breaking": [
-    "Nigeria's national grid suffers another major disturbance; generation falls to 0.50MW before partial restoration.",
-    "Truck and commercial bus crash near OPIC Bus Stop leaves Lagos-Ibadan Expressway commuters stranded for over five hours.",
-    "Russia and Ukraine exchange another 1,000 prisoners in US-backed operation in Belarus.",
-    "North Korea fires short-range ballistic missiles off its west coast, Seoul says.",
-    "Macron backs Zelenskyy and announces Paris meeting of ballistic-missile defence coalition.",
-    "Tommy Robinson spared jail after conviction for harassing two journalists.",
-    "Germany's SPD prepares leadership change as governing coalition faces pressure.",
-    "Tinubu signs amended ₦66.45 trillion 2026 budget into law.",
-    "Two killed as renewed Delta community clash leaves homes and vehicles burnt, police say.",
-    "Sudan's hunger crisis deepens as children die amid worsening food shortages, AP reports."
+    "Nigeria's national grid suffers another major outage; NISO identifies four transmission-line trips and an initial loss of 837.9MW.",
+    "Tinubu signs the amended ₦66.45 trillion 2026 budget into law.",
+    "University of Ibadan ranks first among 136 Nigerian universities in the 2026 national ranking.",
+    "NNPC says first gas has entered the AKK pipeline system, reaching Abuja.",
+    "Truck and commercial bus crash near OPIC leaves Lagos–Ibadan Expressway commuters stranded for more than five hours.",
+    "Kenya reports five deaths and 23 hospitalisations linked to anthrax-infected hippo meat in Kilifi County.",
+    "Somalia's parliament approves disputed electoral-law changes despite a boycott by more than 100 lawmakers.",
+    "Russia and Ukraine carry out another major prisoner exchange, with US envoys observing in Belarus.",
+    "Macron backs Zelenskyy and says first test of the Freyja missile interceptor is planned for early 2027.",
+    "North Korea launches a ballistic missile towards the sea, South Korean military says."
   ],
   "topStories": [
     {
-      "title": "North Korea fires short-range ballistic missiles as regional tensions rise",
-      "category": "Asia",
+      "title": "Nigeria's national grid collapses again as NISO identifies four transmission-line trips",
+      "category": "Nigeria",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/xi.jpg",
-      "imageCaption": "Chinese President Xi Jinping; file photograph used for regional diplomatic context, not a photograph of the missile launch.",
-      "summary": "South Korea's military says North Korea fired several short-range ballistic missiles towards waters off its west coast on Wednesday.",
-      "content": "Reuters reported the launches, marking a second consecutive week of missile activity by Pyongyang. South Korean authorities were monitoring the situation and coordinating with allies. The report did not indicate that the missiles threatened civilian territory.",
-      "whyItMatters": "Repeated launches heighten military tension in Northeast Asia and complicate diplomatic efforts on denuclearisation.",
-      "whatHappensNext": "Watch for assessments from South Korea, Japan and the United States and any response from Pyongyang.",
-      "radiantWavesView": "Regional security reporting must distinguish confirmed launches from speculation about intent or capability.",
+      "image": "https://www.niso.org.ng/GetImageFromDB.ashx?NewsID=20",
+      "imageCaption": "NISO control-room briefing; official contextual image, not a photograph of the December 16 outage.",
+      "summary": "Nigeria suffered another major grid outage. NISO says four 330kV transmission lines tripped, removing 837.9MW from the Delta and Okpai generation complexes and triggering a wider system disturbance.",
+      "content": "The Nigerian Independent System Operator said the disturbance began at 13:05 on December 16. The Ughelli–Benin and Ughelli–Sapele lines tripped, removing 408.9MW from the Delta Complex. Okpai–Onitsha lines 1 and 2 also tripped, removing a further 429MW from the Okpai Complex. The combined initial loss was 837.9MW from a grid generating about 5,000MW, followed by further reactions across generating units and transmission lines. NISO said restoration began immediately at the National Control Centre in Osogbo and that investigations were continuing. Later readings showed partial recovery, but distribution allocation remained far below normal.",
+      "whyItMatters": "Repeated outages undermine homes, hospitals, schools, small businesses and industrial production, while forcing consumers to spend more on alternative power.",
+      "whatHappensNext": "NISO is expected to publish further restoration data and the outcome of its technical investigation. Consumers should follow their distribution companies for local supply updates.",
+      "radiantWavesView": "The public deserves a clear incident report, a transparent restoration timeline and measurable action to reduce repeated system failures.",
       "sources": [
+        {
+          "name": "NISO statement, 16 December 2026"
+        },
+        {
+          "name": "TheCable, 16 December 2026"
+        },
+        {
+          "name": "Premium Times, 16 December 2026"
+        },
+        {
+          "name": "Vanguard, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Truck and bus crash leaves Lagos–Ibadan Expressway commuters stranded for hours",
+      "category": "Nigeria",
+      "date": "Wednesday, 16 December 2026",
+      "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/Lagos-Ibadan-Expressway-Gridlock.png",
+      "imageCaption": "File photograph of traffic congestion on the Lagos–Ibadan Expressway; illustrative only, not the December 16 crash scene.",
+      "summary": "A truck carrying bottled water reportedly fell onto a commercial bus near OPIC Bus Stop, leaving motorists and commuters stranded for more than five hours.",
+      "content": "A PUNCH correspondent reported severe disruption in both directions after a crash involving a truck conveying bottled water and a commercial bus around OPIC Bus Stop. The truck reportedly fell onto the bus as it travelled towards Mowe. Hundreds of road users were caught in the resulting congestion, which affected traffic from Long Bridge towards Lagos and from Lagos towards Mowe. Motorists driving against traffic worsened the obstruction. The report did not establish a confirmed casualty figure.",
+      "whyItMatters": "The corridor is a major route between Lagos, Ogun State and the South-West. Prolonged disruption affects workers, traders, transport operators and emergency access.",
+      "whatHappensNext": "Watch for updates from FRSC, LASTMA and Ogun State traffic authorities on vehicle recovery, casualty confirmation and traffic restoration.",
+      "radiantWavesView": "Authorities need effective incident response and traffic control, while motorists should avoid wrong-way driving that puts others at risk.",
+      "sources": [
+        {
+          "name": "Punch, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Tinubu signs amended ₦66.45 trillion 2026 budget into law",
+      "category": "Nigeria",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File photograph of President Bola Tinubu; not a photograph of the signing ceremony.",
+      "summary": "President Bola Tinubu has signed the amended ₦66.45 trillion 2026 budget, according to a Presidency announcement reported on Wednesday.",
+      "content": "The signing gives legal effect to the revised federal spending plan. The size of the budget places renewed attention on revenue assumptions, borrowing, debt-service costs, capital releases and the ability of ministries and agencies to deliver projects. The headline figure alone does not establish how much funding will reach projects or when releases will occur. The government will need to publish implementation details and explain any changes from the earlier appropriation.",
+      "whyItMatters": "Budget execution will shape public services, infrastructure spending, social programmes and Nigeria's fiscal position.",
+      "whatHappensNext": "Watch for the approved appropriation details, ministry allocations, revenue performance and quarterly implementation reports.",
+      "radiantWavesView": "The public should be able to track actual releases and outcomes, not only the total budget announced.",
+      "sources": [
+        {
+          "name": "Premium Times, 16 December 2026"
+        },
+        {
+          "name": "Punch, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "University of Ibadan tops Nigeria's 2026 national university ranking",
+      "category": "Nigeria",
+      "date": "Wednesday, 16 December 2026",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/03/02225942/UI-gate.jpg",
+      "imageCaption": "File photograph of the University of Ibadan entrance.",
+      "summary": "The University of Ibadan ranked first among 136 universities in the Federal Government's 2026 national tertiary education ranking, ahead of UNILAG and Covenant University.",
+      "content": "The Nigerian Tertiary Education Ranking Advisory Committee reported that the University of Ibadan scored 81.22 out of 100. The University of Lagos placed second with 70.55, Covenant University third with 69.70, Afe Babalola University fourth with 67.17 and Ahmadu Bello University fifth with 67.04. The assessment covered 43 federal, 36 state and 57 private universities and used 22 indicators, including research output, academic reputation, staffing, infrastructure, electricity and internet connectivity, gender parity and institutional AI policies.",
+      "whyItMatters": "The ranking gives students, parents and institutions a new national benchmark, although rankings should be read alongside course accreditation, graduate outcomes and affordability.",
+      "whatHappensNext": "Universities are expected to use the results as a baseline for improvements ahead of the next assessment.",
+      "radiantWavesView": "A credible ranking is useful when its methodology is transparent and institutions respond with practical improvements in teaching, research and student support.",
+      "sources": [
+        {
+          "name": "Punch, 16 December 2026"
+        },
+        {
+          "name": "The Guardian Nigeria, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "NNPC delivers first gas to Abuja through AKK pipeline",
+      "category": "Business",
+      "date": "Wednesday, 16 December 2026",
+      "image": "https://fde-nnpc-web-cms-prod-dwfrd0hraahrbhhg.a02.azurefd.net/uploads/AKK_GAS_613d398061.jpg",
+      "imageCaption": "NNPC photograph of gas pipeline infrastructure at Ajaokuta, dated December 14, 2026.",
+      "summary": "NNPC says natural gas has entered the Ajaokuta–Kaduna–Kano pipeline system, marking first gas delivery to Abuja and a step towards supplying power and industry.",
+      "content": "NNPC Limited announced that gas-in was achieved on December 14 through the AKK Early Gas Delivery initiative. The initial section covers about 218 kilometres of the 40-inch pipeline from Ajaokuta to the Abuja Intermediate Pigging Station, with a 15-kilometre spur to the Abuja Independent Power Plant at Gwagwalada. NNPC says Kaduna and Kano are expected to receive gas in 2027, while the full 623-kilometre pipeline is being completed. The company says the pipeline is designed to transport up to 2.2 billion standard cubic feet of gas daily when fully operational.",
+      "whyItMatters": "The project could support power generation, fertiliser production, manufacturing and CNG distribution, but its benefits depend on reliable supply, commissioning and downstream connections.",
+      "whatHappensNext": "Watch for the Abuja power plant's commissioning timetable, gas volumes delivered and progress on the Kaduna and Kano sections.",
+      "radiantWavesView": "The milestone matters only if gas reaches productive users reliably and translates into electricity, jobs and lower industrial costs.",
+      "sources": [
+        {
+          "name": "NNPC Limited, 16 December 2026"
+        },
+        {
+          "name": "BusinessDay, 16 December 2026"
+        },
+        {
+          "name": "Punch, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "NYSC plans to deploy more than 400,000 corps members for 2027 election duty",
+      "category": "Nigeria",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/news/inec-voter-registration.jpg",
+      "imageCaption": "File photograph of Nigeria's electoral registration process; illustrative context for election administration.",
+      "summary": "The NYSC says more than 400,000 corps members are expected to serve as ad hoc staff during the 2027 general elections.",
+      "content": "NYSC Director-General Olakunle Nafiu said the projected deployment would be about 70,000 higher than the corps members used in the 2023 elections, according to Punch. The plan places renewed attention on the role of young graduates in election administration and the need for adequate training, safety arrangements, transparent recruitment and coordination with the Independent National Electoral Commission.",
+      "whyItMatters": "The scale of deployment makes corps-member safety, neutrality and operational readiness important to public confidence in the election.",
+      "whatHappensNext": "Watch for INEC's formal staffing framework, training schedules, security arrangements and deployment criteria.",
+      "radiantWavesView": "Election workers must be protected and properly trained, and their selection and conduct must remain politically impartial.",
+      "sources": [
+        {
+          "name": "Punch, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Kenya reports five deaths after people consume anthrax-infected hippo meat",
+      "category": "Africa",
+      "date": "Wednesday, 16 December 2026",
+      "image": "https://www.afp.com/sites/default/files/afp-stories/cf2aeaa2cbe08a9c67db0ba28b02e294-0-hi.jpg",
+      "imageCaption": "AFP file photograph of a hippopotamus; illustrative wildlife image, not the animal linked to the outbreak.",
+      "summary": "Five people have died and 23 have been hospitalised in Kenya's Kilifi County after consuming meat from a hippopotamus infected with anthrax, officials say.",
+      "content": "Kenyan health officials said laboratory tests confirmed anthrax in samples from the animal and affected people. AFP reported that 1,456 people were listed as exposed and 156 were showing symptoms. Authorities have opened treatment centres, traced people who may have eaten the meat and restricted movement of livestock and animal products in the affected area. The figures reflect official updates available on Wednesday and may change as surveillance continues.",
+      "whyItMatters": "The outbreak highlights the risks of consuming meat from animals found dead and the importance of coordinated veterinary and public-health surveillance.",
+      "whatHappensNext": "Watch for updated exposure figures, test results, livestock controls and public-health advice from Kilifi County and Kenya's national authorities.",
+      "radiantWavesView": "Communities need rapid risk communication and accessible care. People should avoid meat from animals found dead and seek medical advice if they may have been exposed.",
+      "sources": [
+        {
+          "name": "Associated Press, 16 December 2026"
+        },
+        {
+          "name": "AFP, 16 December 2026"
+        },
         {
           "name": "Reuters, 16 December 2026"
         }
       ]
     },
     {
-      "title": "Russia and Ukraine exchange another 1,000 prisoners in major humanitarian operation",
+      "title": "Somalia's parliament passes disputed electoral-law changes despite boycott",
+      "category": "Africa",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/news/somalia-un-mission.jpg",
+      "imageCaption": "File photograph of the UN mission in Somalia; contextual image, not the parliamentary vote.",
+      "summary": "Somalia's federal parliament has approved amendments to electoral and political-party laws despite a boycott by more than 100 lawmakers.",
+      "content": "Reports from Mogadishu say a joint sitting of the two chambers approved changes intended to establish a one-person, one-vote system based on closed-list proportional representation. The sitting was attended by 171 MPs, while more than 100 lawmakers boycotted it and questioned the legality and procedure. Supporters say the laws provide a framework for direct elections; opponents argue the process lacks agreement and could concentrate influence over candidate lists in political parties.",
+      "whyItMatters": "The dispute could affect political legitimacy, federal relations and the timetable for Somalia's electoral transition.",
+      "whatHappensNext": "Watch for reactions from opposition MPs, federal member states, the presidency and international partners, as well as any legal challenge.",
+      "radiantWavesView": "Electoral reform needs broad political agreement and public trust. A vote passed amid a major boycott may deepen rather than resolve divisions.",
+      "sources": [
+        {
+          "name": "SONNA, 16 December 2026"
+        },
+        {
+          "name": "Hiiraan Online, 16 December 2026"
+        },
+        {
+          "name": "DNE Africa, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Eight countries warn military build-ups near Sudan's eastern border threaten regional stability",
+      "category": "Africa",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative map of Africa; not a photograph of forces or the border area.",
+      "summary": "Eight countries have urged restraint over fighting in Sudan's Blue Nile state and reported military build-ups near its eastern border.",
+      "content": "A joint statement by Qatar, Saudi Arabia, Egypt, Turkey, Kuwait, Oman, Pakistan and Somalia expressed concern that the escalation could threaten regional peace and security. The statement called for respect for Sudan's sovereignty and international law but did not identify a country responsible for the reported build-ups or announce any military response. Sudan's war between the army and the Rapid Support Forces has already displaced millions and created a severe humanitarian crisis.",
+      "whyItMatters": "Further regional involvement could widen the conflict and intensify displacement, food insecurity and instability around the Horn of Africa and Red Sea.",
+      "whatHappensNext": "Watch for diplomatic engagement, verified information about cross-border movements and developments in Blue Nile state.",
+      "radiantWavesView": "Claims about external backing should be attributed and independently checked. The priority remains civilian protection and a negotiated end to the war.",
+      "sources": [
+        {
+          "name": "The Defense Post, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Russia and Ukraine exchange another 1,000 prisoners in second phase of major swap",
       "category": "World",
       "date": "Wednesday, 16 December 2026",
       "image": "assets/leaders/zelensky.jpg",
-      "imageCaption": "Ukrainian President Volodymyr Zelenskyy; file photograph.",
-      "summary": "Russia and Ukraine exchanged a further 1,000 prisoners on Wednesday, the second major phase of a US-backed exchange, Reuters reports.",
-      "content": "The exchange took place in Belarus under the observation of US envoys Jared Kushner and Steve Witkoff. It follows an earlier phase and is being described as part of a much larger operation. The releases are a significant humanitarian development, but they do not amount to a ceasefire or peace agreement.",
-      "whyItMatters": "Thousands of families may receive news of relatives, while the wider war continues and civilian infrastructure remains at risk.",
-      "whatHappensNext": "Monitor confirmation from both governments, the total number released and any follow-up diplomatic contacts.",
-      "radiantWavesView": "The releases deserve recognition as a humanitarian step, without overstating their significance for ending the war.",
+      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelenskyy; not a photograph of the prisoner exchange.",
+      "summary": "Russia and Ukraine have carried out a further large prisoner exchange, with US envoys observing the operation in Belarus, according to reports.",
+      "content": "The second phase of the exchange brought the total number of people returned in the two-stage operation to 1,000, according to international reporting. US special envoys Steve Witkoff and Jared Kushner travelled to Belarus to observe the process. The exchange is a humanitarian development but does not signal a ceasefire or agreement on the central political and territorial issues in the war.",
+      "whyItMatters": "Prisoner exchanges provide relief to families and show that limited practical cooperation remains possible despite the continuing conflict.",
+      "whatHappensNext": "Watch for confirmation of identities and numbers from both governments, further exchanges and any movement on ceasefire proposals.",
+      "radiantWavesView": "Humanitarian arrangements should be protected from political manipulation and should not be mistaken for a wider peace settlement.",
       "sources": [
         {
           "name": "Reuters, 16 December 2026"
+        },
+        {
+          "name": "Associated Press, 16 December 2026"
+        },
+        {
+          "name": "The Washington Post, 16 December 2026"
         }
       ]
     },
     {
-      "title": "Macron backs Zelenskyy and announces Paris air-defence coalition meeting",
+      "title": "Macron backs Zelenskyy and advances European missile-defence project for Ukraine",
       "category": "Europe",
       "date": "Wednesday, 16 December 2026",
       "image": "assets/leaders/macron.jpg",
-      "imageCaption": "French President Emmanuel Macron; file photograph.",
-      "summary": "French President Emmanuel Macron has backed Ukraine's position and announced a meeting of the ballistic-missile defence coalition in Paris.",
-      "content": "Reuters reports that Macron and Zelenskyy met in Paris amid renewed diplomatic activity over the war. The coalition, founded in Paris in July with Ukraine and nine European partners, is intended to help strengthen Ukraine's air defences. Macron's comments also pushed back against US President Donald Trump's criticism of Kyiv.",
-      "whyItMatters": "European governments are seeking to preserve Ukraine's security support as US-led diplomacy continues.",
-      "whatHappensNext": "Watch for the coalition meeting's commitments, additional air-defence support and a joint French-Ukrainian statement.",
-      "radiantWavesView": "Security commitments should be judged by what is delivered and whether they contribute to civilian protection and a sustainable settlement.",
+      "imageCaption": "File photograph of French President Emmanuel Macron; not a photograph of the Paris meeting.",
+      "summary": "French President Emmanuel Macron reaffirmed support for Ukraine and said the first test of a European-Ukrainian ballistic-missile interceptor is planned for early 2027.",
+      "content": "After meeting Volodymyr Zelenskyy in Paris, Macron rejected Donald Trump's suggestion that Kyiv was less interested than Moscow in ending the war. Macron said the first test of the Freyja interceptor project was planned for early 2027. The system is intended to help protect Ukrainian cities from Russian ballistic missiles and reduce reliance on US-made Patriot interceptors. The project remains under development and is not yet an operational replacement.",
+      "whyItMatters": "The initiative reflects European efforts to strengthen Ukraine's air defence and reduce dependence on scarce US interceptor supplies.",
+      "whatHappensNext": "Watch for technical testing, production commitments, funding and decisions by countries able to transfer existing air-defence systems.",
+      "radiantWavesView": "Military announcements should be assessed against delivery schedules and operational capability; planned tests are not the same as a deployed system.",
       "sources": [
         {
-          "name": "Reuters, 16 December 2026; AFP"
+          "name": "Reuters, 16 December 2026"
+        },
+        {
+          "name": "AFP, 16 December 2026"
+        },
+        {
+          "name": "Associated Press, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "North Korea fires ballistic missile towards sea, South Korean military says",
+      "category": "Asia",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/leaders/xi.jpg",
+      "imageCaption": "File photograph of China's President Xi Jinping used only as regional context; not a photograph of the North Korean launch.",
+      "summary": "South Korea's military says North Korea launched a ballistic missile towards the sea, a day after Pyongyang vowed to strengthen its nuclear forces.",
+      "content": "The South Korean military reported the launch on Wednesday. The incident adds to a pattern of missile activity and heightened rhetoric on the Korean Peninsula. Available reporting did not establish that the missile threatened civilian territory. South Korean and allied authorities were monitoring the situation.",
+      "whyItMatters": "Repeated missile tests raise the risk of miscalculation and complicate diplomatic efforts on regional security and denuclearisation.",
+      "whatHappensNext": "Watch for assessments from South Korea, Japan and the United States and any official response from Pyongyang.",
+      "radiantWavesView": "The public should receive verified information about the launch and its assessed trajectory, without speculation about unconfirmed intent.",
+      "sources": [
+        {
+          "name": "Associated Press, 16 December 2026"
+        },
+        {
+          "name": "The Washington Post, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "World Bank says renewed conflict deepens Yemen's economic contraction",
+      "category": "World",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative regional photograph; not a photograph of the economic conditions described.",
+      "summary": "The World Bank forecasts Yemen's economy will contract by 1.5% in 2026 as renewed conflict, suspended oil exports and trade disruption deepen pressure on households.",
+      "content": "The World Bank's Fall 2026 Yemen Economic Monitor says the country faces a fourth consecutive year of economic decline. Shipping through the Bab el-Mandeb Strait fell to its lowest monthly level since 2019, while energy shortages, weak demand and transport disruption have weighed on businesses. Inflation is estimated to ease to 9.3% this year, but food costs, weak incomes and displacement continue to hurt households. The Bank says a durable political and security arrangement would be necessary for recovery.",
+      "whyItMatters": "Yemen's crisis affects livelihoods and essential services and adds to instability around a strategically important international shipping route.",
+      "whatHappensNext": "Watch for conflict developments, oil-export conditions, shipping data and international support for economic stabilisation.",
+      "radiantWavesView": "Economic recovery cannot be separated from civilian protection, functioning institutions and a credible path towards lasting peace.",
+      "sources": [
+        {
+          "name": "World Bank, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Iran says it is preparing to challenge US naval blockade as economic pressure mounts",
+      "category": "World",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative regional photograph; not a photograph of a naval operation.",
+      "summary": "A senior Iranian official says orders have been issued to challenge a US naval blockade, amid rising economic pressure and regional tensions.",
+      "content": "Al Jazeera reported that an Iranian security official said the country's armed forces had been instructed to challenge the blockade. The statement marks a further escalation in rhetoric between Tehran and Washington. The available report does not establish that a specific confrontation has taken place. Any operational developments require confirmation from the relevant authorities and independent maritime reporting.",
+      "whyItMatters": "A confrontation could disrupt regional shipping and energy markets and increase the risk of a wider military crisis.",
+      "whatHappensNext": "Watch for statements from US and Iranian officials, maritime advisories and independently verified reports of incidents at sea.",
+      "radiantWavesView": "Statements of intent should not be reported as completed military action. Independent confirmation is essential in a fast-moving security situation.",
+      "sources": [
+        {
+          "name": "Al Jazeera, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Denmark's intelligence service warns of alleged Russian threats against European defence industry leaders",
+      "category": "Europe",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/leaders/merz.jpg",
+      "imageCaption": "File photograph of a European political leader; illustrative context, not a photograph of Danish intelligence officials.",
+      "summary": "Denmark's military intelligence service has warned that Russia may be planning attacks against senior figures in Europe's defence industry, according to a defence news report.",
+      "content": "The Defense Post reported that Danish military intelligence had warned of alleged Russian plans to target senior figures in the European defence industry to deter support for Ukraine. The warning is an intelligence assessment, not confirmation that an attack has occurred. The public report did not provide independently verifiable operational details.",
+      "whyItMatters": "The warning could affect security arrangements for defence executives and the wider European debate about support for Ukraine.",
+      "whatHappensNext": "Watch for official statements from Denmark and other European governments and any resulting security measures.",
+      "radiantWavesView": "Intelligence warnings should be attributed precisely and treated as assessments until corroborated by public evidence.",
+      "sources": [
+        {
+          "name": "The Defense Post, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "New York attorney-general investigates what Nvidia board knew about CEO's alleged affairs",
+      "category": "USA",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative AI data-centre photograph; not an image of Nvidia executives or the investigation.",
+      "summary": "New York Attorney-General Letitia James is investigating what Nvidia's board and senior leaders knew about allegations concerning chief executive Jensen Huang, Al Jazeera reports.",
+      "content": "The report says the inquiry is examining the company's board-level knowledge of alleged personal conduct by its chief executive. The existence of an investigation does not establish wrongdoing by the company or any individual. The scope, evidence and potential legal implications will depend on what investigators establish and any formal findings.",
+      "whyItMatters": "The case raises questions about corporate governance, disclosure obligations and oversight of senior executives at a major technology company.",
+      "whatHappensNext": "Watch for statements from the attorney-general's office and Nvidia, and for any formal filings or findings.",
+      "radiantWavesView": "Allegations should remain clearly identified as allegations unless established by an official finding or court decision.",
+      "sources": [
+        {
+          "name": "Al Jazeera, 16 December 2026"
         }
       ]
     },
@@ -125,193 +399,6 @@
       ]
     },
     {
-      "title": "Swiss victims' lawyer warns Crans-Montana bar-fire trial may be years away",
-      "category": "Europe",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/european-parliament.jpg",
-      "imageCaption": "European public institutions; illustrative file photograph, not the fire scene or court.",
-      "summary": "A lawyer representing victims of January's deadly bar fire in Crans-Montana says a criminal trial could be as much as eight years away.",
-      "content": "Reuters reports that the investigation is expected to be lengthy. The warning reflects the complexity of establishing responsibility and completing the criminal investigation; it is not a court timetable.",
-      "whyItMatters": "Families seeking accountability face a long wait, while questions about fire safety and venue oversight remain important.",
-      "whatHappensNext": "Watch for the investigation's progress, expert findings and any formal charging decisions.",
-      "radiantWavesView": "Victims deserve timely updates, a thorough investigation and transparent answers about safety failures.",
-      "sources": [
-        {
-          "name": "Reuters, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Nigeria's national grid collapses again, generation falls to near zero",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/nigeria-national-assembly.jpg",
-      "imageCaption": "Nigerian public infrastructure; illustrative file photograph, not a photograph of the grid failure.",
-      "summary": "Nigeria experienced another major electricity-grid collapse on Wednesday, with generation falling from thousands of megawatts to almost zero, according to NISO data reported by Vanguard.",
-      "content": "Vanguard reported generation falling to 0.50MW by 2pm, with only the Omoku plant remaining on the system. NISO attributed the disturbance to the tripping of the Ughelli–Benin and Ughelli–Sapele 330kV lines at 13:05, which removed generation from the Delta complex. By late afternoon some distribution allocations had resumed, but restoration was incomplete in several areas.",
-      "whyItMatters": "Repeated collapses disrupt homes, hospitals, businesses, schools and industrial production, while forcing households and firms to rely on costly generators.",
-      "whatHappensNext": "Watch NISO's restoration updates, a full technical explanation and measures to prevent further system disturbances.",
-      "radiantWavesView": "Consumers need a transparent incident report, clear restoration updates and measurable improvements in grid reliability.",
-      "sources": [
-        {
-          "name": "Vanguard, 16 December 2026; Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Lagos-Ibadan Expressway crash leaves commuters stranded for more than five hours",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/nigeria-national-assembly.jpg",
-      "imageCaption": "Illustrative Nigerian transport and public-infrastructure image; not a photograph of the crash.",
-      "summary": "A truck and commercial bus reportedly crashed around OPIC Bus Stop, triggering severe gridlock in both directions of the Lagos-Ibadan Expressway.",
-      "content": "Punch reports that the truck, which was conveying bottled water, fell onto a commercial bus travelling towards Mowe. Hundreds of road users were stranded for more than five hours, with motorists driving against traffic worsening the congestion. The report did not establish a confirmed casualty figure.",
-      "whyItMatters": "The corridor is a major route for commuters, freight and holiday travel; prolonged gridlock creates safety risks and economic losses.",
-      "whatHappensNext": "Motorists should follow traffic and police instructions, avoid driving against the flow and check verified traffic updates before travelling. Authorities should clarify casualties and reopening arrangements.",
-      "radiantWavesView": "We will not publish unverified casualty figures. The priority is road-user safety, emergency access and an accountable investigation.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Tinubu signs amended ₦66.45 trillion 2026 budget into law",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/tinubu.jpg",
-      "imageCaption": "President Bola Tinubu; file photograph.",
-      "summary": "President Bola Tinubu has assented to the amended 2026 Appropriation Bill, valued at ₦66.45 trillion, according to Punch.",
-      "content": "The National Assembly passed the revised budget before presidential assent. Punch reports that the allocation includes about ₦20.2 trillion for debt servicing and ₦25.4 trillion for capital expenditure. The detailed implementation schedule and releases will determine how much of the approved capital spending reaches projects.",
-      "whyItMatters": "The budget affects public investment, debt costs, infrastructure delivery and the government's fiscal position.",
-      "whatHappensNext": "Watch for the published appropriation details, cash-release schedule and quarterly implementation reports.",
-      "radiantWavesView": "Budget approval is only the first step; transparent procurement and delivery evidence are essential to public accountability.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Bayelsa governor signs ₦1.24 trillion 2027 budget, capital projects take priority",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/seyi-makinde.jpg",
-      "imageCaption": "Nigerian state governor; illustrative file photograph and not Bayelsa Governor Douye Diri.",
-      "summary": "Bayelsa State Governor Douye Diri has signed the state's ₦1.24 trillion 2027 budget into law.",
-      "content": "Punch reports that about 68 per cent of the budget is earmarked for capital projects, including roads, health and education. The governor's office is expected to provide details of implementation and project allocations.",
-      "whyItMatters": "The budget will shape infrastructure and public-service delivery in the oil-producing state.",
-      "whatHappensNext": "Watch for the budget document, procurement plans and quarterly project progress reports.",
-      "radiantWavesView": "Capital allocations should be matched by transparent project selection, community consultation and measurable delivery.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Two killed as renewed Delta community clash leaves homes and vehicles burnt",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/africa.jpeg",
-      "imageCaption": "Regional file photograph; not a photograph of the affected Delta communities or the clash.",
-      "summary": "Police say two people were killed and homes and vehicles burnt in renewed clashes between Emu-Ebendo and Obodougwa communities in Delta State.",
-      "content": "Punch reports that the violence occurred in Ndokwa West Local Government Area. Details of the immediate trigger, arrests and the extent of property damage require further official confirmation. Community tensions and retaliatory violence remain concerns.",
-      "whyItMatters": "The incident threatens civilian safety, livelihoods and peaceful relations between neighbouring communities.",
-      "whatHappensNext": "Watch for police investigation updates, state intervention and support for affected families.",
-      "radiantWavesView": "The response should prioritise protection, impartial investigation, de-escalation and assistance to displaced residents.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Military reports air strikes against armed groups in Borno and Adamawa",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/africa.jpeg",
-      "imageCaption": "Regional file photograph; not a photograph of the military operation.",
-      "summary": "Nigeria's military says air operations in Borno and Adamawa between December 13 and 15 targeted armed-group fighters and logistics assets.",
-      "content": "Punch reports the military's account under Operation Hadin Kai. Independent verification of the reported results and any civilian impact was not available in the initial report. Military claims about casualties or destroyed assets should therefore remain attributed to the military.",
-      "whyItMatters": "The north-east conflict continues to affect civilian security, displacement, education and local economic activity.",
-      "whatHappensNext": "Watch for independent reporting, civilian-protection assessments and further military briefings.",
-      "radiantWavesView": "Operations must be judged by verified outcomes, protection of civilians and accountability for any harm.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Federal Government unveils five-year civil service reform plan for 2026–2030",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/uk-government.jpg",
-      "imageCaption": "Government administration; illustrative file photograph, not a Nigerian civil service event.",
-      "summary": "The Federal Government has unveiled a proposed five-year plan to reform the federal civil service between 2026 and 2030.",
-      "content": "Punch reports that the programme is focused on efficiency, digital transformation and institutional performance. The impact will depend on implementation, staff training, public-service standards and transparent monitoring.",
-      "whyItMatters": "An effective civil service affects the delivery of public services, business regulation and public trust.",
-      "whatHappensNext": "Watch for the implementation roadmap, funding, measurable targets and consultation with workers and unions.",
-      "radiantWavesView": "Reform should improve service quality and accountability while protecting fair treatment and professional standards for public servants.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Meta introduces expanded teen safety controls on Instagram and Facebook",
-      "category": "Technology",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Digital technology; illustrative image, not a photograph of Meta's announcement.",
-      "summary": "Meta has announced additional teen-safety controls across Instagram and Facebook, including screen-time reminders and expanded parental controls.",
-      "content": "Punch reports the announcement amid wider scrutiny of social-media safety and platform responsibility. The practical impact will depend on default settings, age assurance, how controls work and whether young users can bypass them.",
-      "whyItMatters": "Online safety affects young people's privacy, wellbeing and exposure to harmful content, while parental controls raise questions about autonomy and data protection.",
-      "whatHappensNext": "Watch for rollout details, regional availability and independent assessments of whether the controls reduce harm.",
-      "radiantWavesView": "Safety features should be transparent, effective and privacy-conscious, with clear accountability for platforms.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Nigerian-born aviation entrepreneur in talks with government over local airline operations",
-      "category": "Business",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/market.jpeg",
-      "imageCaption": "Nigerian business and investment environment; illustrative photograph, not the company or negotiations.",
-      "summary": "BusinessDay reports that the founder of a US aviation company is in discussions with the Federal Government about establishing local operations.",
-      "content": "The proposal could bring investment, jobs and technical capacity, but the commercial and regulatory details have not been fully established in public reporting. Any launch would require compliance with Nigerian aviation safety, licensing and operational standards.",
-      "whyItMatters": "New aviation capacity could improve connectivity, but only if it is financially sustainable and meets safety requirements.",
-      "whatHappensNext": "Watch for formal statements from the company, aviation regulators and the Ministry of Aviation.",
-      "radiantWavesView": "Investment announcements should be assessed against concrete approvals, financing, aircraft availability and consumer protections.",
-      "sources": [
-        {
-          "name": "BusinessDay, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Nigeria's grid allocation falls to 35MW as nine electricity distributors record zero",
-      "category": "Business",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/nigeria-national-assembly.jpg",
-      "imageCaption": "Nigerian infrastructure; illustrative file photograph, not a photograph of the grid control system.",
-      "summary": "An independent grid tracker recorded only 35MW allocated to 11 distribution companies at 2:09pm on Wednesday, with nine receiving zero at that time.",
-      "content": "Okay News reported that the figures showed 20MW allocated to Ibadan DisCo and 15MW to Benin DisCo, while nine other distributors recorded zero. The tracker said restoration was under way, but the cause and full restoration status were not independently confirmed at the time of its report. NISO later described a major system disturbance.",
-      "whyItMatters": "The figures show the scale of disruption at that moment but should not be misrepresented as proof that every customer in those territories had no electricity.",
-      "whatHappensNext": "Watch NISO's official updates and the return of stable generation and distribution allocations.",
-      "radiantWavesView": "Grid reporting must state the time of measurement and distinguish allocation figures from actual household supply.",
-      "sources": [
-        {
-          "name": "Okay News, 16 December 2026; NISO"
-        }
-      ]
-    },
-    {
       "title": "Global markets slide as investors reassess technology valuations and interest rates",
       "category": "Business",
       "date": "Wednesday, 16 December 2026",
@@ -344,146 +431,104 @@
           "name": "Reuters, 16 December 2026"
         }
       ]
-    },
-    {
-      "title": "Philippine Senate prepares to decide Sara Duterte impeachment case",
-      "category": "Asia",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/xi.jpg",
-      "imageCaption": "Regional political file photograph; not a photograph of the Philippines or Vice President Sara Duterte.",
-      "summary": "The Philippine Senate is due to decide on December 17 whether Vice President Sara Duterte should remain in office.",
-      "content": "Reuters reports that removal requires a two-thirds vote under the revised voting framework. Duterte says she has acted to prove her innocence and is seeking acquittal. The Senate decision will determine the next constitutional stage of the case.",
-      "whyItMatters": "The outcome will test constitutional accountability and the political balance ahead of future elections.",
-      "whatHappensNext": "Watch the Senate vote, legal arguments and any subsequent constitutional proceedings.",
-      "radiantWavesView": "The case should be assessed on evidence and constitutional procedure rather than partisan assumptions.",
-      "sources": [
-        {
-          "name": "Reuters, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Sudan's hunger crisis deepens as children die amid worsening food shortages",
-      "category": "Africa",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/news/somalia-un-mission.jpg",
-      "imageCaption": "Humanitarian response in the Horn of Africa; illustrative file photograph, not a photograph of Sudanese children.",
-      "summary": "Children are dying from hunger as Sudan's food crisis deepens, according to reporting highlighted by the Associated Press.",
-      "content": "The crisis is unfolding amid the country's prolonged conflict, displacement and severe disruption to food production and aid delivery. The UN and humanitarian organisations have repeatedly warned that millions face acute food insecurity. Access constraints and insecurity make it difficult to reach vulnerable communities.",
-      "whyItMatters": "The crisis threatens lives, child development and the prospects for recovery long after fighting subsides.",
-      "whatHappensNext": "Watch humanitarian access negotiations, food-security assessments and funding for emergency relief.",
-      "radiantWavesView": "The protection of civilians and unimpeded humanitarian access must be priorities for all parties to the conflict.",
-      "sources": [
-        {
-          "name": "Associated Press, 16 December 2026"
-        }
-      ]
     }
   ],
   "worldNews": [
     {
-      "title": "Russia and Ukraine exchange another 1,000 prisoners in major humanitarian operation",
+      "title": "Russia and Ukraine exchange another 1,000 prisoners in second phase of major swap",
       "category": "World",
       "date": "Wednesday, 16 December 2026",
       "image": "assets/leaders/zelensky.jpg",
-      "imageCaption": "Ukrainian President Volodymyr Zelenskyy; file photograph.",
-      "summary": "Russia and Ukraine exchanged a further 1,000 prisoners on Wednesday, the second major phase of a US-backed exchange, Reuters reports.",
-      "content": "The exchange took place in Belarus under the observation of US envoys Jared Kushner and Steve Witkoff. It follows an earlier phase and is being described as part of a much larger operation. The releases are a significant humanitarian development, but they do not amount to a ceasefire or peace agreement.",
-      "whyItMatters": "Thousands of families may receive news of relatives, while the wider war continues and civilian infrastructure remains at risk.",
-      "whatHappensNext": "Monitor confirmation from both governments, the total number released and any follow-up diplomatic contacts.",
-      "radiantWavesView": "The releases deserve recognition as a humanitarian step, without overstating their significance for ending the war.",
+      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelenskyy; not a photograph of the prisoner exchange.",
+      "summary": "Russia and Ukraine have carried out a further large prisoner exchange, with US envoys observing the operation in Belarus, according to reports.",
+      "content": "The second phase of the exchange brought the total number of people returned in the two-stage operation to 1,000, according to international reporting. US special envoys Steve Witkoff and Jared Kushner travelled to Belarus to observe the process. The exchange is a humanitarian development but does not signal a ceasefire or agreement on the central political and territorial issues in the war.",
+      "whyItMatters": "Prisoner exchanges provide relief to families and show that limited practical cooperation remains possible despite the continuing conflict.",
+      "whatHappensNext": "Watch for confirmation of identities and numbers from both governments, further exchanges and any movement on ceasefire proposals.",
+      "radiantWavesView": "Humanitarian arrangements should be protected from political manipulation and should not be mistaken for a wider peace settlement.",
       "sources": [
         {
           "name": "Reuters, 16 December 2026"
+        },
+        {
+          "name": "Associated Press, 16 December 2026"
+        },
+        {
+          "name": "The Washington Post, 16 December 2026"
         }
       ]
     },
     {
-      "title": "Strait of Hormuz LNG carrier incident keeps shipping security in focus",
+      "title": "World Bank says renewed conflict deepens Yemen's economic contraction",
       "category": "World",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/hormuz-oil-tanker.jpg",
-      "imageCaption": "LNG carrier at sea; illustrative image, not the specific vessel involved.",
-      "summary": "A Qatari LNG carrier was reportedly damaged by an unidentified object in the Strait of Hormuz, with no crew injuries reported.",
-      "content": "Nakilat said its jointly owned vessel Al Kharsaah was damaged on December 14. Maritime reporting described an engine-room fire. No attacker has been officially identified, and the incident remains under investigation.",
-      "whyItMatters": "The Strait of Hormuz is a critical energy-shipping corridor; incidents can affect insurance, freight costs and global fuel markets.",
-      "whatHappensNext": "Watch for the maritime investigation, vessel status and verified security advisories.",
-      "radiantWavesView": "Attribution should not be made without evidence; crew safety and safe commercial passage are the immediate priorities.",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative regional photograph; not a photograph of the economic conditions described.",
+      "summary": "The World Bank forecasts Yemen's economy will contract by 1.5% in 2026 as renewed conflict, suspended oil exports and trade disruption deepen pressure on households.",
+      "content": "The World Bank's Fall 2026 Yemen Economic Monitor says the country faces a fourth consecutive year of economic decline. Shipping through the Bab el-Mandeb Strait fell to its lowest monthly level since 2019, while energy shortages, weak demand and transport disruption have weighed on businesses. Inflation is estimated to ease to 9.3% this year, but food costs, weak incomes and displacement continue to hurt households. The Bank says a durable political and security arrangement would be necessary for recovery.",
+      "whyItMatters": "Yemen's crisis affects livelihoods and essential services and adds to instability around a strategically important international shipping route.",
+      "whatHappensNext": "Watch for conflict developments, oil-export conditions, shipping data and international support for economic stabilisation.",
+      "radiantWavesView": "Economic recovery cannot be separated from civilian protection, functioning institutions and a credible path towards lasting peace.",
       "sources": [
         {
-          "name": "Reuters; UK Maritime Trade Operations; The Profiler, 16 December 2026"
+          "name": "World Bank, 16 December 2026"
         }
       ]
     },
     {
-      "title": "UK and European leaders face fresh debate over journalist safety and political extremism",
+      "title": "Iran says it is preparing to challenge US naval blockade as economic pressure mounts",
       "category": "World",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/uk-government.jpg",
-      "imageCaption": "UK government building; file photograph.",
-      "summary": "The UK court ruling involving Tommy Robinson has renewed debate over harassment of journalists and the boundaries of political activism.",
-      "content": "Reuters reports that Robinson was spared jail after being found guilty of harassing two journalists. The ruling is a legal outcome in a specific case and should not be generalised into a broader claim about all political movements or protest activity.",
-      "whyItMatters": "The safety of journalists is essential to public accountability and informed democratic debate.",
-      "whatHappensNext": "Watch for the full court order and any response from press-freedom organisations.",
-      "radiantWavesView": "Freedom of expression and the safety of journalists must both be protected within the law.",
+      "image": "assets/middleast.jpeg",
+      "imageCaption": "Illustrative regional photograph; not a photograph of a naval operation.",
+      "summary": "A senior Iranian official says orders have been issued to challenge a US naval blockade, amid rising economic pressure and regional tensions.",
+      "content": "Al Jazeera reported that an Iranian security official said the country's armed forces had been instructed to challenge the blockade. The statement marks a further escalation in rhetoric between Tehran and Washington. The available report does not establish that a specific confrontation has taken place. Any operational developments require confirmation from the relevant authorities and independent maritime reporting.",
+      "whyItMatters": "A confrontation could disrupt regional shipping and energy markets and increase the risk of a wider military crisis.",
+      "whatHappensNext": "Watch for statements from US and Iranian officials, maritime advisories and independently verified reports of incidents at sea.",
+      "radiantWavesView": "Statements of intent should not be reported as completed military action. Independent confirmation is essential in a fast-moving security situation.",
       "sources": [
         {
-          "name": "Reuters, 16 December 2026"
+          "name": "Al Jazeera, 16 December 2026"
         }
       ]
     }
   ],
   "usaNews": [
     {
-      "title": "Nigeria's grid allocation falls to 35MW as nine electricity distributors record zero",
-      "category": "Business",
+      "title": "New York attorney-general investigates what Nvidia board knew about CEO's alleged affairs",
+      "category": "USA",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/nigeria-national-assembly.jpg",
-      "imageCaption": "Nigerian infrastructure; illustrative file photograph, not a photograph of the grid control system.",
-      "summary": "An independent grid tracker recorded only 35MW allocated to 11 distribution companies at 2:09pm on Wednesday, with nine receiving zero at that time.",
-      "content": "Okay News reported that the figures showed 20MW allocated to Ibadan DisCo and 15MW to Benin DisCo, while nine other distributors recorded zero. The tracker said restoration was under way, but the cause and full restoration status were not independently confirmed at the time of its report. NISO later described a major system disturbance.",
-      "whyItMatters": "The figures show the scale of disruption at that moment but should not be misrepresented as proof that every customer in those territories had no electricity.",
-      "whatHappensNext": "Watch NISO's official updates and the return of stable generation and distribution allocations.",
-      "radiantWavesView": "Grid reporting must state the time of measurement and distinguish allocation figures from actual household supply.",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative AI data-centre photograph; not an image of Nvidia executives or the investigation.",
+      "summary": "New York Attorney-General Letitia James is investigating what Nvidia's board and senior leaders knew about allegations concerning chief executive Jensen Huang, Al Jazeera reports.",
+      "content": "The report says the inquiry is examining the company's board-level knowledge of alleged personal conduct by its chief executive. The existence of an investigation does not establish wrongdoing by the company or any individual. The scope, evidence and potential legal implications will depend on what investigators establish and any formal findings.",
+      "whyItMatters": "The case raises questions about corporate governance, disclosure obligations and oversight of senior executives at a major technology company.",
+      "whatHappensNext": "Watch for statements from the attorney-general's office and Nvidia, and for any formal filings or findings.",
+      "radiantWavesView": "Allegations should remain clearly identified as allegations unless established by an official finding or court decision.",
       "sources": [
         {
-          "name": "Okay News, 16 December 2026; NISO"
-        }
-      ]
-    },
-    {
-      "title": "North Korea fires short-range ballistic missiles as regional tensions rise",
-      "category": "Asia",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/xi.jpg",
-      "imageCaption": "Chinese President Xi Jinping; file photograph used for regional diplomatic context, not a photograph of the missile launch.",
-      "summary": "South Korea's military says North Korea fired several short-range ballistic missiles towards waters off its west coast on Wednesday.",
-      "content": "Reuters reported the launches, marking a second consecutive week of missile activity by Pyongyang. South Korean authorities were monitoring the situation and coordinating with allies. The report did not indicate that the missiles threatened civilian territory.",
-      "whyItMatters": "Repeated launches heighten military tension in Northeast Asia and complicate diplomatic efforts on denuclearisation.",
-      "whatHappensNext": "Watch for assessments from South Korea, Japan and the United States and any response from Pyongyang.",
-      "radiantWavesView": "Regional security reporting must distinguish confirmed launches from speculation about intent or capability.",
-      "sources": [
-        {
-          "name": "Reuters, 16 December 2026"
+          "name": "Al Jazeera, 16 December 2026"
         }
       ]
     }
   ],
   "asiaNews": [
     {
-      "title": "North Korea fires short-range ballistic missiles as regional tensions rise",
+      "title": "North Korea fires ballistic missile towards sea, South Korean military says",
       "category": "Asia",
       "date": "Wednesday, 16 December 2026",
       "image": "assets/leaders/xi.jpg",
-      "imageCaption": "Chinese President Xi Jinping; file photograph used for regional diplomatic context, not a photograph of the missile launch.",
-      "summary": "South Korea's military says North Korea fired several short-range ballistic missiles towards waters off its west coast on Wednesday.",
-      "content": "Reuters reported the launches, marking a second consecutive week of missile activity by Pyongyang. South Korean authorities were monitoring the situation and coordinating with allies. The report did not indicate that the missiles threatened civilian territory.",
-      "whyItMatters": "Repeated launches heighten military tension in Northeast Asia and complicate diplomatic efforts on denuclearisation.",
-      "whatHappensNext": "Watch for assessments from South Korea, Japan and the United States and any response from Pyongyang.",
-      "radiantWavesView": "Regional security reporting must distinguish confirmed launches from speculation about intent or capability.",
+      "imageCaption": "File photograph of China's President Xi Jinping used only as regional context; not a photograph of the North Korean launch.",
+      "summary": "South Korea's military says North Korea launched a ballistic missile towards the sea, a day after Pyongyang vowed to strengthen its nuclear forces.",
+      "content": "The South Korean military reported the launch on Wednesday. The incident adds to a pattern of missile activity and heightened rhetoric on the Korean Peninsula. Available reporting did not establish that the missile threatened civilian territory. South Korean and allied authorities were monitoring the situation.",
+      "whyItMatters": "Repeated missile tests raise the risk of miscalculation and complicate diplomatic efforts on regional security and denuclearisation.",
+      "whatHappensNext": "Watch for assessments from South Korea, Japan and the United States and any official response from Pyongyang.",
+      "radiantWavesView": "The public should receive verified information about the launch and its assessed trajectory, without speculation about unconfirmed intent.",
       "sources": [
         {
-          "name": "Reuters, 16 December 2026"
+          "name": "Associated Press, 16 December 2026"
+        },
+        {
+          "name": "The Washington Post, 16 December 2026"
         }
       ]
     },
@@ -541,19 +586,42 @@
   ],
   "europeNews": [
     {
-      "title": "Macron backs Zelenskyy and announces Paris air-defence coalition meeting",
+      "title": "Macron backs Zelenskyy and advances European missile-defence project for Ukraine",
       "category": "Europe",
       "date": "Wednesday, 16 December 2026",
       "image": "assets/leaders/macron.jpg",
-      "imageCaption": "French President Emmanuel Macron; file photograph.",
-      "summary": "French President Emmanuel Macron has backed Ukraine's position and announced a meeting of the ballistic-missile defence coalition in Paris.",
-      "content": "Reuters reports that Macron and Zelenskyy met in Paris amid renewed diplomatic activity over the war. The coalition, founded in Paris in July with Ukraine and nine European partners, is intended to help strengthen Ukraine's air defences. Macron's comments also pushed back against US President Donald Trump's criticism of Kyiv.",
-      "whyItMatters": "European governments are seeking to preserve Ukraine's security support as US-led diplomacy continues.",
-      "whatHappensNext": "Watch for the coalition meeting's commitments, additional air-defence support and a joint French-Ukrainian statement.",
-      "radiantWavesView": "Security commitments should be judged by what is delivered and whether they contribute to civilian protection and a sustainable settlement.",
+      "imageCaption": "File photograph of French President Emmanuel Macron; not a photograph of the Paris meeting.",
+      "summary": "French President Emmanuel Macron reaffirmed support for Ukraine and said the first test of a European-Ukrainian ballistic-missile interceptor is planned for early 2027.",
+      "content": "After meeting Volodymyr Zelenskyy in Paris, Macron rejected Donald Trump's suggestion that Kyiv was less interested than Moscow in ending the war. Macron said the first test of the Freyja interceptor project was planned for early 2027. The system is intended to help protect Ukrainian cities from Russian ballistic missiles and reduce reliance on US-made Patriot interceptors. The project remains under development and is not yet an operational replacement.",
+      "whyItMatters": "The initiative reflects European efforts to strengthen Ukraine's air defence and reduce dependence on scarce US interceptor supplies.",
+      "whatHappensNext": "Watch for technical testing, production commitments, funding and decisions by countries able to transfer existing air-defence systems.",
+      "radiantWavesView": "Military announcements should be assessed against delivery schedules and operational capability; planned tests are not the same as a deployed system.",
       "sources": [
         {
-          "name": "Reuters, 16 December 2026; AFP"
+          "name": "Reuters, 16 December 2026"
+        },
+        {
+          "name": "AFP, 16 December 2026"
+        },
+        {
+          "name": "Associated Press, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Denmark's intelligence service warns of alleged Russian threats against European defence industry leaders",
+      "category": "Europe",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/leaders/merz.jpg",
+      "imageCaption": "File photograph of a European political leader; illustrative context, not a photograph of Danish intelligence officials.",
+      "summary": "Denmark's military intelligence service has warned that Russia may be planning attacks against senior figures in Europe's defence industry, according to a defence news report.",
+      "content": "The Defense Post reported that Danish military intelligence had warned of alleged Russian plans to target senior figures in the European defence industry to deter support for Ukraine. The warning is an intelligence assessment, not confirmation that an attack has occurred. The public report did not provide independently verifiable operational details.",
+      "whyItMatters": "The warning could affect security arrangements for defence executives and the wider European debate about support for Ukraine.",
+      "whatHappensNext": "Watch for official statements from Denmark and other European governments and any resulting security measures.",
+      "radiantWavesView": "Intelligence warnings should be attributed precisely and treated as assessments until corroborated by public evidence.",
+      "sources": [
+        {
+          "name": "The Defense Post, 16 December 2026"
         }
       ]
     },
@@ -607,57 +675,69 @@
           "name": "Reuters, 16 December 2026"
         }
       ]
-    },
-    {
-      "title": "EU parliament calls for further Myanmar sanctions after genocide verdict",
-      "category": "Europe",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/european-parliament.jpg",
-      "imageCaption": "European Parliament; file photograph.",
-      "summary": "The European Parliament has called for additional sanctions on Myanmar following a genocide-related verdict, according to AFP.",
-      "content": "The call adds pressure on EU institutions to respond to human-rights violations and accountability concerns. The exact legal implications of the verdict and the sanctions proposals should be distinguished from political demands made by parliamentarians.",
-      "whyItMatters": "EU measures can influence diplomatic pressure, financial flows and the international response to abuses.",
-      "whatHappensNext": "Watch for any formal proposal from the European Commission or Council and the legal scope of new measures.",
-      "radiantWavesView": "Sanctions should be grounded in evidence and designed to target responsible actors while limiting harm to civilians.",
-      "sources": [
-        {
-          "name": "AFP, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "France's low-wage tax-break system faces scrutiny amid cost-of-living pressures",
-      "category": "Europe",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/france-protests.jpg",
-      "imageCaption": "France cost-of-living demonstrations; file photograph, not a photograph of the current debate.",
-      "summary": "A French system of employer payroll-tax breaks is facing renewed scrutiny amid debate over low wages and the cost of living.",
-      "content": "Reuters reports that unions and economists argue the system may trap millions of workers in low-wage employment. Employers and policymakers have defended parts of the system as supporting jobs and competitiveness. The debate comes after weeks of cost-of-living protests.",
-      "whyItMatters": "The debate concerns wages, public finances, employment incentives and the purchasing power of low-paid workers.",
-      "whatHappensNext": "Watch for proposals from the government, unions and employers and any changes to payroll-tax policy.",
-      "radiantWavesView": "Policy should be assessed by whether it improves take-home pay, job quality and employment opportunities without creating unintended incentives.",
-      "sources": [
-        {
-          "name": "Reuters, 16 December 2026"
-        }
-      ]
     }
   ],
   "africaNews": [
     {
-      "title": "Sudan's hunger crisis deepens as children die amid worsening food shortages",
+      "title": "Kenya reports five deaths after people consume anthrax-infected hippo meat",
       "category": "Africa",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/news/somalia-un-mission.jpg",
-      "imageCaption": "Humanitarian response in the Horn of Africa; illustrative file photograph, not a photograph of Sudanese children.",
-      "summary": "Children are dying from hunger as Sudan's food crisis deepens, according to reporting highlighted by the Associated Press.",
-      "content": "The crisis is unfolding amid the country's prolonged conflict, displacement and severe disruption to food production and aid delivery. The UN and humanitarian organisations have repeatedly warned that millions face acute food insecurity. Access constraints and insecurity make it difficult to reach vulnerable communities.",
-      "whyItMatters": "The crisis threatens lives, child development and the prospects for recovery long after fighting subsides.",
-      "whatHappensNext": "Watch humanitarian access negotiations, food-security assessments and funding for emergency relief.",
-      "radiantWavesView": "The protection of civilians and unimpeded humanitarian access must be priorities for all parties to the conflict.",
+      "image": "https://www.afp.com/sites/default/files/afp-stories/cf2aeaa2cbe08a9c67db0ba28b02e294-0-hi.jpg",
+      "imageCaption": "AFP file photograph of a hippopotamus; illustrative wildlife image, not the animal linked to the outbreak.",
+      "summary": "Five people have died and 23 have been hospitalised in Kenya's Kilifi County after consuming meat from a hippopotamus infected with anthrax, officials say.",
+      "content": "Kenyan health officials said laboratory tests confirmed anthrax in samples from the animal and affected people. AFP reported that 1,456 people were listed as exposed and 156 were showing symptoms. Authorities have opened treatment centres, traced people who may have eaten the meat and restricted movement of livestock and animal products in the affected area. The figures reflect official updates available on Wednesday and may change as surveillance continues.",
+      "whyItMatters": "The outbreak highlights the risks of consuming meat from animals found dead and the importance of coordinated veterinary and public-health surveillance.",
+      "whatHappensNext": "Watch for updated exposure figures, test results, livestock controls and public-health advice from Kilifi County and Kenya's national authorities.",
+      "radiantWavesView": "Communities need rapid risk communication and accessible care. People should avoid meat from animals found dead and seek medical advice if they may have been exposed.",
       "sources": [
         {
           "name": "Associated Press, 16 December 2026"
+        },
+        {
+          "name": "AFP, 16 December 2026"
+        },
+        {
+          "name": "Reuters, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Somalia's parliament passes disputed electoral-law changes despite boycott",
+      "category": "Africa",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/news/somalia-un-mission.jpg",
+      "imageCaption": "File photograph of the UN mission in Somalia; contextual image, not the parliamentary vote.",
+      "summary": "Somalia's federal parliament has approved amendments to electoral and political-party laws despite a boycott by more than 100 lawmakers.",
+      "content": "Reports from Mogadishu say a joint sitting of the two chambers approved changes intended to establish a one-person, one-vote system based on closed-list proportional representation. The sitting was attended by 171 MPs, while more than 100 lawmakers boycotted it and questioned the legality and procedure. Supporters say the laws provide a framework for direct elections; opponents argue the process lacks agreement and could concentrate influence over candidate lists in political parties.",
+      "whyItMatters": "The dispute could affect political legitimacy, federal relations and the timetable for Somalia's electoral transition.",
+      "whatHappensNext": "Watch for reactions from opposition MPs, federal member states, the presidency and international partners, as well as any legal challenge.",
+      "radiantWavesView": "Electoral reform needs broad political agreement and public trust. A vote passed amid a major boycott may deepen rather than resolve divisions.",
+      "sources": [
+        {
+          "name": "SONNA, 16 December 2026"
+        },
+        {
+          "name": "Hiiraan Online, 16 December 2026"
+        },
+        {
+          "name": "DNE Africa, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "Eight countries warn military build-ups near Sudan's eastern border threaten regional stability",
+      "category": "Africa",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative map of Africa; not a photograph of forces or the border area.",
+      "summary": "Eight countries have urged restraint over fighting in Sudan's Blue Nile state and reported military build-ups near its eastern border.",
+      "content": "A joint statement by Qatar, Saudi Arabia, Egypt, Turkey, Kuwait, Oman, Pakistan and Somalia expressed concern that the escalation could threaten regional peace and security. The statement called for respect for Sudan's sovereignty and international law but did not identify a country responsible for the reported build-ups or announce any military response. Sudan's war between the army and the Rapid Support Forces has already displaced millions and created a severe humanitarian crisis.",
+      "whyItMatters": "Further regional involvement could widen the conflict and intensify displacement, food insecurity and instability around the Horn of Africa and Red Sea.",
+      "whatHappensNext": "Watch for diplomatic engagement, verified information about cross-border movements and developments in Blue Nile state.",
+      "radiantWavesView": "Claims about external backing should be attributed and independently checked. The priority remains civilian protection and a negotiated end to the war.",
+      "sources": [
+        {
+          "name": "The Defense Post, 16 December 2026"
         }
       ]
     },
@@ -675,23 +755,6 @@
       "sources": [
         {
           "name": "Somali Guardian, 16 December 2026; AfricaFrontPage"
-        }
-      ]
-    },
-    {
-      "title": "Eight countries warn against military escalation on Sudan's eastern borders",
-      "category": "Africa",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/africa.jpeg",
-      "imageCaption": "African regional file photograph; not a photograph of the border or officials.",
-      "summary": "Eight countries have warned against military escalation on Sudan's eastern borders, according to Radio Dabanga.",
-      "content": "The statement reflects regional concern over allegations of military mobilisation and the risk that Sudan's war could spread beyond its borders. The claims and responsibilities require independent verification and diplomatic engagement.",
-      "whyItMatters": "Regional escalation could worsen displacement, humanitarian access and security across the Horn of Africa.",
-      "whatHappensNext": "Watch for statements from Ethiopia, Sudan, the African Union and neighbouring governments.",
-      "radiantWavesView": "Diplomacy and independent monitoring are essential to prevent the Sudan conflict from widening.",
-      "sources": [
-        {
-          "name": "Radio Dabanga, 15 December 2026; The Profiler, 16 December 2026"
         }
       ]
     },
@@ -715,33 +778,42 @@
   ],
   "nigeriaNews": [
     {
-      "title": "Nigeria's national grid collapses again, generation falls to near zero",
+      "title": "Nigeria's national grid collapses again as NISO identifies four transmission-line trips",
       "category": "Nigeria",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/nigeria-national-assembly.jpg",
-      "imageCaption": "Nigerian public infrastructure; illustrative file photograph, not a photograph of the grid failure.",
-      "summary": "Nigeria experienced another major electricity-grid collapse on Wednesday, with generation falling from thousands of megawatts to almost zero, according to NISO data reported by Vanguard.",
-      "content": "Vanguard reported generation falling to 0.50MW by 2pm, with only the Omoku plant remaining on the system. NISO attributed the disturbance to the tripping of the Ughelli–Benin and Ughelli–Sapele 330kV lines at 13:05, which removed generation from the Delta complex. By late afternoon some distribution allocations had resumed, but restoration was incomplete in several areas.",
-      "whyItMatters": "Repeated collapses disrupt homes, hospitals, businesses, schools and industrial production, while forcing households and firms to rely on costly generators.",
-      "whatHappensNext": "Watch NISO's restoration updates, a full technical explanation and measures to prevent further system disturbances.",
-      "radiantWavesView": "Consumers need a transparent incident report, clear restoration updates and measurable improvements in grid reliability.",
+      "image": "https://www.niso.org.ng/GetImageFromDB.ashx?NewsID=20",
+      "imageCaption": "NISO control-room briefing; official contextual image, not a photograph of the December 16 outage.",
+      "summary": "Nigeria suffered another major grid outage. NISO says four 330kV transmission lines tripped, removing 837.9MW from the Delta and Okpai generation complexes and triggering a wider system disturbance.",
+      "content": "The Nigerian Independent System Operator said the disturbance began at 13:05 on December 16. The Ughelli–Benin and Ughelli–Sapele lines tripped, removing 408.9MW from the Delta Complex. Okpai–Onitsha lines 1 and 2 also tripped, removing a further 429MW from the Okpai Complex. The combined initial loss was 837.9MW from a grid generating about 5,000MW, followed by further reactions across generating units and transmission lines. NISO said restoration began immediately at the National Control Centre in Osogbo and that investigations were continuing. Later readings showed partial recovery, but distribution allocation remained far below normal.",
+      "whyItMatters": "Repeated outages undermine homes, hospitals, schools, small businesses and industrial production, while forcing consumers to spend more on alternative power.",
+      "whatHappensNext": "NISO is expected to publish further restoration data and the outcome of its technical investigation. Consumers should follow their distribution companies for local supply updates.",
+      "radiantWavesView": "The public deserves a clear incident report, a transparent restoration timeline and measurable action to reduce repeated system failures.",
       "sources": [
         {
-          "name": "Vanguard, 16 December 2026; Punch, 16 December 2026"
+          "name": "NISO statement, 16 December 2026"
+        },
+        {
+          "name": "TheCable, 16 December 2026"
+        },
+        {
+          "name": "Premium Times, 16 December 2026"
+        },
+        {
+          "name": "Vanguard, 16 December 2026"
         }
       ]
     },
     {
-      "title": "Lagos-Ibadan Expressway crash leaves commuters stranded for more than five hours",
+      "title": "Truck and bus crash leaves Lagos–Ibadan Expressway commuters stranded for hours",
       "category": "Nigeria",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/nigeria-national-assembly.jpg",
-      "imageCaption": "Illustrative Nigerian transport and public-infrastructure image; not a photograph of the crash.",
-      "summary": "A truck and commercial bus reportedly crashed around OPIC Bus Stop, triggering severe gridlock in both directions of the Lagos-Ibadan Expressway.",
-      "content": "Punch reports that the truck, which was conveying bottled water, fell onto a commercial bus travelling towards Mowe. Hundreds of road users were stranded for more than five hours, with motorists driving against traffic worsening the congestion. The report did not establish a confirmed casualty figure.",
-      "whyItMatters": "The corridor is a major route for commuters, freight and holiday travel; prolonged gridlock creates safety risks and economic losses.",
-      "whatHappensNext": "Motorists should follow traffic and police instructions, avoid driving against the flow and check verified traffic updates before travelling. Authorities should clarify casualties and reopening arrangements.",
-      "radiantWavesView": "We will not publish unverified casualty figures. The priority is road-user safety, emergency access and an accountable investigation.",
+      "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/Lagos-Ibadan-Expressway-Gridlock.png",
+      "imageCaption": "File photograph of traffic congestion on the Lagos–Ibadan Expressway; illustrative only, not the December 16 crash scene.",
+      "summary": "A truck carrying bottled water reportedly fell onto a commercial bus near OPIC Bus Stop, leaving motorists and commuters stranded for more than five hours.",
+      "content": "A PUNCH correspondent reported severe disruption in both directions after a crash involving a truck conveying bottled water and a commercial bus around OPIC Bus Stop. The truck reportedly fell onto the bus as it travelled towards Mowe. Hundreds of road users were caught in the resulting congestion, which affected traffic from Long Bridge towards Lagos and from Lagos towards Mowe. Motorists driving against traffic worsened the obstruction. The report did not establish a confirmed casualty figure.",
+      "whyItMatters": "The corridor is a major route between Lagos, Ogun State and the South-West. Prolonged disruption affects workers, traders, transport operators and emergency access.",
+      "whatHappensNext": "Watch for updates from FRSC, LASTMA and Ogun State traffic authorities on vehicle recovery, casualty confirmation and traffic restoration.",
+      "radiantWavesView": "Authorities need effective incident response and traffic control, while motorists should avoid wrong-way driving that puts others at risk.",
       "sources": [
         {
           "name": "Punch, 16 December 2026"
@@ -753,12 +825,75 @@
       "category": "Nigeria",
       "date": "Wednesday, 16 December 2026",
       "image": "assets/leaders/tinubu.jpg",
-      "imageCaption": "President Bola Tinubu; file photograph.",
-      "summary": "President Bola Tinubu has assented to the amended 2026 Appropriation Bill, valued at ₦66.45 trillion, according to Punch.",
-      "content": "The National Assembly passed the revised budget before presidential assent. Punch reports that the allocation includes about ₦20.2 trillion for debt servicing and ₦25.4 trillion for capital expenditure. The detailed implementation schedule and releases will determine how much of the approved capital spending reaches projects.",
-      "whyItMatters": "The budget affects public investment, debt costs, infrastructure delivery and the government's fiscal position.",
-      "whatHappensNext": "Watch for the published appropriation details, cash-release schedule and quarterly implementation reports.",
-      "radiantWavesView": "Budget approval is only the first step; transparent procurement and delivery evidence are essential to public accountability.",
+      "imageCaption": "File photograph of President Bola Tinubu; not a photograph of the signing ceremony.",
+      "summary": "President Bola Tinubu has signed the amended ₦66.45 trillion 2026 budget, according to a Presidency announcement reported on Wednesday.",
+      "content": "The signing gives legal effect to the revised federal spending plan. The size of the budget places renewed attention on revenue assumptions, borrowing, debt-service costs, capital releases and the ability of ministries and agencies to deliver projects. The headline figure alone does not establish how much funding will reach projects or when releases will occur. The government will need to publish implementation details and explain any changes from the earlier appropriation.",
+      "whyItMatters": "Budget execution will shape public services, infrastructure spending, social programmes and Nigeria's fiscal position.",
+      "whatHappensNext": "Watch for the approved appropriation details, ministry allocations, revenue performance and quarterly implementation reports.",
+      "radiantWavesView": "The public should be able to track actual releases and outcomes, not only the total budget announced.",
+      "sources": [
+        {
+          "name": "Premium Times, 16 December 2026"
+        },
+        {
+          "name": "Punch, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "University of Ibadan tops Nigeria's 2026 national university ranking",
+      "category": "Nigeria",
+      "date": "Wednesday, 16 December 2026",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/03/02225942/UI-gate.jpg",
+      "imageCaption": "File photograph of the University of Ibadan entrance.",
+      "summary": "The University of Ibadan ranked first among 136 universities in the Federal Government's 2026 national tertiary education ranking, ahead of UNILAG and Covenant University.",
+      "content": "The Nigerian Tertiary Education Ranking Advisory Committee reported that the University of Ibadan scored 81.22 out of 100. The University of Lagos placed second with 70.55, Covenant University third with 69.70, Afe Babalola University fourth with 67.17 and Ahmadu Bello University fifth with 67.04. The assessment covered 43 federal, 36 state and 57 private universities and used 22 indicators, including research output, academic reputation, staffing, infrastructure, electricity and internet connectivity, gender parity and institutional AI policies.",
+      "whyItMatters": "The ranking gives students, parents and institutions a new national benchmark, although rankings should be read alongside course accreditation, graduate outcomes and affordability.",
+      "whatHappensNext": "Universities are expected to use the results as a baseline for improvements ahead of the next assessment.",
+      "radiantWavesView": "A credible ranking is useful when its methodology is transparent and institutions respond with practical improvements in teaching, research and student support.",
+      "sources": [
+        {
+          "name": "Punch, 16 December 2026"
+        },
+        {
+          "name": "The Guardian Nigeria, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "NNPC delivers first gas to Abuja through AKK pipeline",
+      "category": "Business",
+      "date": "Wednesday, 16 December 2026",
+      "image": "https://fde-nnpc-web-cms-prod-dwfrd0hraahrbhhg.a02.azurefd.net/uploads/AKK_GAS_613d398061.jpg",
+      "imageCaption": "NNPC photograph of gas pipeline infrastructure at Ajaokuta, dated December 14, 2026.",
+      "summary": "NNPC says natural gas has entered the Ajaokuta–Kaduna–Kano pipeline system, marking first gas delivery to Abuja and a step towards supplying power and industry.",
+      "content": "NNPC Limited announced that gas-in was achieved on December 14 through the AKK Early Gas Delivery initiative. The initial section covers about 218 kilometres of the 40-inch pipeline from Ajaokuta to the Abuja Intermediate Pigging Station, with a 15-kilometre spur to the Abuja Independent Power Plant at Gwagwalada. NNPC says Kaduna and Kano are expected to receive gas in 2027, while the full 623-kilometre pipeline is being completed. The company says the pipeline is designed to transport up to 2.2 billion standard cubic feet of gas daily when fully operational.",
+      "whyItMatters": "The project could support power generation, fertiliser production, manufacturing and CNG distribution, but its benefits depend on reliable supply, commissioning and downstream connections.",
+      "whatHappensNext": "Watch for the Abuja power plant's commissioning timetable, gas volumes delivered and progress on the Kaduna and Kano sections.",
+      "radiantWavesView": "The milestone matters only if gas reaches productive users reliably and translates into electricity, jobs and lower industrial costs.",
+      "sources": [
+        {
+          "name": "NNPC Limited, 16 December 2026"
+        },
+        {
+          "name": "BusinessDay, 16 December 2026"
+        },
+        {
+          "name": "Punch, 16 December 2026"
+        }
+      ]
+    },
+    {
+      "title": "NYSC plans to deploy more than 400,000 corps members for 2027 election duty",
+      "category": "Nigeria",
+      "date": "Wednesday, 16 December 2026",
+      "image": "assets/news/inec-voter-registration.jpg",
+      "imageCaption": "File photograph of Nigeria's electoral registration process; illustrative context for election administration.",
+      "summary": "The NYSC says more than 400,000 corps members are expected to serve as ad hoc staff during the 2027 general elections.",
+      "content": "NYSC Director-General Olakunle Nafiu said the projected deployment would be about 70,000 higher than the corps members used in the 2023 elections, according to Punch. The plan places renewed attention on the role of young graduates in election administration and the need for adequate training, safety arrangements, transparent recruitment and coordination with the Independent National Electoral Commission.",
+      "whyItMatters": "The scale of deployment makes corps-member safety, neutrality and operational readiness important to public confidence in the election.",
+      "whatHappensNext": "Watch for INEC's formal staffing framework, training schedules, security arrangements and deployment criteria.",
+      "radiantWavesView": "Election workers must be protected and properly trained, and their selection and conduct must remain politically impartial.",
       "sources": [
         {
           "name": "Punch, 16 December 2026"
@@ -798,74 +933,49 @@
           "name": "Punch, 16 December 2026"
         }
       ]
-    },
-    {
-      "title": "Military reports air strikes against armed groups in Borno and Adamawa",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/africa.jpeg",
-      "imageCaption": "Regional file photograph; not a photograph of the military operation.",
-      "summary": "Nigeria's military says air operations in Borno and Adamawa between December 13 and 15 targeted armed-group fighters and logistics assets.",
-      "content": "Punch reports the military's account under Operation Hadin Kai. Independent verification of the reported results and any civilian impact was not available in the initial report. Military claims about casualties or destroyed assets should therefore remain attributed to the military.",
-      "whyItMatters": "The north-east conflict continues to affect civilian security, displacement, education and local economic activity.",
-      "whatHappensNext": "Watch for independent reporting, civilian-protection assessments and further military briefings.",
-      "radiantWavesView": "Operations must be judged by verified outcomes, protection of civilians and accountability for any harm.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
-    },
-    {
-      "title": "Federal Government unveils five-year civil service reform plan for 2026–2030",
-      "category": "Nigeria",
-      "date": "Wednesday, 16 December 2026",
-      "image": "assets/leaders/uk-government.jpg",
-      "imageCaption": "Government administration; illustrative file photograph, not a Nigerian civil service event.",
-      "summary": "The Federal Government has unveiled a proposed five-year plan to reform the federal civil service between 2026 and 2030.",
-      "content": "Punch reports that the programme is focused on efficiency, digital transformation and institutional performance. The impact will depend on implementation, staff training, public-service standards and transparent monitoring.",
-      "whyItMatters": "An effective civil service affects the delivery of public services, business regulation and public trust.",
-      "whatHappensNext": "Watch for the implementation roadmap, funding, measurable targets and consultation with workers and unions.",
-      "radiantWavesView": "Reform should improve service quality and accountability while protecting fair treatment and professional standards for public servants.",
-      "sources": [
-        {
-          "name": "Punch, 16 December 2026"
-        }
-      ]
     }
   ],
   "businessNews": [
     {
-      "title": "Nigerian-born aviation entrepreneur in talks with government over local airline operations",
+      "title": "NNPC delivers first gas to Abuja through AKK pipeline",
       "category": "Business",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/market.jpeg",
-      "imageCaption": "Nigerian business and investment environment; illustrative photograph, not the company or negotiations.",
-      "summary": "BusinessDay reports that the founder of a US aviation company is in discussions with the Federal Government about establishing local operations.",
-      "content": "The proposal could bring investment, jobs and technical capacity, but the commercial and regulatory details have not been fully established in public reporting. Any launch would require compliance with Nigerian aviation safety, licensing and operational standards.",
-      "whyItMatters": "New aviation capacity could improve connectivity, but only if it is financially sustainable and meets safety requirements.",
-      "whatHappensNext": "Watch for formal statements from the company, aviation regulators and the Ministry of Aviation.",
-      "radiantWavesView": "Investment announcements should be assessed against concrete approvals, financing, aircraft availability and consumer protections.",
+      "image": "https://fde-nnpc-web-cms-prod-dwfrd0hraahrbhhg.a02.azurefd.net/uploads/AKK_GAS_613d398061.jpg",
+      "imageCaption": "NNPC photograph of gas pipeline infrastructure at Ajaokuta, dated December 14, 2026.",
+      "summary": "NNPC says natural gas has entered the Ajaokuta–Kaduna–Kano pipeline system, marking first gas delivery to Abuja and a step towards supplying power and industry.",
+      "content": "NNPC Limited announced that gas-in was achieved on December 14 through the AKK Early Gas Delivery initiative. The initial section covers about 218 kilometres of the 40-inch pipeline from Ajaokuta to the Abuja Intermediate Pigging Station, with a 15-kilometre spur to the Abuja Independent Power Plant at Gwagwalada. NNPC says Kaduna and Kano are expected to receive gas in 2027, while the full 623-kilometre pipeline is being completed. The company says the pipeline is designed to transport up to 2.2 billion standard cubic feet of gas daily when fully operational.",
+      "whyItMatters": "The project could support power generation, fertiliser production, manufacturing and CNG distribution, but its benefits depend on reliable supply, commissioning and downstream connections.",
+      "whatHappensNext": "Watch for the Abuja power plant's commissioning timetable, gas volumes delivered and progress on the Kaduna and Kano sections.",
+      "radiantWavesView": "The milestone matters only if gas reaches productive users reliably and translates into electricity, jobs and lower industrial costs.",
       "sources": [
         {
+          "name": "NNPC Limited, 16 December 2026"
+        },
+        {
           "name": "BusinessDay, 16 December 2026"
+        },
+        {
+          "name": "Punch, 16 December 2026"
         }
       ]
     },
     {
-      "title": "Nigeria's grid allocation falls to 35MW as nine electricity distributors record zero",
-      "category": "Business",
+      "title": "Tinubu signs amended ₦66.45 trillion 2026 budget into law",
+      "category": "Nigeria",
       "date": "Wednesday, 16 December 2026",
-      "image": "assets/nigeria-national-assembly.jpg",
-      "imageCaption": "Nigerian infrastructure; illustrative file photograph, not a photograph of the grid control system.",
-      "summary": "An independent grid tracker recorded only 35MW allocated to 11 distribution companies at 2:09pm on Wednesday, with nine receiving zero at that time.",
-      "content": "Okay News reported that the figures showed 20MW allocated to Ibadan DisCo and 15MW to Benin DisCo, while nine other distributors recorded zero. The tracker said restoration was under way, but the cause and full restoration status were not independently confirmed at the time of its report. NISO later described a major system disturbance.",
-      "whyItMatters": "The figures show the scale of disruption at that moment but should not be misrepresented as proof that every customer in those territories had no electricity.",
-      "whatHappensNext": "Watch NISO's official updates and the return of stable generation and distribution allocations.",
-      "radiantWavesView": "Grid reporting must state the time of measurement and distinguish allocation figures from actual household supply.",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File photograph of President Bola Tinubu; not a photograph of the signing ceremony.",
+      "summary": "President Bola Tinubu has signed the amended ₦66.45 trillion 2026 budget, according to a Presidency announcement reported on Wednesday.",
+      "content": "The signing gives legal effect to the revised federal spending plan. The size of the budget places renewed attention on revenue assumptions, borrowing, debt-service costs, capital releases and the ability of ministries and agencies to deliver projects. The headline figure alone does not establish how much funding will reach projects or when releases will occur. The government will need to publish implementation details and explain any changes from the earlier appropriation.",
+      "whyItMatters": "Budget execution will shape public services, infrastructure spending, social programmes and Nigeria's fiscal position.",
+      "whatHappensNext": "Watch for the approved appropriation details, ministry allocations, revenue performance and quarterly implementation reports.",
+      "radiantWavesView": "The public should be able to track actual releases and outcomes, not only the total budget announced.",
       "sources": [
         {
-          "name": "Okay News, 16 December 2026; NISO"
+          "name": "Premium Times, 16 December 2026"
+        },
+        {
+          "name": "Punch, 16 December 2026"
         }
       ]
     },
@@ -2019,7 +2129,7 @@
       "eligibility": "Open internationally, including Nigerian applicants. Applicants must be enrolled in a bachelor's or master's programme in computer science or a closely related discipline, have completed at least two years of study, expect to graduate no earlier than 2028 and meet English-language and attendance requirements.",
       "deadline": "2026-12-16",
       "dateVerified": "2026-12-15",
-      "status": "Deadline today; verify immediately on the official employer or scholarship portal before applying.",
+      "status": "Deadline today (16 December 2026). Confirm the live application portal immediately before submitting.",
       "applicationUrl": "https://www.inf.ethz.ch/studies/summer-research-fellowship.html"
     },
     {
@@ -2037,24 +2147,8 @@
         {
           "name": "Beatrice Olurantimi Are Foundation, Inc., 2027 application document"
         }
-      ]
-    },
-    {
-      "title": "University of Stirling Nigeria Postgraduate Scholarship deadline: 15 December 2026",
-      "category": "Opportunities",
-      "date": "2026-12-15",
-      "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=1200",
-      "imageCaption": "Illustrative photograph of a university campus; not a photograph of the University of Stirling.",
-      "summary": "The University of Stirling Nigeria Postgraduate Scholarship is listed as closing on 15 December 2026 for eligible self-funded Nigerian students applying for taught master's programmes.",
-      "content": "The opportunity listing says eligible self-funded students living in Nigeria can receive a £4,000 tuition reduction for a full-time, on-campus taught master's programme starting in September 2027 or January 2028. There is no separate scholarship application: candidates must apply for their course by 15 December 2026. A £1,000 deposit is listed as due by 1 February 2027 to secure the award. Applicants should verify eligibility, course availability and the current award terms directly with the University of Stirling before submitting an application.",
-      "whyItMatters": "The deadline is immediate and may be relevant to Nigerian applicants considering postgraduate study in the UK.",
-      "whatHappensNext": "Applicants should check the university's official scholarship page and submit a complete course application before the stated deadline.",
-      "radiantWavesView": "This is a time-sensitive opportunity. Verify all conditions directly with the university; never pay an intermediary to secure a scholarship.",
-      "sources": [
-        {
-          "name": "Tom | The Plug, updated 15 December 2026; University of Stirling"
-        }
-      ]
+      ],
+      "status": "Deadline today at 11:59 p.m. WAT; confirm the official application page before sending documents."
     },
     {
       "title": "Communication Advisor (LICA 9)",
@@ -2155,7 +2249,7 @@
   ],
   "middaySummary": "Wednesday's midday developments include progress in a major Russia-Ukraine prisoner exchange, Macron's meeting with Zelenskyy in Paris, a Senate inquiry into alleged unpaid oil revenues in Nigeria, new security deployments in Taraba and reported arrests linked to Plateau killings. Nigeria's inflation eased to 13.92 per cent in November, while investors continue to monitor pressure on the stock market.",
   "eveningSummary": "Nigeria faces another severe national-grid disturbance, while commuters remain stranded after a crash on the Lagos–Ibadan Expressway. Internationally, Russia and Ukraine have completed another 1,000-person prisoner exchange, North Korea has fired fresh missiles, and France has reaffirmed support for Ukraine's air defence. Across Africa, Sudan's hunger emergency and regional security concerns remain urgent.",
-  "nightSummary": "",
+  "nightSummary": "Nigeria faces another major electricity outage as NISO identifies transmission-line failures, while President Tinubu signs the amended ₦66.45 trillion budget and the University of Ibadan leads the new national university ranking. Across Africa, Kenya investigates an anthrax outbreak and Somalia's disputed electoral-law changes deepen political divisions. Internationally, Russia and Ukraine complete another major prisoner exchange, Macron advances a European air-defence project for Ukraine, and the World Bank warns that renewed conflict is worsening Yemen's economic crisis.",
   "middayHighlights": [
     {
       "title": "Senate probe: 16 oil firms fail to appear over alleged unremitted revenues",

@@ -1,193 +1,127 @@
 {
-  "edition": "Midday News Bulletin",
+  "edition": "Evening News Bulletin",
   "date": "Sunday, 20 December 2026",
-  "editionTime": "12:00 WAT",
-  "hero": "MIDDAY NEWS: Measles toll reaches 119; EU approves €90bn Ukraine loan; Customs rescues nine pangolins",
+  "editionTime": "18:00 WAT",
+  "hero": "EVENING NEWS: Nigeria moves to build strategic fuel reserves; Gaza winter emergency deepens; Black Sea tensions rise",
   "morningSummary": "Sunday's global update leads with the rising death toll from a migrant shipwreck near Lampedusa, continuing restrictions on humanitarian supplies entering Gaza and renewed tensions over Black Sea shipping. In Africa, the IMF has released about $755 million in financing for DR Congo as the Ebola response faces severe security obstacles; the UN has renewed MONUSCO's mandate. In Nigeria, authorities are investigating the FESTAC gas-plant fire, the Presidency's cancellation of Tinubu's Kano visit remains the official position, and security concerns persist in Plateau and Niger State. Global markets remain unsettled by geopolitical and AI-related risks.",
-  "editorialNote": "Midday edition, Sunday 20 December 2026, 12:00 WAT. New reports published on Sunday are distinguished from continuing stories. The FESTAC image is the actual incident aftermath photograph credited to LASEMA and published by Punch. Other images are file photographs or explicitly labelled illustrative images; they are not represented as photographs of the specific events. No shipping-container images are used. Figures and allegations are attributed to their sources.",
+  "editorialNote": "Evening edition, Sunday 20 December 2026, 18:00 WAT. Event photographs are used where verified; other images are explicitly identified as file or illustrative photographs and are not represented as the actual scene. No shipping-container images are used. Allegations and casualty figures remain attributed to their sources.",
   "featured": {
-    "title": "Measles kills 119 and infects 8,000 Nigerians in ten months, report says",
-    "category": "Nigeria",
+    "title": "NNPC and regulator sign agreement to establish strategic fuel reserves",
+    "category": "Business",
     "date": "Sunday, 20 December 2026",
-    "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200",
-    "imageCaption": "Illustrative public-health image; not a photograph of the children or cases in the report.",
-    "summary": "A situation report says measles caused 119 deaths and about 8,000 suspected infections in Nigeria between January and October 2026, with Borno recording the highest number of suspected cases.",
-    "content": "The reported figures underline the continuing burden of a vaccine-preventable disease. Measles spreads rapidly, particularly among unvaccinated children and in communities where routine immunisation and access to care are disrupted. The figures are attributed to the situation report cited by Punch.",
-    "whyItMatters": "Measles outbreaks can overwhelm local health services and cause preventable deaths, especially among young children.",
-    "whatHappensNext": "Health authorities need to sustain routine immunisation, investigate outbreaks and close vaccination gaps in high-burden states.",
-    "radiantWavesView": "Public-health communication should encourage vaccination and timely medical care while making the source and period of statistics clear.",
+    "image": "assets/hormuz-oil-tanker.jpg",
+    "imageCaption": "File photograph of an oil tanker, illustrating petroleum supply security; not a photograph of the Nigerian reserve project.",
+    "summary": "NNPC Limited and NMDPRA have signed an agreement to operationalise Nigeria's National Strategic Stock, with Suleja selected as the pilot location.",
+    "content": "NMDPRA will administer the reserve while NNPC acts as supplier of last resort. NNPC says Enugu is expected to follow in 2027, with possible expansion across its pipeline and storage network from 2028. The framework is provided for under the Petroleum Industry Act 2021.",
+    "whyItMatters": "A functioning reserve could cushion supply disruptions, but its impact depends on storage capacity, funding, transparent procurement and delivery.",
+    "whatHappensNext": "The agencies must translate the memorandum into operational capacity, financing and public reporting.",
+    "radiantWavesView": "This is a policy step, not evidence that a national reserve is already fully stocked or operational.",
     "sources": [
+      {
+        "name": "NNPC Limited"
+      },
+      {
+        "name": "NMDPRA"
+      },
       {
         "name": "Punch Newspapers"
       },
       {
-        "name": "Nigeria Centre for Disease Control and Prevention"
-      },
-      {
-        "name": "National Primary Health Care Development Agency"
+        "name": "Premium Times"
       }
     ]
   },
   "breaking": [
-    "Measles killed 119 and infected about 8,000 Nigerians between January and October 2026, according to a situation report cited by Punch.",
-    "EU leaders agree a €90 billion loan for Ukraine for 2026–27 after dropping the frozen-Russian-assets financing plan.",
-    "Customs says nine live pangolins were rescued in two Oyo State operations.",
-    "INEC challenges the NDC to provide evidence for claims of voter deletion in opposition strongholds.",
-    "FESTAC gas-plant investigation continues; Punch reports 42 cars damaged, while preliminary injury figures differ."
+    "NNPC and NMDPRA sign agreement to operationalise Nigeria's National Strategic Stock, beginning with Suleja.",
+    "LASEMA says the FESTAC gas explosion destroyed 42 cars and three tricycles and injured three firefighters.",
+    "A 38-day-old infant dies from hypothermia in Gaza as aid groups warn of shelter shortages.",
+    "Serbia seeks international assistance to investigate deadly explosives-factory blasts; cause remains undetermined.",
+    "Romania accuses Russia after drones strike commercial vessels in Black Sea waters; Moscow denies involvement."
   ],
   "topStories": [
     {
-      "title": "Measles kills 119 and infects 8,000 Nigerians in ten months, report says",
+      "title": "NNPC and regulator sign agreement to establish strategic fuel reserves",
+      "category": "Business",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/hormuz-oil-tanker.jpg",
+      "imageCaption": "File photograph of an oil tanker, illustrating petroleum supply security; not a photograph of the Nigerian reserve project.",
+      "summary": "NNPC Limited and NMDPRA have signed an agreement to operationalise Nigeria's National Strategic Stock, with Suleja selected as the pilot location.",
+      "content": "NMDPRA will administer the reserve while NNPC acts as supplier of last resort. NNPC says Enugu is expected to follow in 2027, with possible expansion across its pipeline and storage network from 2028. The framework is provided for under the Petroleum Industry Act 2021.",
+      "whyItMatters": "A functioning reserve could cushion supply disruptions, but its impact depends on storage capacity, funding, transparent procurement and delivery.",
+      "whatHappensNext": "The agencies must translate the memorandum into operational capacity, financing and public reporting.",
+      "radiantWavesView": "This is a policy step, not evidence that a national reserve is already fully stocked or operational.",
+      "sources": [
+        {
+          "name": "NNPC Limited"
+        },
+        {
+          "name": "NMDPRA"
+        },
+        {
+          "name": "Punch Newspapers"
+        },
+        {
+          "name": "Premium Times"
+        }
+      ]
+    },
+    {
+      "title": "FESTAC gas explosion: 42 cars destroyed as investigation continues",
+      "category": "Nigeria",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/19131636/WhatsApp-Image-2026-12-19-at-12.16.54-PM_1797682596-1200x900.webp",
+      "imageCaption": "Actual aftermath at the NIPCO gas facility in Festac, Lagos. Photo credit: LASEMA, published by Punch.",
+      "summary": "LASEMA says a gas explosion and fire at a NIPCO station in FESTAC destroyed 42 cars and three tricycles; three firefighters were injured.",
+      "content": "Emergency agencies responded on Saturday. Authorities are investigating the cause and assessing damage. The latest Punch report attributes the damage and firefighter injuries to LASEMA.",
+      "whyItMatters": "The incident raises questions about LPG facility safety, emergency preparedness and protection of nearby communities.",
+      "whatHappensNext": "The investigation and any safety review or enforcement action are important next steps.",
+      "radiantWavesView": "Use the verified aftermath photograph, not a generic building or unrelated scene; keep injury figures attributed to LASEMA.",
+      "sources": [
+        {
+          "name": "LASEMA"
+        },
+        {
+          "name": "Lagos State Fire and Rescue Service"
+        },
+        {
+          "name": "Punch Newspapers"
+        }
+      ]
+    },
+    {
+      "title": "Measles report records 119 deaths and 8,000 infections in Nigeria",
       "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
       "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200",
       "imageCaption": "Illustrative public-health image; not a photograph of the children or cases in the report.",
-      "summary": "A situation report says measles caused 119 deaths and about 8,000 suspected infections in Nigeria between January and October 2026, with Borno recording the highest number of suspected cases.",
-      "content": "The reported figures underline the continuing burden of a vaccine-preventable disease. Measles spreads rapidly, particularly among unvaccinated children and in communities where routine immunisation and access to care are disrupted. The figures are attributed to the situation report cited by Punch.",
-      "whyItMatters": "Measles outbreaks can overwhelm local health services and cause preventable deaths, especially among young children.",
-      "whatHappensNext": "Health authorities need to sustain routine immunisation, investigate outbreaks and close vaccination gaps in high-burden states.",
-      "radiantWavesView": "Public-health communication should encourage vaccination and timely medical care while making the source and period of statistics clear.",
+      "summary": "A situation report cited by Punch says measles caused 119 deaths and about 8,000 suspected infections in Nigeria between January and October 2026.",
+      "content": "Borno recorded the highest number of suspected cases, according to the report. Measles is vaccine-preventable, but outbreaks can spread quickly where routine immunisation coverage is low or disrupted.",
+      "whyItMatters": "The figures highlight gaps in routine immunisation and the need for timely outbreak response.",
+      "whatHappensNext": "Health agencies need to sustain vaccination, surveillance and public information, especially in high-burden communities.",
+      "radiantWavesView": "The figures relate to January–October and should not be presented as a live December case count.",
       "sources": [
         {
           "name": "Punch Newspapers"
         },
         {
           "name": "Nigeria Centre for Disease Control and Prevention"
-        },
-        {
-          "name": "National Primary Health Care Development Agency"
         }
       ]
     },
     {
-      "title": "Lagos gas explosion destroys 42 cars as investigation continues",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/19131636/WhatsApp-Image-2026-12-19-at-12.16.54-PM_1797682596-1200x900.webp",
-      "imageCaption": "Photograph of the aftermath at the NIPCO gas station in Festac, Lagos. Photo credit: LASEMA, published by Punch.",
-      "summary": "A fire and explosions at a NIPCO gas facility in Festac damaged vehicles and left people injured. Punch reports that 42 cars were destroyed as authorities investigate.",
-      "content": "The Lagos State Fire and Rescue Service reported three adults rescued with burn injuries, while NIPCO separately reported two people injured. The differing preliminary injury figures have not been reconciled. The latest report describes damage to 42 cars. Investigators are expected to establish the cause and final damage assessment.",
-      "whyItMatters": "The incident raises urgent questions about LPG safety, facility regulation, emergency access and risks to nearby residents.",
-      "whatHappensNext": "The fire service, LASEMA and other agencies are expected to provide further findings as the investigation proceeds.",
-      "radiantWavesView": "RadiantWaves uses the actual incident photograph and keeps preliminary casualty figures attributed to their sources.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Lagos State Fire and Rescue Service"
-        },
-        {
-          "name": "NIPCO Plc"
-        },
-        {
-          "name": "LASEMA"
-        }
-      ]
-    },
-    {
-      "title": "EU agrees €90bn loan for Ukraine after dropping frozen-assets plan",
-      "category": "Europe",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200",
-      "imageCaption": "Illustrative European Union institutional image; not a photograph of the summit or loan announcement.",
-      "summary": "European Union leaders have agreed to provide Ukraine with a €90 billion loan for 2026 and 2027, financed through joint EU borrowing after legal concerns blocked a plan to use frozen Russian state assets.",
-      "content": "The agreement followed a lengthy Brussels summit. Czechia, Hungary and Slovakia will not participate in the borrowing arrangement, according to reporting. The loan is intended to help cover Ukraine's financial and defence needs as the war continues.",
-      "whyItMatters": "The decision is a major commitment to Ukraine and has implications for European public finances, sanctions policy and the future use of frozen Russian assets.",
-      "whatHappensNext": "EU institutions and member states will now need to finalise the financing and disbursement arrangements.",
-      "radiantWavesView": "The loan strengthens Ukraine's near-term financing position, while debate over the legal use of Russian assets remains unresolved.",
-      "sources": [
-        {
-          "name": "European Council"
-        },
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Russian strikes kill four and injure dozens across Ukraine, Zelensky says",
-      "category": "World",
-      "date": "Sunday, 20 December 2026",
-      "image": "assets/leaders/zelensky.jpg",
-      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelensky; not a photograph of the reported strikes.",
-      "summary": "Ukrainian President Volodymyr Zelensky says Russian attacks across seven regions killed four people and injured 65 over 24 hours, including children.",
-      "content": "Reports describe damage to homes, railway infrastructure, communications and energy facilities. A strike on a Zaporizhzhia substation reportedly cut electricity to more than 40,000 families. The casualty and damage figures are attributed to Ukrainian authorities and have not been independently verified in full.",
-      "whyItMatters": "Attacks on energy and transport infrastructure can disrupt civilian life, emergency services and the movement of essential goods.",
-      "whatHappensNext": "Ukraine is seeking additional air-defence support while repair crews work on damaged infrastructure.",
-      "radiantWavesView": "Civilian infrastructure and essential services must be protected; casualty and damage reports should be independently checked where possible.",
-      "sources": [
-        {
-          "name": "Ukrainian Presidency"
-        },
-        {
-          "name": "Reuters"
-        },
-        {
-          "name": "Times of India"
-        }
-      ]
-    },
-    {
-      "title": "INEC challenges NDC to provide evidence for voter-deletion allegations",
+      "title": "INEC challenges NDC to substantiate voter-deletion allegations",
       "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "imageCaption": "Illustrative election-administration image; not a photograph of INEC officials or a specific voter-registration exercise.",
-      "summary": "The Independent National Electoral Commission has challenged the National Democratic Congress to provide evidence for claims that voter-register clean-up disproportionately removed names in opposition strongholds.",
-      "content": "The dispute concerns the integrity of the register ahead of the 2027 elections. INEC says allegations should be supported with verifiable records so individual cases can be examined. The claims have not been established by the material cited in the report.",
-      "whyItMatters": "Confidence in the voter register is central to electoral credibility and public trust.",
-      "whatHappensNext": "INEC's response, published register data and any documented complaints will be important to resolving the dispute.",
-      "radiantWavesView": "Election authorities should make corrections transparent and provide accessible procedures for voters to verify their registration.",
+      "imageCaption": "Illustrative election-administration image; not a photograph of INEC officials or a registration exercise.",
+      "summary": "INEC has challenged the National Democratic Congress to provide evidence for claims that voter-register clean-up disproportionately removed names in opposition strongholds.",
+      "content": "The dispute concerns the credibility of the register ahead of the 2027 general elections. INEC says specific cases and verifiable records are needed to investigate the allegations. The claim has not been independently established by the material cited.",
+      "whyItMatters": "Public confidence in the register is essential to electoral legitimacy.",
+      "whatHappensNext": "The commission's response and any documented complaints or corrections will be central to resolving the dispute.",
+      "radiantWavesView": "Election authorities should publish clear procedures for voters to verify their status and seek corrections.",
       "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
         {
           "name": "Independent National Electoral Commission"
-        }
-      ]
-    },
-    {
-      "title": "Customs rescues nine trafficked pangolins in Oyo State operations",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=1200",
-      "imageCaption": "Illustrative pangolin photograph; not the nine animals intercepted in Oyo State.",
-      "summary": "The Nigeria Customs Service says officers intercepted nine live pangolins in two operations in Oyo State and transferred the animals to a wildlife conservation organisation.",
-      "content": "Pangolins are protected wildlife threatened by illegal trafficking. Customs said the animals were rescued during enforcement operations. The investigation may establish who was involved and whether the seizures are connected to a wider trafficking network.",
-      "whyItMatters": "Wildlife trafficking threatens biodiversity and can undermine conservation efforts across West Africa.",
-      "whatHappensNext": "The animals are expected to receive care while authorities investigate the attempted trafficking.",
-      "radiantWavesView": "Rescue operations should be followed by prosecutions where evidence supports them and stronger protection for threatened wildlife.",
-      "sources": [
-        {
-          "name": "Nigeria Customs Service"
-        },
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Wildlife conservation partners"
-        }
-      ]
-    },
-    {
-      "title": "Food inflation remains above 20 per cent in 15 states and the FCT",
-      "category": "Business",
-      "date": "Sunday, 20 December 2026",
-      "image": "assets/market.jpeg",
-      "imageCaption": "File photograph illustrating food-market activity; not a photograph of the specific price survey.",
-      "summary": "National Bureau of Statistics data cited by Punch show food inflation exceeded 20 per cent in 15 states and the Federal Capital Territory in November 2026, even as the national food-inflation rate eased to 17.94 per cent.",
-      "content": "The figures show that national averages can conceal substantial differences in the cost of food across states. Household purchasing power depends on local prices, transport costs, incomes and the availability of staple foods.",
-      "whyItMatters": "Food inflation directly affects household budgets, nutrition and the cost of living.",
-      "whatHappensNext": "The next inflation releases and market-price data will show whether easing at national level reaches more states.",
-      "radiantWavesView": "Policy responses should focus on food supply, transport, storage and household purchasing power, not only headline averages.",
-      "sources": [
-        {
-          "name": "National Bureau of Statistics"
         },
         {
           "name": "Punch Newspapers"
@@ -195,201 +129,293 @@
       ]
     },
     {
-      "title": "US lawmakers oppose proposed arms sales to Israel and UAE over civilian-protection concerns",
-      "category": "World",
+      "title": "Romania blames Russia after drones strike commercial vessels in Black Sea",
+      "category": "Europe",
       "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200",
-      "imageCaption": "Illustrative humanitarian photograph; not a photograph of Gaza or the proposed arms transfers.",
-      "summary": "US House Minority Leader Hakeem Jeffries and other Democratic lawmakers have opposed planned US arms sales to Israel and the UAE, citing concerns about civilian protection in Gaza and the humanitarian crisis in Sudan.",
-      "content": "The lawmakers say the transfers should not proceed without stronger safeguards and compliance assurances. The administration has notified Congress of a proposed sale to Israel, while the review process and any objections remain part of the US political debate.",
-      "whyItMatters": "The dispute highlights congressional oversight of arms transfers and the relationship between military assistance and civilian-protection obligations.",
-      "whatHappensNext": "Congressional review, administration responses and any legislative action will determine whether the sales proceed as proposed.",
-      "radiantWavesView": "Arms-transfer decisions should include credible safeguards, legal compliance and clear accountability for civilian harm.",
+      "image": "assets/leaders/putin.jpg",
+      "imageCaption": "File photograph of Russian President Vladimir Putin; not a photograph of the drone incidents or damaged vessels.",
+      "summary": "Romania says three commercial vessels were struck in or near its territorial waters and has blamed Russian drones launched from Crimea. Moscow denies involvement, according to reporting.",
+      "content": "The incidents have heightened concern about maritime security near NATO territory. The accusation is attributed to Romanian authorities; responsibility has not been independently established.",
+      "whyItMatters": "The incidents could affect commercial shipping and raise tensions around the Black Sea.",
+      "whatHappensNext": "Romanian and NATO assessments, along with further evidence, will shape the diplomatic response.",
+      "radiantWavesView": "Keep Romania's accusation and Russia's denial clearly attributed; the file photograph does not depict the incident.",
       "sources": [
         {
           "name": "Associated Press"
         },
+        {
+          "name": "Romanian authorities"
+        },
+        {
+          "name": "Reuters"
+        }
+      ]
+    },
+    {
+      "title": "Gaza winter emergency deepens after infant dies from hypothermia",
+      "category": "World",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200",
+      "imageCaption": "Illustrative humanitarian image; not a photograph of the infant or the Gaza location described.",
+      "summary": "A 38-day-old baby has died from hypothermia in Gaza, the fourth cold-related death reported this winter, as families face harsh weather and shortages of adequate shelter.",
+      "content": "The Associated Press reports that many displaced residents remain in tents and aid groups warn of shortages. The same report says Israeli strikes killed four people. Figures are attributed to the reporting and local sources.",
+      "whyItMatters": "Winter exposure is especially dangerous for infants, older people and those without secure shelter or adequate medical care.",
+      "whatHappensNext": "Humanitarian agencies continue to call for shelter materials, heating support, medical supplies and safe aid access.",
+      "radiantWavesView": "The crisis requires urgent civilian protection and sustained humanitarian access; the image is illustrative, not documentary.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Humanitarian organisations"
+        }
+      ]
+    },
+    {
+      "title": "Serbia seeks international experts to investigate deadly factory explosions",
+      "category": "Europe",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200",
+      "imageCaption": "Illustrative industrial equipment image; not a photograph of the damaged Serbian factory.",
+      "summary": "Serbia plans to seek international assistance to investigate explosions at the Prva Iskra explosives factory near Belgrade, after a disaster that killed people and devastated nearby homes.",
+      "content": "The Associated Press reports prosecutors requested international expertise and Eurojust specialists are expected to assist. Officials have not ruled out sabotage, but no cause has been established. Allegations of Russian involvement reported elsewhere have not been confirmed by Serbian authorities or supported by public evidence.",
+      "whyItMatters": "The investigation has implications for public safety, industrial oversight and regional security.",
+      "whatHappensNext": "International experts are expected to support the forensic and prosecutorial investigation.",
+      "radiantWavesView": "Do not present sabotage or foreign responsibility as proven; the cause remains under investigation.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Serbian prosecutors"
+        },
+        {
+          "name": "Reuters"
+        }
+      ]
+    },
+    {
+      "title": "Drone attack kills 13 in Sudan as conflict continues",
+      "category": "Africa",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "File photograph illustrating the wider African regional context; not a photograph of the reported drone attack.",
+      "summary": "A drone attack killed 13 people in Sudan, according to Associated Press reporting, amid continuing conflict and insecurity.",
+      "content": "The available report does not establish all details of the attack or independently identify responsibility. Sudan's conflict continues to disrupt civilian life and humanitarian access.",
+      "whyItMatters": "The attack highlights continuing danger to civilians and the difficulty of delivering aid in conflict-affected areas.",
+      "whatHappensNext": "Further information from local authorities, humanitarian organisations and independent reporting is needed.",
+      "radiantWavesView": "Responsibility and casualty claims remain attributed until independently corroborated.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Humanitarian reporting"
+        }
+      ]
+    },
+    {
+      "title": "Iran temporarily closes Strait of Hormuz amid severe-weather warning",
+      "category": "Asia",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/hormuz-oil-tanker.jpg",
+      "imageCaption": "File photograph of an oil tanker; not a photograph of the temporary Strait of Hormuz closure.",
+      "summary": "Iranian authorities announced a temporary closure of the Strait of Hormuz to maritime traffic from Saturday evening until Sunday morning, citing forecasts of severe storms and high waves.",
+      "content": "The Strait is a critical route for global energy shipments. The reported closure was temporary and weather-related; it should not be confused with a sustained military blockade.",
+      "whyItMatters": "Even short disruptions or warnings around the waterway can affect shipping schedules, insurance costs and energy-market sentiment.",
+      "whatHappensNext": "Shipping advisories and maritime authority notices will determine whether normal transit has resumed.",
+      "radiantWavesView": "Distinguish a temporary weather-related closure from separate geopolitical threats affecting the region.",
+      "sources": [
         {
           "name": "Anadolu Agency"
         },
         {
-          "name": "US Congress"
+          "name": "Iranian authorities"
+        },
+        {
+          "name": "Maritime advisories"
         }
       ]
     },
     {
-      "title": "Kaduna governor seeks 80 per cent APC vote target ahead of 2027 election",
+      "title": "Tinubu reacts to emotional supporter after cancelled Kano visit",
       "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=1200",
-      "imageCaption": "Illustrative Nigerian election and voting image; not a photograph of Governor Uba Sani or the Kachia event.",
-      "summary": "Kaduna State Governor Uba Sani has urged residents of Kachia to give the APC at least 80 per cent of votes in the 2027 elections, citing government projects.",
-      "content": "The appeal is a political target rather than an election result or independent measure of public support. The governor cited programmes in education, health and agriculture. Voters' choices will ultimately be determined at the ballot box.",
-      "whyItMatters": "The statement signals early mobilisation as parties prepare for the 2027 general elections.",
-      "whatHappensNext": "Party campaigns, INEC preparations and scrutiny of government performance will shape the political environment.",
-      "radiantWavesView": "Political claims should be tested against verifiable policy delivery and the right of voters to make independent choices.",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File photograph of President Bola Tinubu; not a photograph of the supporter or Kano event.",
+      "summary": "President Bola Tinubu has responded to a video showing an emotional supporter after his planned Kano visit was cancelled because of adverse weather.",
+      "content": "The planned trip was called off on safety grounds, with Vice-President Kashim Shettima representing him. Opposition figures criticised the cancellation, while the APC rejected claims that it reflected fear of a hostile reception. Those political interpretations are competing claims, not established explanations.",
+      "whyItMatters": "The episode has become part of the political debate ahead of the 2027 elections.",
+      "whatHappensNext": "The Presidency and political parties may continue to address the cancellation and planned Kano engagements.",
+      "radiantWavesView": "Distinguish the stated weather-related reason from partisan interpretations.",
       "sources": [
+        {
+          "name": "The Presidency"
+        },
         {
           "name": "Punch Newspapers"
         },
         {
-          "name": "Kaduna State Government"
-        }
-      ]
-    },
-    {
-      "title": "Bishop Kukah urges government to invest in children and address national grievances",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1200",
-      "imageCaption": "Illustrative photograph of children in a learning environment; not a photograph of Bishop Kukah or a specific programme.",
-      "summary": "Catholic Bishop Matthew Hassan Kukah has urged the Federal Government to invest more in children, education and infrastructure and address grievances contributing to national division.",
-      "content": "Kukah said Nigeria's challenges are rooted in socioeconomic problems that require sustained investment and inclusive governance. His comments add to wider debate over national unity, inequality and the quality of public services.",
-      "whyItMatters": "Investment in children and essential services can influence long-term social stability, opportunity and economic productivity.",
-      "whatHappensNext": "The key test is whether government budgets and programmes translate into measurable improvements in education, health and living conditions.",
-      "radiantWavesView": "Calls for national unity must be matched by policies that address inequality and citizens' everyday concerns.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Catholic Diocese of Sokoto"
+          "name": "The Sun"
         }
       ]
     }
   ],
   "worldNews": [
     {
-      "title": "Russian strikes kill four and injure dozens across Ukraine, Zelensky says",
+      "title": "Gaza winter emergency deepens after infant dies from hypothermia",
       "category": "World",
       "date": "Sunday, 20 December 2026",
-      "image": "assets/leaders/zelensky.jpg",
-      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelensky; not a photograph of the reported strikes.",
-      "summary": "Ukrainian President Volodymyr Zelensky says Russian attacks across seven regions killed four people and injured 65 over 24 hours, including children.",
-      "content": "Reports describe damage to homes, railway infrastructure, communications and energy facilities. A strike on a Zaporizhzhia substation reportedly cut electricity to more than 40,000 families. The casualty and damage figures are attributed to Ukrainian authorities and have not been independently verified in full.",
-      "whyItMatters": "Attacks on energy and transport infrastructure can disrupt civilian life, emergency services and the movement of essential goods.",
-      "whatHappensNext": "Ukraine is seeking additional air-defence support while repair crews work on damaged infrastructure.",
-      "radiantWavesView": "Civilian infrastructure and essential services must be protected; casualty and damage reports should be independently checked where possible.",
+      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200",
+      "imageCaption": "Illustrative humanitarian image; not a photograph of the infant or the Gaza location described.",
+      "summary": "A 38-day-old baby has died from hypothermia in Gaza, the fourth cold-related death reported this winter, as families face harsh weather and shortages of adequate shelter.",
+      "content": "The Associated Press reports that many displaced residents remain in tents and aid groups warn of shortages. The same report says Israeli strikes killed four people. Figures are attributed to the reporting and local sources.",
+      "whyItMatters": "Winter exposure is especially dangerous for infants, older people and those without secure shelter or adequate medical care.",
+      "whatHappensNext": "Humanitarian agencies continue to call for shelter materials, heating support, medical supplies and safe aid access.",
+      "radiantWavesView": "The crisis requires urgent civilian protection and sustained humanitarian access; the image is illustrative, not documentary.",
       "sources": [
         {
-          "name": "Ukrainian Presidency"
+          "name": "Associated Press"
+        },
+        {
+          "name": "Humanitarian organisations"
+        }
+      ]
+    },
+    {
+      "title": "Serbia seeks international experts to investigate deadly factory explosions",
+      "category": "Europe",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200",
+      "imageCaption": "Illustrative industrial equipment image; not a photograph of the damaged Serbian factory.",
+      "summary": "Serbia plans to seek international assistance to investigate explosions at the Prva Iskra explosives factory near Belgrade, after a disaster that killed people and devastated nearby homes.",
+      "content": "The Associated Press reports prosecutors requested international expertise and Eurojust specialists are expected to assist. Officials have not ruled out sabotage, but no cause has been established. Allegations of Russian involvement reported elsewhere have not been confirmed by Serbian authorities or supported by public evidence.",
+      "whyItMatters": "The investigation has implications for public safety, industrial oversight and regional security.",
+      "whatHappensNext": "International experts are expected to support the forensic and prosecutorial investigation.",
+      "radiantWavesView": "Do not present sabotage or foreign responsibility as proven; the cause remains under investigation.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Serbian prosecutors"
         },
         {
           "name": "Reuters"
-        },
-        {
-          "name": "Times of India"
         }
       ]
     },
     {
-      "title": "US lawmakers oppose proposed arms sales to Israel and UAE over civilian-protection concerns",
-      "category": "World",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200",
-      "imageCaption": "Illustrative humanitarian photograph; not a photograph of Gaza or the proposed arms transfers.",
-      "summary": "US House Minority Leader Hakeem Jeffries and other Democratic lawmakers have opposed planned US arms sales to Israel and the UAE, citing concerns about civilian protection in Gaza and the humanitarian crisis in Sudan.",
-      "content": "The lawmakers say the transfers should not proceed without stronger safeguards and compliance assurances. The administration has notified Congress of a proposed sale to Israel, while the review process and any objections remain part of the US political debate.",
-      "whyItMatters": "The dispute highlights congressional oversight of arms transfers and the relationship between military assistance and civilian-protection obligations.",
-      "whatHappensNext": "Congressional review, administration responses and any legislative action will determine whether the sales proceed as proposed.",
-      "radiantWavesView": "Arms-transfer decisions should include credible safeguards, legal compliance and clear accountability for civilian harm.",
-      "sources": [
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "Anadolu Agency"
-        },
-        {
-          "name": "US Congress"
-        }
-      ]
-    },
-    {
-      "title": "US immigration decision could affect more than 4,400 Somali refugees",
-      "category": "USA",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1200",
-      "imageCaption": "Illustrative refugee-support photograph; not a photograph of the Somali refugees affected.",
-      "summary": "A US decision could expose more than 4,400 Somali nationals admitted as refugees but not yet granted permanent residency to removal proceedings.",
-      "content": "The measure does not mean all affected people have already been deported. Individual immigration procedures, legal challenges and protection assessments will determine what happens in each case.",
-      "whyItMatters": "The decision has implications for refugee protection, family stability and US immigration law.",
-      "whatHappensNext": "The Department of Homeland Security process and any court challenges will determine the next steps.",
-      "radiantWavesView": "Refugee decisions require individual due process and careful assessment of protection needs.",
-      "sources": [
-        {
-          "name": "US Department of State"
-        },
-        {
-          "name": "Associated Press"
-        }
-      ]
-    }
-  ],
-  "usaNews": [
-    {
-      "title": "US immigration decision could affect more than 4,400 Somali refugees",
-      "category": "USA",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1200",
-      "imageCaption": "Illustrative refugee-support photograph; not a photograph of the Somali refugees affected.",
-      "summary": "A US decision could expose more than 4,400 Somali nationals admitted as refugees but not yet granted permanent residency to removal proceedings.",
-      "content": "The measure does not mean all affected people have already been deported. Individual immigration procedures, legal challenges and protection assessments will determine what happens in each case.",
-      "whyItMatters": "The decision has implications for refugee protection, family stability and US immigration law.",
-      "whatHappensNext": "The Department of Homeland Security process and any court challenges will determine the next steps.",
-      "radiantWavesView": "Refugee decisions require individual due process and careful assessment of protection needs.",
-      "sources": [
-        {
-          "name": "US Department of State"
-        },
-        {
-          "name": "Associated Press"
-        }
-      ]
-    },
-    {
-      "title": "US lawmakers oppose proposed arms sales to Israel and UAE over civilian-protection concerns",
-      "category": "World",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200",
-      "imageCaption": "Illustrative humanitarian photograph; not a photograph of Gaza or the proposed arms transfers.",
-      "summary": "US House Minority Leader Hakeem Jeffries and other Democratic lawmakers have opposed planned US arms sales to Israel and the UAE, citing concerns about civilian protection in Gaza and the humanitarian crisis in Sudan.",
-      "content": "The lawmakers say the transfers should not proceed without stronger safeguards and compliance assurances. The administration has notified Congress of a proposed sale to Israel, while the review process and any objections remain part of the US political debate.",
-      "whyItMatters": "The dispute highlights congressional oversight of arms transfers and the relationship between military assistance and civilian-protection obligations.",
-      "whatHappensNext": "Congressional review, administration responses and any legislative action will determine whether the sales proceed as proposed.",
-      "radiantWavesView": "Arms-transfer decisions should include credible safeguards, legal compliance and clear accountability for civilian harm.",
-      "sources": [
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "Anadolu Agency"
-        },
-        {
-          "name": "US Congress"
-        }
-      ]
-    }
-  ],
-  "asiaNews": [],
-  "europeNews": [
-    {
-      "title": "EU agrees €90bn loan for Ukraine after dropping frozen-assets plan",
+      "title": "Romania blames Russia after drones strike commercial vessels in Black Sea",
       "category": "Europe",
       "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200",
-      "imageCaption": "Illustrative European Union institutional image; not a photograph of the summit or loan announcement.",
-      "summary": "European Union leaders have agreed to provide Ukraine with a €90 billion loan for 2026 and 2027, financed through joint EU borrowing after legal concerns blocked a plan to use frozen Russian state assets.",
-      "content": "The agreement followed a lengthy Brussels summit. Czechia, Hungary and Slovakia will not participate in the borrowing arrangement, according to reporting. The loan is intended to help cover Ukraine's financial and defence needs as the war continues.",
-      "whyItMatters": "The decision is a major commitment to Ukraine and has implications for European public finances, sanctions policy and the future use of frozen Russian assets.",
-      "whatHappensNext": "EU institutions and member states will now need to finalise the financing and disbursement arrangements.",
-      "radiantWavesView": "The loan strengthens Ukraine's near-term financing position, while debate over the legal use of Russian assets remains unresolved.",
+      "image": "assets/leaders/putin.jpg",
+      "imageCaption": "File photograph of Russian President Vladimir Putin; not a photograph of the drone incidents or damaged vessels.",
+      "summary": "Romania says three commercial vessels were struck in or near its territorial waters and has blamed Russian drones launched from Crimea. Moscow denies involvement, according to reporting.",
+      "content": "The incidents have heightened concern about maritime security near NATO territory. The accusation is attributed to Romanian authorities; responsibility has not been independently established.",
+      "whyItMatters": "The incidents could affect commercial shipping and raise tensions around the Black Sea.",
+      "whatHappensNext": "Romanian and NATO assessments, along with further evidence, will shape the diplomatic response.",
+      "radiantWavesView": "Keep Romania's accusation and Russia's denial clearly attributed; the file photograph does not depict the incident.",
       "sources": [
         {
-          "name": "European Council"
+          "name": "Associated Press"
         },
         {
+          "name": "Romanian authorities"
+        },
+        {
+          "name": "Reuters"
+        }
+      ]
+    },
+    {
+      "title": "Drone attack kills 13 in Sudan as conflict continues",
+      "category": "Africa",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "File photograph illustrating the wider African regional context; not a photograph of the reported drone attack.",
+      "summary": "A drone attack killed 13 people in Sudan, according to Associated Press reporting, amid continuing conflict and insecurity.",
+      "content": "The available report does not establish all details of the attack or independently identify responsibility. Sudan's conflict continues to disrupt civilian life and humanitarian access.",
+      "whyItMatters": "The attack highlights continuing danger to civilians and the difficulty of delivering aid in conflict-affected areas.",
+      "whatHappensNext": "Further information from local authorities, humanitarian organisations and independent reporting is needed.",
+      "radiantWavesView": "Responsibility and casualty claims remain attributed until independently corroborated.",
+      "sources": [
+        {
           "name": "Associated Press"
+        },
+        {
+          "name": "Humanitarian reporting"
+        }
+      ]
+    }
+  ],
+  "usaNews": [],
+  "asiaNews": [
+    {
+      "title": "Iran temporarily closes Strait of Hormuz amid severe-weather warning",
+      "category": "Asia",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/hormuz-oil-tanker.jpg",
+      "imageCaption": "File photograph of an oil tanker; not a photograph of the temporary Strait of Hormuz closure.",
+      "summary": "Iranian authorities announced a temporary closure of the Strait of Hormuz to maritime traffic from Saturday evening until Sunday morning, citing forecasts of severe storms and high waves.",
+      "content": "The Strait is a critical route for global energy shipments. The reported closure was temporary and weather-related; it should not be confused with a sustained military blockade.",
+      "whyItMatters": "Even short disruptions or warnings around the waterway can affect shipping schedules, insurance costs and energy-market sentiment.",
+      "whatHappensNext": "Shipping advisories and maritime authority notices will determine whether normal transit has resumed.",
+      "radiantWavesView": "Distinguish a temporary weather-related closure from separate geopolitical threats affecting the region.",
+      "sources": [
+        {
+          "name": "Anadolu Agency"
+        },
+        {
+          "name": "Iranian authorities"
+        },
+        {
+          "name": "Maritime advisories"
+        }
+      ]
+    }
+  ],
+  "europeNews": [
+    {
+      "title": "Serbia seeks international experts to investigate deadly factory explosions",
+      "category": "Europe",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200",
+      "imageCaption": "Illustrative industrial equipment image; not a photograph of the damaged Serbian factory.",
+      "summary": "Serbia plans to seek international assistance to investigate explosions at the Prva Iskra explosives factory near Belgrade, after a disaster that killed people and devastated nearby homes.",
+      "content": "The Associated Press reports prosecutors requested international expertise and Eurojust specialists are expected to assist. Officials have not ruled out sabotage, but no cause has been established. Allegations of Russian involvement reported elsewhere have not been confirmed by Serbian authorities or supported by public evidence.",
+      "whyItMatters": "The investigation has implications for public safety, industrial oversight and regional security.",
+      "whatHappensNext": "International experts are expected to support the forensic and prosecutorial investigation.",
+      "radiantWavesView": "Do not present sabotage or foreign responsibility as proven; the cause remains under investigation.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Serbian prosecutors"
+        },
+        {
+          "name": "Reuters"
+        }
+      ]
+    },
+    {
+      "title": "Romania blames Russia after drones strike commercial vessels in Black Sea",
+      "category": "Europe",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/leaders/putin.jpg",
+      "imageCaption": "File photograph of Russian President Vladimir Putin; not a photograph of the drone incidents or damaged vessels.",
+      "summary": "Romania says three commercial vessels were struck in or near its territorial waters and has blamed Russian drones launched from Crimea. Moscow denies involvement, according to reporting.",
+      "content": "The incidents have heightened concern about maritime security near NATO territory. The accusation is attributed to Romanian authorities; responsibility has not been independently established.",
+      "whyItMatters": "The incidents could affect commercial shipping and raise tensions around the Black Sea.",
+      "whatHappensNext": "Romanian and NATO assessments, along with further evidence, will shape the diplomatic response.",
+      "radiantWavesView": "Keep Romania's accusation and Russia's denial clearly attributed; the file photograph does not depict the incident.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Romanian authorities"
         },
         {
           "name": "Reuters"
@@ -399,218 +425,181 @@
   ],
   "africaNews": [
     {
-      "title": "South Africa appeals for blood donors as reserves remain critically low",
+      "title": "Customs says nine trafficked pangolins rescued in Oyo operations",
       "category": "Africa",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=1200",
-      "imageCaption": "Illustrative blood-donation photograph; not a photograph of a specific donor or service centre.",
-      "summary": "South Africa's National Blood Service says reserves have fallen to about three days of supply, below its eight-day target.",
-      "content": "The service says hospitals use around 4,000 units daily and has urged eligible donors to give blood before the holiday period.",
-      "whyItMatters": "Low stocks can affect emergency care, surgery and maternity services.",
-      "whatHappensNext": "The service is appealing for sustained voluntary donations.",
-      "radiantWavesView": "Reliable blood supplies are essential to safe and timely healthcare.",
-      "sources": [
-        {
-          "name": "South African National Blood Service"
-        },
-        {
-          "name": "SABC News"
-        }
-      ]
-    },
-    {
-      "title": "IMF releases about $755 million in financing for DR Congo",
-      "category": "Africa",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "imageCaption": "Illustrative public-finance image; not a photograph of IMF officials or Congolese leaders.",
-      "summary": "The IMF has released about $755 million to DR Congo after programme reviews and approved additional resources for Ebola response and preparedness.",
-      "content": "The funding comes as conflict and health emergencies place pressure on public services and government finances.",
-      "whyItMatters": "The financing may support health response and macroeconomic stability, subject to transparent implementation.",
-      "whatHappensNext": "The government and IMF will monitor programme spending and performance.",
-      "radiantWavesView": "Emergency financing should translate into services and transparent public spending.",
-      "sources": [
-        {
-          "name": "International Monetary Fund"
-        },
-        {
-          "name": "World Health Organization"
-        }
-      ]
-    }
-  ],
-  "nigeriaNews": [
-    {
-      "title": "Lagos gas explosion destroys 42 cars as investigation continues",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/19131636/WhatsApp-Image-2026-12-19-at-12.16.54-PM_1797682596-1200x900.webp",
-      "imageCaption": "Photograph of the aftermath at the NIPCO gas station in Festac, Lagos. Photo credit: LASEMA, published by Punch.",
-      "summary": "A fire and explosions at a NIPCO gas facility in Festac damaged vehicles and left people injured. Punch reports that 42 cars were destroyed as authorities investigate.",
-      "content": "The Lagos State Fire and Rescue Service reported three adults rescued with burn injuries, while NIPCO separately reported two people injured. The differing preliminary injury figures have not been reconciled. The latest report describes damage to 42 cars. Investigators are expected to establish the cause and final damage assessment.",
-      "whyItMatters": "The incident raises urgent questions about LPG safety, facility regulation, emergency access and risks to nearby residents.",
-      "whatHappensNext": "The fire service, LASEMA and other agencies are expected to provide further findings as the investigation proceeds.",
-      "radiantWavesView": "RadiantWaves uses the actual incident photograph and keeps preliminary casualty figures attributed to their sources.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Lagos State Fire and Rescue Service"
-        },
-        {
-          "name": "NIPCO Plc"
-        },
-        {
-          "name": "LASEMA"
-        }
-      ]
-    },
-    {
-      "title": "Measles kills 119 and infects 8,000 Nigerians in ten months, report says",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200",
-      "imageCaption": "Illustrative public-health image; not a photograph of the children or cases in the report.",
-      "summary": "A situation report says measles caused 119 deaths and about 8,000 suspected infections in Nigeria between January and October 2026, with Borno recording the highest number of suspected cases.",
-      "content": "The reported figures underline the continuing burden of a vaccine-preventable disease. Measles spreads rapidly, particularly among unvaccinated children and in communities where routine immunisation and access to care are disrupted. The figures are attributed to the situation report cited by Punch.",
-      "whyItMatters": "Measles outbreaks can overwhelm local health services and cause preventable deaths, especially among young children.",
-      "whatHappensNext": "Health authorities need to sustain routine immunisation, investigate outbreaks and close vaccination gaps in high-burden states.",
-      "radiantWavesView": "Public-health communication should encourage vaccination and timely medical care while making the source and period of statistics clear.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Nigeria Centre for Disease Control and Prevention"
-        },
-        {
-          "name": "National Primary Health Care Development Agency"
-        }
-      ]
-    },
-    {
-      "title": "Bishop Kukah urges government to invest in children and address national grievances",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1200",
-      "imageCaption": "Illustrative photograph of children in a learning environment; not a photograph of Bishop Kukah or a specific programme.",
-      "summary": "Catholic Bishop Matthew Hassan Kukah has urged the Federal Government to invest more in children, education and infrastructure and address grievances contributing to national division.",
-      "content": "Kukah said Nigeria's challenges are rooted in socioeconomic problems that require sustained investment and inclusive governance. His comments add to wider debate over national unity, inequality and the quality of public services.",
-      "whyItMatters": "Investment in children and essential services can influence long-term social stability, opportunity and economic productivity.",
-      "whatHappensNext": "The key test is whether government budgets and programmes translate into measurable improvements in education, health and living conditions.",
-      "radiantWavesView": "Calls for national unity must be matched by policies that address inequality and citizens' everyday concerns.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Catholic Diocese of Sokoto"
-        }
-      ]
-    },
-    {
-      "title": "Kaduna governor seeks 80 per cent APC vote target ahead of 2027 election",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=1200",
-      "imageCaption": "Illustrative Nigerian election and voting image; not a photograph of Governor Uba Sani or the Kachia event.",
-      "summary": "Kaduna State Governor Uba Sani has urged residents of Kachia to give the APC at least 80 per cent of votes in the 2027 elections, citing government projects.",
-      "content": "The appeal is a political target rather than an election result or independent measure of public support. The governor cited programmes in education, health and agriculture. Voters' choices will ultimately be determined at the ballot box.",
-      "whyItMatters": "The statement signals early mobilisation as parties prepare for the 2027 general elections.",
-      "whatHappensNext": "Party campaigns, INEC preparations and scrutiny of government performance will shape the political environment.",
-      "radiantWavesView": "Political claims should be tested against verifiable policy delivery and the right of voters to make independent choices.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Kaduna State Government"
-        }
-      ]
-    },
-    {
-      "title": "INEC challenges NDC to provide evidence for voter-deletion allegations",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "imageCaption": "Illustrative election-administration image; not a photograph of INEC officials or a specific voter-registration exercise.",
-      "summary": "The Independent National Electoral Commission has challenged the National Democratic Congress to provide evidence for claims that voter-register clean-up disproportionately removed names in opposition strongholds.",
-      "content": "The dispute concerns the integrity of the register ahead of the 2027 elections. INEC says allegations should be supported with verifiable records so individual cases can be examined. The claims have not been established by the material cited in the report.",
-      "whyItMatters": "Confidence in the voter register is central to electoral credibility and public trust.",
-      "whatHappensNext": "INEC's response, published register data and any documented complaints will be important to resolving the dispute.",
-      "radiantWavesView": "Election authorities should make corrections transparent and provide accessible procedures for voters to verify their registration.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Independent National Electoral Commission"
-        }
-      ]
-    },
-    {
-      "title": "Customs rescues nine trafficked pangolins in Oyo State operations",
-      "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
       "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=1200",
-      "imageCaption": "Illustrative pangolin photograph; not the nine animals intercepted in Oyo State.",
-      "summary": "The Nigeria Customs Service says officers intercepted nine live pangolins in two operations in Oyo State and transferred the animals to a wildlife conservation organisation.",
-      "content": "Pangolins are protected wildlife threatened by illegal trafficking. Customs said the animals were rescued during enforcement operations. The investigation may establish who was involved and whether the seizures are connected to a wider trafficking network.",
-      "whyItMatters": "Wildlife trafficking threatens biodiversity and can undermine conservation efforts across West Africa.",
-      "whatHappensNext": "The animals are expected to receive care while authorities investigate the attempted trafficking.",
-      "radiantWavesView": "Rescue operations should be followed by prosecutions where evidence supports them and stronger protection for threatened wildlife.",
+      "imageCaption": "Illustrative pangolin photograph; not the animals intercepted in Oyo State.",
+      "summary": "The Nigeria Customs Service says officers intercepted nine live pangolins in two Oyo State operations and handed them to a wildlife conservation organisation.",
+      "content": "Pangolins are threatened by illegal wildlife trade. Customs says the animals were rescued; further investigation may establish who was involved and whether the cases are linked to wider trafficking networks.",
+      "whyItMatters": "Wildlife trafficking threatens biodiversity and conservation across West Africa.",
+      "whatHappensNext": "The animals require specialist care while investigators pursue evidence against suspected traffickers.",
+      "radiantWavesView": "The image is illustrative; it does not claim to show the nine rescued animals.",
       "sources": [
         {
           "name": "Nigeria Customs Service"
         },
         {
           "name": "Punch Newspapers"
-        },
-        {
-          "name": "Wildlife conservation partners"
         }
       ]
     },
     {
-      "title": "Police recover taser gun from Burna Boy after singer appears at Lagos command",
+      "title": "South Africa blood service warns reserves have fallen to three days",
+      "category": "Africa",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=1200",
+      "imageCaption": "Illustrative blood-donation photograph; not a photograph of a specific donor or clinic.",
+      "summary": "South Africa's National Blood Service is appealing for donors after reserves fell to about three days of supply, below its target.",
+      "content": "The service says hospitals use thousands of units daily and has urged eligible donors to give blood during the holiday period.",
+      "whyItMatters": "Low reserves can affect emergency treatment, surgery and maternity care.",
+      "whatHappensNext": "The service is seeking sustained voluntary donations and public support.",
+      "radiantWavesView": "Reliable blood supplies are essential to safe healthcare.",
+      "sources": [
+        {
+          "name": "South African National Blood Service"
+        },
+        {
+          "name": "SABC News"
+        },
+        {
+          "name": "Associated Press"
+        }
+      ]
+    },
+    {
+      "title": "Drone attack kills 13 in Sudan as conflict continues",
+      "category": "Africa",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "File photograph illustrating the wider African regional context; not a photograph of the reported drone attack.",
+      "summary": "A drone attack killed 13 people in Sudan, according to Associated Press reporting, amid continuing conflict and insecurity.",
+      "content": "The available report does not establish all details of the attack or independently identify responsibility. Sudan's conflict continues to disrupt civilian life and humanitarian access.",
+      "whyItMatters": "The attack highlights continuing danger to civilians and the difficulty of delivering aid in conflict-affected areas.",
+      "whatHappensNext": "Further information from local authorities, humanitarian organisations and independent reporting is needed.",
+      "radiantWavesView": "Responsibility and casualty claims remain attributed until independently corroborated.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Humanitarian reporting"
+        }
+      ]
+    }
+  ],
+  "nigeriaNews": [
+    {
+      "title": "FESTAC gas explosion: 42 cars destroyed as investigation continues",
       "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=1200",
-      "imageCaption": "Illustrative Lagos police-investigation image; not a photograph of Burna Boy or the police encounter.",
-      "summary": "Lagos police reportedly recovered a taser gun from singer Burna Boy after he appeared at the State Criminal Investigation Department in Panti over a viral altercation video.",
-      "content": "Punch reports that police are investigating the incident and searching for a man alleged to have attacked the singer. The recovery and investigation do not by themselves establish criminal liability by any person.",
-      "whyItMatters": "The case has attracted public attention because it involves a prominent entertainer and an ongoing police investigation.",
-      "whatHappensNext": "Police statements and any formal charges will clarify the facts and legal status of those involved.",
-      "radiantWavesView": "All parties are entitled to due process; viral footage and allegations should not be treated as court findings.",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/19131636/WhatsApp-Image-2026-12-19-at-12.16.54-PM_1797682596-1200x900.webp",
+      "imageCaption": "Actual aftermath at the NIPCO gas facility in Festac, Lagos. Photo credit: LASEMA, published by Punch.",
+      "summary": "LASEMA says a gas explosion and fire at a NIPCO station in FESTAC destroyed 42 cars and three tricycles; three firefighters were injured.",
+      "content": "Emergency agencies responded on Saturday. Authorities are investigating the cause and assessing damage. The latest Punch report attributes the damage and firefighter injuries to LASEMA.",
+      "whyItMatters": "The incident raises questions about LPG facility safety, emergency preparedness and protection of nearby communities.",
+      "whatHappensNext": "The investigation and any safety review or enforcement action are important next steps.",
+      "radiantWavesView": "Use the verified aftermath photograph, not a generic building or unrelated scene; keep injury figures attributed to LASEMA.",
+      "sources": [
+        {
+          "name": "LASEMA"
+        },
+        {
+          "name": "Lagos State Fire and Rescue Service"
+        },
+        {
+          "name": "Punch Newspapers"
+        }
+      ]
+    },
+    {
+      "title": "Measles report records 119 deaths and 8,000 infections in Nigeria",
+      "category": "Nigeria",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200",
+      "imageCaption": "Illustrative public-health image; not a photograph of the children or cases in the report.",
+      "summary": "A situation report cited by Punch says measles caused 119 deaths and about 8,000 suspected infections in Nigeria between January and October 2026.",
+      "content": "Borno recorded the highest number of suspected cases, according to the report. Measles is vaccine-preventable, but outbreaks can spread quickly where routine immunisation coverage is low or disrupted.",
+      "whyItMatters": "The figures highlight gaps in routine immunisation and the need for timely outbreak response.",
+      "whatHappensNext": "Health agencies need to sustain vaccination, surveillance and public information, especially in high-burden communities.",
+      "radiantWavesView": "The figures relate to January–October and should not be presented as a live December case count.",
       "sources": [
         {
           "name": "Punch Newspapers"
         },
         {
-          "name": "Lagos State Police Command"
+          "name": "Nigeria Centre for Disease Control and Prevention"
+        }
+      ]
+    },
+    {
+      "title": "INEC challenges NDC to substantiate voter-deletion allegations",
+      "category": "Nigeria",
+      "date": "Sunday, 20 December 2026",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
+      "imageCaption": "Illustrative election-administration image; not a photograph of INEC officials or a registration exercise.",
+      "summary": "INEC has challenged the National Democratic Congress to provide evidence for claims that voter-register clean-up disproportionately removed names in opposition strongholds.",
+      "content": "The dispute concerns the credibility of the register ahead of the 2027 general elections. INEC says specific cases and verifiable records are needed to investigate the allegations. The claim has not been independently established by the material cited.",
+      "whyItMatters": "Public confidence in the register is essential to electoral legitimacy.",
+      "whatHappensNext": "The commission's response and any documented complaints or corrections will be central to resolving the dispute.",
+      "radiantWavesView": "Election authorities should publish clear procedures for voters to verify their status and seek corrections.",
+      "sources": [
+        {
+          "name": "Independent National Electoral Commission"
+        },
+        {
+          "name": "Punch Newspapers"
+        }
+      ]
+    },
+    {
+      "title": "Tinubu reacts to emotional supporter after cancelled Kano visit",
+      "category": "Nigeria",
+      "date": "Sunday, 20 December 2026",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File photograph of President Bola Tinubu; not a photograph of the supporter or Kano event.",
+      "summary": "President Bola Tinubu has responded to a video showing an emotional supporter after his planned Kano visit was cancelled because of adverse weather.",
+      "content": "The planned trip was called off on safety grounds, with Vice-President Kashim Shettima representing him. Opposition figures criticised the cancellation, while the APC rejected claims that it reflected fear of a hostile reception. Those political interpretations are competing claims, not established explanations.",
+      "whyItMatters": "The episode has become part of the political debate ahead of the 2027 elections.",
+      "whatHappensNext": "The Presidency and political parties may continue to address the cancellation and planned Kano engagements.",
+      "radiantWavesView": "Distinguish the stated weather-related reason from partisan interpretations.",
+      "sources": [
+        {
+          "name": "The Presidency"
+        },
+        {
+          "name": "Punch Newspapers"
+        },
+        {
+          "name": "The Sun"
         }
       ]
     }
   ],
   "businessNews": [
     {
-      "title": "Food inflation remains above 20 per cent in 15 states and the FCT",
+      "title": "NNPC and regulator sign agreement to establish strategic fuel reserves",
       "category": "Business",
       "date": "Sunday, 20 December 2026",
-      "image": "assets/market.jpeg",
-      "imageCaption": "File photograph illustrating food-market activity; not a photograph of the specific price survey.",
-      "summary": "National Bureau of Statistics data cited by Punch show food inflation exceeded 20 per cent in 15 states and the Federal Capital Territory in November 2026, even as the national food-inflation rate eased to 17.94 per cent.",
-      "content": "The figures show that national averages can conceal substantial differences in the cost of food across states. Household purchasing power depends on local prices, transport costs, incomes and the availability of staple foods.",
-      "whyItMatters": "Food inflation directly affects household budgets, nutrition and the cost of living.",
-      "whatHappensNext": "The next inflation releases and market-price data will show whether easing at national level reaches more states.",
-      "radiantWavesView": "Policy responses should focus on food supply, transport, storage and household purchasing power, not only headline averages.",
+      "image": "assets/hormuz-oil-tanker.jpg",
+      "imageCaption": "File photograph of an oil tanker, illustrating petroleum supply security; not a photograph of the Nigerian reserve project.",
+      "summary": "NNPC Limited and NMDPRA have signed an agreement to operationalise Nigeria's National Strategic Stock, with Suleja selected as the pilot location.",
+      "content": "NMDPRA will administer the reserve while NNPC acts as supplier of last resort. NNPC says Enugu is expected to follow in 2027, with possible expansion across its pipeline and storage network from 2028. The framework is provided for under the Petroleum Industry Act 2021.",
+      "whyItMatters": "A functioning reserve could cushion supply disruptions, but its impact depends on storage capacity, funding, transparent procurement and delivery.",
+      "whatHappensNext": "The agencies must translate the memorandum into operational capacity, financing and public reporting.",
+      "radiantWavesView": "This is a policy step, not evidence that a national reserve is already fully stocked or operational.",
       "sources": [
         {
-          "name": "National Bureau of Statistics"
+          "name": "NNPC Limited"
+        },
+        {
+          "name": "NMDPRA"
         },
         {
           "name": "Punch Newspapers"
+        },
+        {
+          "name": "Premium Times"
         }
       ]
     }
@@ -704,84 +693,70 @@
   },
   "electionWatch": [
     {
-      "title": "INEC challenges NDC to provide evidence for voter-deletion allegations",
+      "title": "INEC challenges NDC to substantiate voter-deletion allegations",
       "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "imageCaption": "Illustrative election-administration image; not a photograph of INEC officials or a specific voter-registration exercise.",
-      "summary": "The Independent National Electoral Commission has challenged the National Democratic Congress to provide evidence for claims that voter-register clean-up disproportionately removed names in opposition strongholds.",
-      "content": "The dispute concerns the integrity of the register ahead of the 2027 elections. INEC says allegations should be supported with verifiable records so individual cases can be examined. The claims have not been established by the material cited in the report.",
-      "whyItMatters": "Confidence in the voter register is central to electoral credibility and public trust.",
-      "whatHappensNext": "INEC's response, published register data and any documented complaints will be important to resolving the dispute.",
-      "radiantWavesView": "Election authorities should make corrections transparent and provide accessible procedures for voters to verify their registration.",
+      "imageCaption": "Illustrative election-administration image; not a photograph of INEC officials or a registration exercise.",
+      "summary": "INEC has challenged the National Democratic Congress to provide evidence for claims that voter-register clean-up disproportionately removed names in opposition strongholds.",
+      "content": "The dispute concerns the credibility of the register ahead of the 2027 general elections. INEC says specific cases and verifiable records are needed to investigate the allegations. The claim has not been independently established by the material cited.",
+      "whyItMatters": "Public confidence in the register is essential to electoral legitimacy.",
+      "whatHappensNext": "The commission's response and any documented complaints or corrections will be central to resolving the dispute.",
+      "radiantWavesView": "Election authorities should publish clear procedures for voters to verify their status and seek corrections.",
       "sources": [
         {
-          "name": "Punch Newspapers"
+          "name": "Independent National Electoral Commission"
         },
         {
-          "name": "Independent National Electoral Commission"
+          "name": "Punch Newspapers"
         }
       ]
     },
     {
-      "title": "Kaduna governor seeks 80 per cent APC vote target ahead of 2027 election",
+      "title": "Tinubu reacts to emotional supporter after cancelled Kano visit",
       "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=1200",
-      "imageCaption": "Illustrative Nigerian election and voting image; not a photograph of Governor Uba Sani or the Kachia event.",
-      "summary": "Kaduna State Governor Uba Sani has urged residents of Kachia to give the APC at least 80 per cent of votes in the 2027 elections, citing government projects.",
-      "content": "The appeal is a political target rather than an election result or independent measure of public support. The governor cited programmes in education, health and agriculture. Voters' choices will ultimately be determined at the ballot box.",
-      "whyItMatters": "The statement signals early mobilisation as parties prepare for the 2027 general elections.",
-      "whatHappensNext": "Party campaigns, INEC preparations and scrutiny of government performance will shape the political environment.",
-      "radiantWavesView": "Political claims should be tested against verifiable policy delivery and the right of voters to make independent choices.",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File photograph of President Bola Tinubu; not a photograph of the supporter or Kano event.",
+      "summary": "President Bola Tinubu has responded to a video showing an emotional supporter after his planned Kano visit was cancelled because of adverse weather.",
+      "content": "The planned trip was called off on safety grounds, with Vice-President Kashim Shettima representing him. Opposition figures criticised the cancellation, while the APC rejected claims that it reflected fear of a hostile reception. Those political interpretations are competing claims, not established explanations.",
+      "whyItMatters": "The episode has become part of the political debate ahead of the 2027 elections.",
+      "whatHappensNext": "The Presidency and political parties may continue to address the cancellation and planned Kano engagements.",
+      "radiantWavesView": "Distinguish the stated weather-related reason from partisan interpretations.",
       "sources": [
+        {
+          "name": "The Presidency"
+        },
         {
           "name": "Punch Newspapers"
         },
         {
-          "name": "Kaduna State Government"
+          "name": "The Sun"
         }
       ]
     }
   ],
   "leadersWatch": [
     {
-      "title": "Kaduna governor seeks 80 per cent APC vote target ahead of 2027 election",
+      "title": "Tinubu reacts to emotional supporter after cancelled Kano visit",
       "category": "Nigeria",
       "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=1200",
-      "imageCaption": "Illustrative Nigerian election and voting image; not a photograph of Governor Uba Sani or the Kachia event.",
-      "summary": "Kaduna State Governor Uba Sani has urged residents of Kachia to give the APC at least 80 per cent of votes in the 2027 elections, citing government projects.",
-      "content": "The appeal is a political target rather than an election result or independent measure of public support. The governor cited programmes in education, health and agriculture. Voters' choices will ultimately be determined at the ballot box.",
-      "whyItMatters": "The statement signals early mobilisation as parties prepare for the 2027 general elections.",
-      "whatHappensNext": "Party campaigns, INEC preparations and scrutiny of government performance will shape the political environment.",
-      "radiantWavesView": "Political claims should be tested against verifiable policy delivery and the right of voters to make independent choices.",
+      "image": "assets/leaders/tinubu.jpg",
+      "imageCaption": "File photograph of President Bola Tinubu; not a photograph of the supporter or Kano event.",
+      "summary": "President Bola Tinubu has responded to a video showing an emotional supporter after his planned Kano visit was cancelled because of adverse weather.",
+      "content": "The planned trip was called off on safety grounds, with Vice-President Kashim Shettima representing him. Opposition figures criticised the cancellation, while the APC rejected claims that it reflected fear of a hostile reception. Those political interpretations are competing claims, not established explanations.",
+      "whyItMatters": "The episode has become part of the political debate ahead of the 2027 elections.",
+      "whatHappensNext": "The Presidency and political parties may continue to address the cancellation and planned Kano engagements.",
+      "radiantWavesView": "Distinguish the stated weather-related reason from partisan interpretations.",
       "sources": [
+        {
+          "name": "The Presidency"
+        },
         {
           "name": "Punch Newspapers"
         },
         {
-          "name": "Kaduna State Government"
-        }
-      ]
-    },
-    {
-      "title": "Bishop Kukah urges government to invest in children and address national grievances",
-      "category": "Nigeria",
-      "date": "Sunday, 20 December 2026",
-      "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1200",
-      "imageCaption": "Illustrative photograph of children in a learning environment; not a photograph of Bishop Kukah or a specific programme.",
-      "summary": "Catholic Bishop Matthew Hassan Kukah has urged the Federal Government to invest more in children, education and infrastructure and address grievances contributing to national division.",
-      "content": "Kukah said Nigeria's challenges are rooted in socioeconomic problems that require sustained investment and inclusive governance. His comments add to wider debate over national unity, inequality and the quality of public services.",
-      "whyItMatters": "Investment in children and essential services can influence long-term social stability, opportunity and economic productivity.",
-      "whatHappensNext": "The key test is whether government budgets and programmes translate into measurable improvements in education, health and living conditions.",
-      "radiantWavesView": "Calls for national unity must be matched by policies that address inequality and citizens' everyday concerns.",
-      "sources": [
-        {
-          "name": "Punch Newspapers"
-        },
-        {
-          "name": "Catholic Diocese of Sokoto"
+          "name": "The Sun"
         }
       ]
     }
@@ -1669,7 +1644,7 @@
   ],
   "technologyInnovation": [],
   "middaySummary": "Sunday's midday update brings fresh Nigerian developments: a report says measles killed 119 and infected about 8,000 people in ten months; INEC challenges voter-deletion allegations; Customs reports rescuing nine trafficked pangolins in Oyo; and political leaders make early 2027 election appeals. The FESTAC gas-plant investigation continues, with 42 cars reportedly damaged and preliminary injury figures differing. Internationally, the EU has agreed a €90 billion loan for Ukraine, while Ukrainian authorities report fresh Russian strikes and US lawmakers challenge proposed arms sales to Israel and the UAE.",
-  "eveningSummary": "A gas leak triggered a fire and intermittent explosions at a FESTAC gas facility, leaving three people with burn injuries. President Tinubu cancelled his Kano visit because of adverse weather, while Shettima represented him. Police report 218 arrests and five rescued kidnap victims in Katsina operations. Internationally, the Lampedusa migrant shipwreck toll has risen, Russia confirms a Christmas truce window with Ukraine, and violence continues in Gaza.",
+  "eveningSummary": "Nigeria's energy authorities have signed an agreement to establish strategic petroleum reserves, while the FESTAC gas explosion investigation continues and public-health concerns remain over measles. Internationally, Gaza faces a worsening winter emergency, Serbia seeks outside help investigating deadly factory explosions, and Romania accuses Russia over Black Sea vessel strikes.",
   "nightSummary": "Saturday's night bulletin leads with the FESTAC gas-plant fire, where preliminary casualty accounts differ, and President Tinubu's cancelled Kano visit. Troops report operations in Kaduna and Zamfara, while Katsina police publish November arrest and rescue figures. Across Africa, Ghana approves its 2027 spending plan, South Africa's blood reserves fall to three days, and WHO warns violence is obstructing the Ebola response in eastern DR Congo. France sees large cost-of-living protests; Gaza reports further deadly strikes; Russia confirms a Christmas truce window with Ukraine.",
   "middayHighlights": [
     "Measles killed 119 and infected about 8,000 Nigerians between January and October 2026, according to a situation report cited by Punch.",

@@ -1,77 +1,97 @@
 {
-  "edition": "Morning News Bulletin",
+  "edition": "Midday News Bulletin",
   "date": "Tuesday, 22 December 2026",
-  "editionTime": "07:00 WAT",
-  "hero": "MORNING NEWS: Sudan strikes raise civilian alarm; US tightens AI chip controls; Nigeria's election debate intensifies",
+  "editionTime": "12:00 WAT",
+  "hero": "MIDDAY NEWS: Nigeria tightens Niger border controls; election court cases mount; NATO reinforces Romania",
   "morningSummary": "Tuesday's briefing leads with renewed concern over civilian safety in Sudan, political and economic developments ahead of Nigeria's January election, and the US move to tighten controls on advanced AI chip exports. Across Africa, fighting in eastern DR Congo and famine warnings in South Sudan underline a worsening humanitarian picture. In Asia, WHO is monitoring three MERS cases in China while Malaysia faces fresh coalition uncertainty. In Europe and the Middle East, France is proposing a post-UNIFIL security role for Lebanon and Eurostar is investigating a customer-data incident.",
-  "editorialNote": "RadiantWaves Media separates confirmed facts from claims and allegations. Images are selected to match the subject; file and illustrative photographs are clearly captioned and are not presented as photographs of events they do not show.",
+  "editorialNote": "Midday News Bulletin — Tuesday, 22 December 2026, 12:00 WAT. Claims and allegations are attributed to their sources. File and illustrative images are captioned clearly; no generic shipping-container photographs are used.",
   "featured": [
     {
-      "title": "UN and MSF alarmed by deadly strikes on market and displacement area in Sudan",
+      "title": "Nigeria closes selected Niger border crossings after influx of expelled Mahamid Arabs",
+      "category": "Nigeria",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative photograph of an African border-region landscape; not a photograph of the affected Nigeria–Niger crossings.",
+      "summary": "Nigeria has closed selected crossings along its border with Niger after more than 20,000 members of the Mahamid Arab community were registered in Yobe and Borno following expulsions from Niger, according to the Nigerian government and Reuters.",
+      "content": "Interior Minister Olubunmi Tunji-Ojo said the decision followed security briefings received by President Bola Tinubu. The government has established an inter-agency task force led by the Nigeria Immigration Service and coordinated by the Office of the National Security Adviser. Reuters reports that Niger has accused the community of crimes including arms trafficking, while Human Rights Watch says the expulsions have involved denial of basic services and confiscation of identity documents. Nigeria says it is pursuing discussions with Niger, Chad, the UN and African Union. Security concerns do not remove the need to respect the rights and protection needs of people seeking safety.",
+      "whyItMatters": "The situation combines border security, regional diplomacy and a humanitarian protection issue, with risks of further displacement and tension in communities already affected by insecurity.",
+      "whatHappensNext": "The task force is expected to monitor arrivals while diplomatic discussions continue. Human rights groups are urging Niger to halt the expulsions and ensure access to basic services.",
+      "radiantWavesView": "RadiantWaves will distinguish government security claims from independently documented facts and keep the protection of displaced people central to coverage.",
+      "sources": [
+        {
+          "name": "Reuters"
+        },
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Human Rights Watch"
+        },
+        {
+          "name": "TheCable"
+        }
+      ]
+    },
+    {
+      "title": "Nearly 300 court cases add uncertainty to Nigeria's January election",
+      "category": "Nigeria Politics",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/nigeria-national-assembly.jpg",
+      "imageCaption": "File photograph of Nigeria's National Assembly; illustrative image for the election and legal process, not a photograph of court proceedings.",
+      "summary": "A wave of court cases challenging political parties and candidates is creating uncertainty ahead of Nigeria's January 16 presidential and National Assembly elections, according to the Financial Times.",
+      "content": "The Financial Times reports that nearly 300 cases are affecting the election landscape. Disputes include party leadership, candidate eligibility and nominations. Atiku Abubakar's ADC candidacy is among those facing legal uncertainty after a court ruling on the party's leadership structure; the party has appealed. The APC denies claims that litigation is being manipulated to weaken opponents. INEC faces pressure to complete ballot preparations while legal proceedings continue.",
+      "whyItMatters": "Late legal decisions could affect ballot design, campaign planning, public confidence and the ability of voters to know which candidates will contest.",
+      "whatHappensNext": "The courts will continue hearing outstanding disputes while INEC works within the election timetable. The status of appeals and any final orders will be important.",
+      "radiantWavesView": "A legal challenge is not proof of wrongdoing. The judiciary must resolve genuine disputes promptly and transparently without allowing litigation to become a substitute for voters' choices.",
+      "sources": [
+        {
+          "name": "Financial Times"
+        },
+        {
+          "name": "The Guardian"
+        },
+        {
+          "name": "Tribune Online"
+        }
+      ]
+    },
+    {
+      "title": "UN condemns deadly drone strikes reported around Nyala in Sudan",
       "category": "Africa",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://www.arabnews.com/sites/default/files/styles/n_670_395/public/2026/12/21/4662871-110730455.jpg?itok=QwYpQ6pD",
-      "imageCaption": "AFP file photograph of displaced Sudanese people in a camp; illustrative humanitarian context, not a photograph of the Nyala strikes.",
-      "summary": "The UN condemned reported drone strikes around Nyala in South Darfur, while Médecins Sans Frontières said attacks on a market and a football pitch killed at least 43 people and injured more than 150, citing hospital medical teams.",
-      "content": "The reported attacks occurred in and around areas used by displaced people near Nyala. MSF said its figures came from medical teams at Nyala Teaching Hospital. The UN separately said it was deeply alarmed by reports of dozens killed and hundreds injured. A rights group attributed a strike on a football pitch to the Sudanese army, but responsibility and casualty figures differ between accounts and require careful attribution. Nyala is controlled by the paramilitary Rapid Support Forces.",
-      "whyItMatters": "The attacks underline the extreme risks faced by civilians in areas where displaced families seek food, shelter and basic services.",
-      "whatHappensNext": "The UN is pressing parties to protect civilians and humanitarian infrastructure. Independent verification and accountability remain urgent.",
-      "radiantWavesView": "Casualty figures are attributed to the organisations reporting them; allegations about responsibility are not presented as independently established fact.",
+      "image": "https://www.unocha.org/sites/default/files/styles/hero_image/public/2026-12/Sudan-displacement.jpg",
+      "imageCaption": "Illustrative displacement image for Sudan's humanitarian crisis; not a photograph of the reported Nyala strikes.",
+      "summary": "The UN says it is deeply alarmed by reports of deadly drone strikes on a market and a displacement site in Nyala, South Darfur, with dozens reportedly killed and hundreds injured.",
+      "content": "The UN says one attack reportedly hit a market in Derig displacement camp, while another struck a football pitch. Médecins Sans Frontières has also reported a high number of casualties based on information from medical teams. The UN Security Council has discussed the risk that the conflict could spread regionally. Sudan's humanitarian crisis remains severe, with more than 19 million people estimated to be severely food insecure, according to the UN briefing.",
+      "whyItMatters": "Attacks affecting markets and displacement sites threaten civilians who have already been forced from their homes and worsen an acute hunger emergency.",
+      "whatHappensNext": "The UN is calling on all parties to protect civilians and humanitarian infrastructure. Humanitarian agencies say the 2026 response plan remains substantially underfunded.",
+      "radiantWavesView": "Casualty figures and attribution differ between reports; RadiantWaves will not present responsibility as settled without independent verification.",
       "sources": [
         {
           "name": "United Nations"
         },
         {
-          "name": "Reuters"
-        },
-        {
           "name": "Médecins Sans Frontières"
         },
         {
-          "name": "Agence France-Presse"
+          "name": "Associated Press"
         }
       ]
     },
     {
-      "title": "Obasanjo holds separate meetings with Obi, Duke and Kwankwaso",
-      "category": "Nigeria Politics",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/obi.jpg",
-      "imageCaption": "File photograph of Peter Obi, one of the visitors; it does not depict the private meetings.",
-      "summary": "Former President Olusegun Obasanjo received NDC presidential candidate Peter Obi, PRP candidate Donald Duke and NDC vice-presidential candidate Rabiu Musa Kwankwaso in separate meetings in Abeokuta. The discussions were not made public.",
-      "content": "Obasanjo's media aide Kehinde Akinyemi confirmed the visits to the former president's residence at the Olusegun Obasanjo Presidential Library. They took place amid political consultations ahead of the January 2027 presidential election. No official account of the discussions or agreements was released, so claims about endorsements or alliances remain unconfirmed.",
-      "whyItMatters": "The meetings add to political activity ahead of the January poll, but their practical significance remains unclear without an announced agenda.",
-      "whatHappensNext": "Watch for statements from the parties involved and whether the visits lead to formal campaign cooperation.",
-      "radiantWavesView": "RadiantWaves will distinguish confirmed meetings from speculation about political deals.",
-      "sources": [
-        {
-          "name": "TheCable"
-        },
-        {
-          "name": "Channels Television"
-        },
-        {
-          "name": "BusinessDay"
-        }
-      ]
-    },
-    {
-      "title": "US House passes tougher AI chip export controls; bill goes to Trump",
-      "category": "USA",
+      "title": "China warns of countermeasures over US advanced-chip export restrictions",
+      "category": "Asia / Technology",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Photograph of AI computing infrastructure; illustrative technology image, not a photograph of the congressional vote.",
-      "summary": "The US House unanimously approved legislation tightening safeguards and oversight on advanced chip exports, particularly where technology could be diverted to China. The measure now goes to President Donald Trump.",
-      "content": "The 98-page Export Controls Modernization Act passed the House 331-0 after Senate approval. It includes location-verification or other safeguards for exported chips, stronger penalties and closer coordination with allies on semiconductor equipment restrictions. It also provides for congressional notification of certain chip sales to China. The legislation follows scrutiny of alleged chip diversion and questions about enforcement of existing restrictions.",
-      "whyItMatters": "The measure could reshape semiconductor supply chains, technology competition and relations between Washington and Beijing.",
-      "whatHappensNext": "The next immediate step is President Trump's decision on whether to sign the bill. China has warned it will take measures to protect its interests.",
-      "radiantWavesView": "RadiantWaves will follow the legislative outcome and distinguish enacted requirements from proposals still awaiting implementation.",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of the diplomatic dispute or congressional vote.",
+      "summary": "China has warned it may take countermeasures if the United States proceeds with new restrictions on advanced AI chip exports approved by Congress.",
+      "content": "The legislation awaits President Donald Trump's signature. It could require geographic verification of exported advanced chips, increase penalties for violations and tighten restrictions on China's access to some chipmaking equipment. Beijing says the measures undermine technology cooperation and will protect its companies' interests. The dispute comes amid wider competition over computing power and artificial intelligence.",
+      "whyItMatters": "The restrictions could affect semiconductor supply chains, technology investment and relations between the world's two largest economies.",
+      "whatHappensNext": "The next step is the White House decision on the bill and any response from Beijing. Companies and allied governments will monitor how the rules are implemented.",
+      "radiantWavesView": "The effects will depend on the final law and enforcement; it is too early to assume immediate changes to all chip trade.",
       "sources": [
         {
           "name": "Associated Press"
-        },
-        {
-          "name": "The Washington Post"
         },
         {
           "name": "Reuters"
@@ -79,42 +99,19 @@
       ]
     },
     {
-      "title": "Rebel advance around Sange deepens concern over eastern DR Congo",
-      "category": "Africa",
+      "title": "Security Council recommends Catherine Pollard as caretaker UN chief",
+      "category": "World",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/africa.jpeg",
-      "imageCaption": "Illustrative regional photograph; not a photograph of Sange or the reported fighting.",
-      "summary": "Residents and a local official told the Associated Press that rebels linked to the Front for the Refoundation of the Nation took Sange in South Kivu, while a regional spokesman disputed that account.",
-      "content": "The reported advance is part of renewed fighting in eastern Democratic Republic of the Congo, where the coalition incorporating the AFC and M23 has pushed toward Uvira. Residents described civilians fleeing as government forces withdrew from the town, but a regional spokesman said the army and allied groups remained in control. The competing accounts have not been independently reconciled.",
-      "whyItMatters": "Further fighting could threaten civilians, disrupt cross-border movement and worsen an already severe humanitarian crisis.",
-      "whatHappensNext": "Developments around Uvira and Sange, the response of Congolese forces and regional diplomatic efforts will be closely watched.",
-      "radiantWavesView": "RadiantWaves will keep competing claims separate until independent reporting establishes who controls the town.",
+      "image": "assets/leaders/uk-government.jpg",
+      "imageCaption": "Illustrative diplomatic file image; not a photograph of Catherine Pollard or the Security Council vote.",
+      "summary": "The UN Security Council has unanimously recommended senior Guyanese official Catherine Pollard to serve as caretaker secretary-general from January 1 to February 28, 2027, while members continue seeking a permanent successor to António Guterres.",
+      "content": "The General Assembly is expected to approve the recommendation. Pollard would become the first woman to lead the UN, even temporarily. The Security Council has been unable to agree on a permanent successor after repeated rounds of voting, with veto powers held by its five permanent members. Her caretaker role is expected to focus on routine administration while the selection process continues.",
+      "whyItMatters": "The appointment comes as the UN faces major budget pressures and multiple international crises, making continuity of leadership important.",
+      "whatHappensNext": "The General Assembly's approval and the continuing search for a permanent secretary-general are the next steps.",
+      "radiantWavesView": "The caretaker appointment is temporary and should not be confused with selection as the next permanent secretary-general.",
       "sources": [
         {
           "name": "Associated Press"
-        },
-        {
-          "name": "Africa Center for Strategic Studies"
-        }
-      ]
-    },
-    {
-      "title": "Macron proposes new international mission to support Lebanon after UNIFIL exit",
-      "category": "Middle East",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/macron.jpg",
-      "imageCaption": "File photograph of French President Emmanuel Macron; not a photograph of the proposed mission or his visit to the UNIFIL base.",
-      "summary": "French President Emmanuel Macron has proposed a new multinational mission to support Lebanon's armed forces after the UNIFIL mandate ends on December 31, 2026.",
-      "content": "Macron discussed the proposal during a visit to French peacekeepers serving with UNIFIL in southern Lebanon. France is consulting Lebanese authorities and international partners about a possible framework. The proposal comes as tensions persist over Israeli military activity in southern Lebanon and Hezbollah's refusal to disarm under demands from Beirut.",
-      "whyItMatters": "The future security arrangement could affect stability in southern Lebanon and the wider region as the existing peacekeeping mission winds down.",
-      "whatHappensNext": "Negotiations with Lebanon and international partners, along with the Security Council process, will determine whether a successor arrangement is possible.",
-      "radiantWavesView": "The proposal should be assessed by its mandate, consent arrangements and ability to protect civilians, not merely by diplomatic announcements.",
-      "sources": [
-        {
-          "name": "Reuters"
-        },
-        {
-          "name": "Agence France-Presse"
         },
         {
           "name": "United Nations"
@@ -123,138 +120,190 @@
     }
   ],
   "breaking": [
-    "UN and MSF raise alarm over reported drone strikes on a market and displacement area in Nyala, Sudan.",
-    "US House unanimously approves legislation tightening safeguards on advanced chip exports; bill now goes to President Trump.",
-    "WHO says China has reported three confirmed MERS cases in Urumqi, including one death; no secondary cases identified so far.",
-    "UMNO reaffirms its withdrawal from Malaysia's unity government and rejects Anwar's Cabinet appointments."
+    "Nigeria closes selected crossings with Niger after influx of expelled Mahamid Arabs; government says more than 20,000 people have been registered in Yobe and Borno.",
+    "Nearly 300 court cases are reported to be affecting Nigeria's January 16 election landscape.",
+    "Coalition for Democracy postpones its Kano unity rally, citing security concerns.",
+    "NATO allies deploy anti-drone systems to Romania following attacks on merchant vessels in Black Sea waters."
   ],
   "topStories": [
     {
-      "title": "UN and MSF alarmed by deadly strikes on market and displacement area in Sudan",
+      "title": "Nigeria closes selected Niger border crossings after influx of expelled Mahamid Arabs",
+      "category": "Nigeria",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative photograph of an African border-region landscape; not a photograph of the affected Nigeria–Niger crossings.",
+      "summary": "Nigeria has closed selected crossings along its border with Niger after more than 20,000 members of the Mahamid Arab community were registered in Yobe and Borno following expulsions from Niger, according to the Nigerian government and Reuters.",
+      "content": "Interior Minister Olubunmi Tunji-Ojo said the decision followed security briefings received by President Bola Tinubu. The government has established an inter-agency task force led by the Nigeria Immigration Service and coordinated by the Office of the National Security Adviser. Reuters reports that Niger has accused the community of crimes including arms trafficking, while Human Rights Watch says the expulsions have involved denial of basic services and confiscation of identity documents. Nigeria says it is pursuing discussions with Niger, Chad, the UN and African Union. Security concerns do not remove the need to respect the rights and protection needs of people seeking safety.",
+      "whyItMatters": "The situation combines border security, regional diplomacy and a humanitarian protection issue, with risks of further displacement and tension in communities already affected by insecurity.",
+      "whatHappensNext": "The task force is expected to monitor arrivals while diplomatic discussions continue. Human rights groups are urging Niger to halt the expulsions and ensure access to basic services.",
+      "radiantWavesView": "RadiantWaves will distinguish government security claims from independently documented facts and keep the protection of displaced people central to coverage.",
+      "sources": [
+        {
+          "name": "Reuters"
+        },
+        {
+          "name": "Associated Press"
+        },
+        {
+          "name": "Human Rights Watch"
+        },
+        {
+          "name": "TheCable"
+        }
+      ]
+    },
+    {
+      "title": "Nearly 300 court cases add uncertainty to Nigeria's January election",
+      "category": "Nigeria Politics",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/nigeria-national-assembly.jpg",
+      "imageCaption": "File photograph of Nigeria's National Assembly; illustrative image for the election and legal process, not a photograph of court proceedings.",
+      "summary": "A wave of court cases challenging political parties and candidates is creating uncertainty ahead of Nigeria's January 16 presidential and National Assembly elections, according to the Financial Times.",
+      "content": "The Financial Times reports that nearly 300 cases are affecting the election landscape. Disputes include party leadership, candidate eligibility and nominations. Atiku Abubakar's ADC candidacy is among those facing legal uncertainty after a court ruling on the party's leadership structure; the party has appealed. The APC denies claims that litigation is being manipulated to weaken opponents. INEC faces pressure to complete ballot preparations while legal proceedings continue.",
+      "whyItMatters": "Late legal decisions could affect ballot design, campaign planning, public confidence and the ability of voters to know which candidates will contest.",
+      "whatHappensNext": "The courts will continue hearing outstanding disputes while INEC works within the election timetable. The status of appeals and any final orders will be important.",
+      "radiantWavesView": "A legal challenge is not proof of wrongdoing. The judiciary must resolve genuine disputes promptly and transparently without allowing litigation to become a substitute for voters' choices.",
+      "sources": [
+        {
+          "name": "Financial Times"
+        },
+        {
+          "name": "The Guardian"
+        },
+        {
+          "name": "Tribune Online"
+        }
+      ]
+    },
+    {
+      "title": "Opposition coalition postpones Kano unity rally over security concerns",
+      "category": "Nigeria Politics",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/nigeria-national-assembly.jpg",
+      "imageCaption": "File photograph of Nigeria's National Assembly; a contextual image for opposition political developments, not a photograph of the Kano rally.",
+      "summary": "The Coalition for Democracy has postponed its planned Kano unity rally scheduled for Tuesday, citing security concerns and the need for remedial measures to protect participants.",
+      "content": "The coalition, which brings together seven opposition parties and factions, said consultations were continuing among presidential candidates and party leaders. It did not disclose the specific security concerns or announce a replacement date. The gathering was intended to demonstrate cooperation among opposition groups ahead of the 2027 elections, although the parties have not agreed on a single presidential candidate.",
+      "whyItMatters": "The postponement highlights the security challenges facing political mobilisation and the difficulty of coordinating opposition activity during a tense election period.",
+      "whatHappensNext": "The coalition says it will announce further decisions after consultations. Supporters have been urged to remain peaceful and rely on official announcements.",
+      "radiantWavesView": "Political gatherings should be safe and peaceful. Authorities should clarify any credible threats while protecting the right to lawful political participation.",
+      "sources": [
+        {
+          "name": "Premium Times"
+        },
+        {
+          "name": "Daily Post Nigeria"
+        }
+      ]
+    },
+    {
+      "title": "Violence in eastern DR Congo threatens Ebola response and civilian safety",
       "category": "Africa",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://www.arabnews.com/sites/default/files/styles/n_670_395/public/2026/12/21/4662871-110730455.jpg?itok=QwYpQ6pD",
-      "imageCaption": "AFP file photograph of displaced Sudanese people in a camp; illustrative humanitarian context, not a photograph of the Nyala strikes.",
-      "summary": "The UN condemned reported drone strikes around Nyala in South Darfur, while Médecins Sans Frontières said attacks on a market and a football pitch killed at least 43 people and injured more than 150, citing hospital medical teams.",
-      "content": "The reported attacks occurred in and around areas used by displaced people near Nyala. MSF said its figures came from medical teams at Nyala Teaching Hospital. The UN separately said it was deeply alarmed by reports of dozens killed and hundreds injured. A rights group attributed a strike on a football pitch to the Sudanese army, but responsibility and casualty figures differ between accounts and require careful attribution. Nyala is controlled by the paramilitary Rapid Support Forces.",
-      "whyItMatters": "The attacks underline the extreme risks faced by civilians in areas where displaced families seek food, shelter and basic services.",
-      "whatHappensNext": "The UN is pressing parties to protect civilians and humanitarian infrastructure. Independent verification and accountability remain urgent.",
-      "radiantWavesView": "Casualty figures are attributed to the organisations reporting them; allegations about responsibility are not presented as independently established fact.",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative regional photograph; not a photograph of the latest attacks or Ebola response.",
+      "summary": "Renewed attacks on civilians in Ituri and insecurity in North Kivu are hampering efforts to contain the Ebola outbreak in eastern Democratic Republic of the Congo, the UN and WHO say.",
+      "content": "OCHA reports that at least 12 civilians were reportedly killed in attacks on several villages in Djugu Territory since December 18, according to local humanitarian partners. WHO Director-General Tedros Adhanom Ghebreyesus has warned that insecurity, attacks on health workers, displacement and mistrust could prolong the outbreak. WHO says 138 attacks on healthcare have been recorded since the outbreak began in May.",
+      "whyItMatters": "The overlap of armed violence and a major public-health emergency puts patients, health workers and surrounding communities at risk.",
+      "whatHappensNext": "Humanitarian agencies are calling for safe access, stronger community engagement and protection of health facilities and workers.",
+      "radiantWavesView": "The Ebola response cannot succeed without security, trust and access. Reported casualty figures and responsibility for individual attacks remain attributed to the sources reporting them.",
+      "sources": [
+        {
+          "name": "United Nations OCHA"
+        },
+        {
+          "name": "World Health Organization"
+        },
+        {
+          "name": "Associated Press"
+        }
+      ]
+    },
+    {
+      "title": "UN condemns deadly drone strikes reported around Nyala in Sudan",
+      "category": "Africa",
+      "date": "Tuesday, 22 December 2026",
+      "image": "https://www.unocha.org/sites/default/files/styles/hero_image/public/2026-12/Sudan-displacement.jpg",
+      "imageCaption": "Illustrative displacement image for Sudan's humanitarian crisis; not a photograph of the reported Nyala strikes.",
+      "summary": "The UN says it is deeply alarmed by reports of deadly drone strikes on a market and a displacement site in Nyala, South Darfur, with dozens reportedly killed and hundreds injured.",
+      "content": "The UN says one attack reportedly hit a market in Derig displacement camp, while another struck a football pitch. Médecins Sans Frontières has also reported a high number of casualties based on information from medical teams. The UN Security Council has discussed the risk that the conflict could spread regionally. Sudan's humanitarian crisis remains severe, with more than 19 million people estimated to be severely food insecure, according to the UN briefing.",
+      "whyItMatters": "Attacks affecting markets and displacement sites threaten civilians who have already been forced from their homes and worsen an acute hunger emergency.",
+      "whatHappensNext": "The UN is calling on all parties to protect civilians and humanitarian infrastructure. Humanitarian agencies say the 2026 response plan remains substantially underfunded.",
+      "radiantWavesView": "Casualty figures and attribution differ between reports; RadiantWaves will not present responsibility as settled without independent verification.",
       "sources": [
         {
           "name": "United Nations"
-        },
-        {
-          "name": "Reuters"
         },
         {
           "name": "Médecins Sans Frontières"
         },
         {
-          "name": "Agence France-Presse"
-        }
-      ]
-    },
-    {
-      "title": "Obasanjo holds separate meetings with Obi, Duke and Kwankwaso",
-      "category": "Nigeria Politics",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/obi.jpg",
-      "imageCaption": "File photograph of Peter Obi, one of the visitors; it does not depict the private meetings.",
-      "summary": "Former President Olusegun Obasanjo received NDC presidential candidate Peter Obi, PRP candidate Donald Duke and NDC vice-presidential candidate Rabiu Musa Kwankwaso in separate meetings in Abeokuta. The discussions were not made public.",
-      "content": "Obasanjo's media aide Kehinde Akinyemi confirmed the visits to the former president's residence at the Olusegun Obasanjo Presidential Library. They took place amid political consultations ahead of the January 2027 presidential election. No official account of the discussions or agreements was released, so claims about endorsements or alliances remain unconfirmed.",
-      "whyItMatters": "The meetings add to political activity ahead of the January poll, but their practical significance remains unclear without an announced agenda.",
-      "whatHappensNext": "Watch for statements from the parties involved and whether the visits lead to formal campaign cooperation.",
-      "radiantWavesView": "RadiantWaves will distinguish confirmed meetings from speculation about political deals.",
-      "sources": [
-        {
-          "name": "TheCable"
-        },
-        {
-          "name": "Channels Television"
-        },
-        {
-          "name": "BusinessDay"
-        }
-      ]
-    },
-    {
-      "title": "US House passes tougher AI chip export controls; bill goes to Trump",
-      "category": "USA",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Photograph of AI computing infrastructure; illustrative technology image, not a photograph of the congressional vote.",
-      "summary": "The US House unanimously approved legislation tightening safeguards and oversight on advanced chip exports, particularly where technology could be diverted to China. The measure now goes to President Donald Trump.",
-      "content": "The 98-page Export Controls Modernization Act passed the House 331-0 after Senate approval. It includes location-verification or other safeguards for exported chips, stronger penalties and closer coordination with allies on semiconductor equipment restrictions. It also provides for congressional notification of certain chip sales to China. The legislation follows scrutiny of alleged chip diversion and questions about enforcement of existing restrictions.",
-      "whyItMatters": "The measure could reshape semiconductor supply chains, technology competition and relations between Washington and Beijing.",
-      "whatHappensNext": "The next immediate step is President Trump's decision on whether to sign the bill. China has warned it will take measures to protect its interests.",
-      "radiantWavesView": "RadiantWaves will follow the legislative outcome and distinguish enacted requirements from proposals still awaiting implementation.",
-      "sources": [
-        {
           "name": "Associated Press"
-        },
-        {
-          "name": "The Washington Post"
-        },
-        {
-          "name": "Reuters"
         }
       ]
     },
     {
-      "title": "Reuters: Nigeria's reform gains face election-related investor uncertainty",
-      "category": "Business",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/NGX-TRADING-FLOOR-.jpg",
-      "imageCaption": "Photograph of the Nigerian Exchange trading floor in Lagos; a relevant file image, not a photograph of the specific Reuters report.",
-      "summary": "Foreign investor interest has returned to parts of Nigeria's financial markets, but inflation, capital outflows and uncertainty over policy continuity are testing confidence ahead of the January 16 presidential election.",
-      "content": "Reuters reports that reforms including fuel-subsidy removal and foreign-exchange unification helped improve some indicators and attract investors. However, inflation remained above 14% for much of 2026, debt servicing still consumes a large share of government revenue, and investors have recently reduced exposure to local debt. The election is raising questions about whether reforms will continue.",
-      "whyItMatters": "The outcome will influence currency stability, borrowing costs, public finances and investor confidence.",
-      "whatHappensNext": "Investors will monitor campaign economic plans, inflation data, capital flows and signals from the Central Bank and federal government.",
-      "radiantWavesView": "Improved market indicators do not automatically mean households are feeling relief. Affordability, jobs, food prices and purchasing power remain essential tests of reform.",
-      "sources": [
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Rebel advance around Sange deepens concern over eastern DR Congo",
+      "title": "South Sudan famine warning prompts urgent appeal for food and humanitarian access",
       "category": "Africa",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/africa.jpeg",
-      "imageCaption": "Illustrative regional photograph; not a photograph of Sange or the reported fighting.",
-      "summary": "Residents and a local official told the Associated Press that rebels linked to the Front for the Refoundation of the Nation took Sange in South Kivu, while a regional spokesman disputed that account.",
-      "content": "The reported advance is part of renewed fighting in eastern Democratic Republic of the Congo, where the coalition incorporating the AFC and M23 has pushed toward Uvira. Residents described civilians fleeing as government forces withdrew from the town, but a regional spokesman said the army and allied groups remained in control. The competing accounts have not been independently reconciled.",
-      "whyItMatters": "Further fighting could threaten civilians, disrupt cross-border movement and worsen an already severe humanitarian crisis.",
-      "whatHappensNext": "Developments around Uvira and Sange, the response of Congolese forces and regional diplomatic efforts will be closely watched.",
-      "radiantWavesView": "RadiantWaves will keep competing claims separate until independent reporting establishes who controls the town.",
+      "imageCaption": "Illustrative photograph representing the wider humanitarian situation in South Sudan; not a photograph of the named counties.",
+      "summary": "UN agencies warn that famine is projected in Nyirol, Uror and Akobo West in Jonglei State by the end of March 2027 unless urgent action is taken.",
+      "content": "The Famine Review Committee's latest findings project that around 283,000 people in the three counties could face emergency or catastrophic food insecurity between December and March. Conflict, displacement, restricted humanitarian access and funding cuts are worsening the situation. Two counties in Upper Nile State are also considered at risk later in 2027.",
+      "whyItMatters": "The warning points to a rapidly worsening food emergency affecting children, pregnant women and displaced families.",
+      "whatHappensNext": "FAO, UNICEF and WFP are calling for increased resources and safe, sustained access to affected communities.",
+      "radiantWavesView": "Preventing famine requires immediate funding and access, not simply emergency declarations after conditions deteriorate.",
+      "sources": [
+        {
+          "name": "United Nations"
+        },
+        {
+          "name": "FAO"
+        },
+        {
+          "name": "UNICEF"
+        },
+        {
+          "name": "World Food Programme"
+        },
+        {
+          "name": "Reuters"
+        }
+      ]
+    },
+    {
+      "title": "China warns of countermeasures over US advanced-chip export restrictions",
+      "category": "Asia / Technology",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of the diplomatic dispute or congressional vote.",
+      "summary": "China has warned it may take countermeasures if the United States proceeds with new restrictions on advanced AI chip exports approved by Congress.",
+      "content": "The legislation awaits President Donald Trump's signature. It could require geographic verification of exported advanced chips, increase penalties for violations and tighten restrictions on China's access to some chipmaking equipment. Beijing says the measures undermine technology cooperation and will protect its companies' interests. The dispute comes amid wider competition over computing power and artificial intelligence.",
+      "whyItMatters": "The restrictions could affect semiconductor supply chains, technology investment and relations between the world's two largest economies.",
+      "whatHappensNext": "The next step is the White House decision on the bill and any response from Beijing. Companies and allied governments will monitor how the rules are implemented.",
+      "radiantWavesView": "The effects will depend on the final law and enforcement; it is too early to assume immediate changes to all chip trade.",
       "sources": [
         {
           "name": "Associated Press"
         },
         {
-          "name": "Africa Center for Strategic Studies"
+          "name": "Reuters"
         }
       ]
     },
     {
-      "title": "Macron proposes new international mission to support Lebanon after UNIFIL exit",
-      "category": "Middle East",
+      "title": "Security Council recommends Catherine Pollard as caretaker UN chief",
+      "category": "World",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/macron.jpg",
-      "imageCaption": "File photograph of French President Emmanuel Macron; not a photograph of the proposed mission or his visit to the UNIFIL base.",
-      "summary": "French President Emmanuel Macron has proposed a new multinational mission to support Lebanon's armed forces after the UNIFIL mandate ends on December 31, 2026.",
-      "content": "Macron discussed the proposal during a visit to French peacekeepers serving with UNIFIL in southern Lebanon. France is consulting Lebanese authorities and international partners about a possible framework. The proposal comes as tensions persist over Israeli military activity in southern Lebanon and Hezbollah's refusal to disarm under demands from Beirut.",
-      "whyItMatters": "The future security arrangement could affect stability in southern Lebanon and the wider region as the existing peacekeeping mission winds down.",
-      "whatHappensNext": "Negotiations with Lebanon and international partners, along with the Security Council process, will determine whether a successor arrangement is possible.",
-      "radiantWavesView": "The proposal should be assessed by its mandate, consent arrangements and ability to protect civilians, not merely by diplomatic announcements.",
+      "image": "assets/leaders/uk-government.jpg",
+      "imageCaption": "Illustrative diplomatic file image; not a photograph of Catherine Pollard or the Security Council vote.",
+      "summary": "The UN Security Council has unanimously recommended senior Guyanese official Catherine Pollard to serve as caretaker secretary-general from January 1 to February 28, 2027, while members continue seeking a permanent successor to António Guterres.",
+      "content": "The General Assembly is expected to approve the recommendation. Pollard would become the first woman to lead the UN, even temporarily. The Security Council has been unable to agree on a permanent successor after repeated rounds of voting, with veto powers held by its five permanent members. Her caretaker role is expected to focus on routine administration while the selection process continues.",
+      "whyItMatters": "The appointment comes as the UN faces major budget pressures and multiple international crises, making continuity of leadership important.",
+      "whatHappensNext": "The General Assembly's approval and the continuing search for a permanent secretary-general are the next steps.",
+      "radiantWavesView": "The caretaker appointment is temporary and should not be confused with selection as the next permanent secretary-general.",
       "sources": [
         {
-          "name": "Reuters"
-        },
-        {
-          "name": "Agence France-Presse"
+          "name": "Associated Press"
         },
         {
           "name": "United Nations"
@@ -262,144 +311,78 @@
       ]
     },
     {
-      "title": "WHO monitors three confirmed MERS cases in China's Xinjiang region",
-      "category": "Asia",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200",
-      "imageCaption": "Illustrative clinical-care image; not a photograph of the MERS patients or the response in Urumqi.",
-      "summary": "China has notified WHO of three laboratory-confirmed MERS-CoV infections in Urumqi, including one death. WHO says no secondary cases had been identified as of its latest update.",
-      "content": "The cases were reported on December 18. All three people were over 50 and had underlying health conditions. Chinese authorities said the patients had no recent international travel and no identified contact with camels or known MERS cases. Investigations continue, and 367 contacts were identified. WHO says its global risk assessment remains moderate.",
-      "whyItMatters": "The development requires public-health monitoring, but current evidence does not indicate wider person-to-person spread from these cases.",
-      "whatHappensNext": "Chinese authorities are continuing investigations and follow-up of contacts. WHO says it will update its risk assessment as more evidence becomes available.",
-      "radiantWavesView": "Readers should rely on WHO updates and avoid speculation or alarm while investigations continue.",
-      "sources": [
-        {
-          "name": "World Health Organization"
-        }
-      ]
-    },
-    {
-      "title": "Malaysia's UMNO rejects Cabinet appointments and reaffirms exit from Anwar coalition",
-      "category": "Asia",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://dam.mediacorp.sg/image/upload/s--_lIYiPsI--/c_fill%2Cg_auto%2Ch_468%2Cw_830/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/05/17/dsc_6534_2.jpg?itok=KyWoowUM",
-      "imageCaption": "File photograph of Prime Minister Anwar Ibrahim at a political event; not an image of the latest party council meeting.",
-      "summary": "UMNO's supreme council rejected Prime Minister Anwar Ibrahim's Cabinet appointments and reaffirmed its decision to withdraw from Malaysia's unity government, adding pressure to the administration.",
-      "content": "The party's decision followed Anwar's announcement that Mohamed Khaled Nordin would replace Ahmad Zahid Hamidi as deputy prime minister. Barisan Nasional had already said its ministers and deputy ministers would resign. Anwar has maintained that his government retains a comfortable parliamentary majority, but analysts say support from lawmakers in Sabah and Sarawak will be important.",
-      "whyItMatters": "Political uncertainty could affect policy continuity, investor confidence and the balance of power in Southeast Asia.",
-      "whatHappensNext": "Attention turns to formal resignations, parliamentary arithmetic and whether Anwar can maintain sufficient support without Barisan Nasional.",
-      "radiantWavesView": "A coalition withdrawal does not automatically trigger an election; the parliamentary numbers and constitutional process matter.",
-      "sources": [
-        {
-          "name": "Channel NewsAsia"
-        },
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Eurostar investigates cyber incident involving customer travel information",
+      "title": "NATO allies deploy anti-drone systems to Romania amid Black Sea shipping attacks",
       "category": "Europe",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://connectingtravel.com/AfcTemp/api/image/15000-15999/15912/15912.jpg",
-      "imageCaption": "File photograph of a Eurostar high-speed train at a station; not a photograph of the cyber incident.",
-      "summary": "Eurostar has disclosed a cyber incident involving a third-party software provider, warning that some customer names, email addresses and journey details may have been exposed.",
-      "content": "The company said it detected unauthorised activity on December 17 involving an application used by operational teams. Potentially affected information included booked travel dates, routes, booking references and seat details. Eurostar said it contained the incident, began an investigation and notified affected customers. It said passwords and payment information were not compromised.",
-      "whyItMatters": "The incident highlights risks created when transport operators rely on external software providers to handle operational and passenger data.",
-      "whatHappensNext": "Passengers should follow direct notices from Eurostar and remain cautious about unexpected messages requesting payments, passwords or personal details.",
-      "radiantWavesView": "Travellers should verify any journey-related request through official Eurostar channels and not through links in unsolicited messages.",
+      "image": "assets/europe-energy.jpg",
+      "imageCaption": "Illustrative European security image; not a photograph of the equipment deployment in Romania.",
+      "summary": "NATO allies have sent drone-jamming and interception equipment to Romania after attacks on merchant vessels in or near Romanian and Bulgarian waters, Reuters reports.",
+      "content": "Romanian President Nicusor Dan said three ships were struck by drones launched from Crimea. Russia has not responded to the latest accusations and has repeatedly denied targeting Ukraine's neighbours. Romania has reported repeated drone incursions since Russia's 2022 invasion of Ukraine. The new equipment is expected to become operational by January.",
+      "whyItMatters": "The incidents raise concerns about maritime safety, regional security and the risk of spillover from the war in Ukraine into NATO territory.",
+      "whatHappensNext": "Romania and its allies will continue strengthening surveillance and defensive capabilities. Further investigations into the vessel attacks and drone incursions are expected.",
+      "radiantWavesView": "The deployment is described as defensive. Allegations about the origin of the attacks remain attributed to Romanian officials and Reuters reporting.",
       "sources": [
         {
-          "name": "The Record"
-        },
-        {
-          "name": "Eurostar"
+          "name": "Reuters"
         }
       ]
     },
     {
-      "title": "France presses for sustained humanitarian access to Gaza",
-      "category": "Middle East",
+      "title": "Asian shares mixed as investors weigh AI restrictions and economic outlook",
+      "category": "Business",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/middleeast.jpg",
-      "imageCaption": "File photograph representing the wider Gaza humanitarian crisis; not a photograph of the French minister's visit.",
-      "summary": "French Foreign Minister Jean-Noël Barrot has pressed for continued humanitarian access to Gaza during a visit to the Kerem Shalom crossing.",
-      "content": "Barrot called for the crossing to remain open to aid, journalists and diplomats. The visit comes amid continuing reports of strikes and severe winter conditions for displaced Palestinians. Humanitarian agencies warn that access restrictions and shortages are limiting assistance.",
-      "whyItMatters": "Sustained aid deliveries remain central to civilian protection and any longer-term diplomatic process.",
-      "whatHappensNext": "Attention remains on crossing operations, aid volumes, security arrangements and whether diplomatic pressure produces more reliable access.",
-      "radiantWavesView": "RadiantWaves will report on humanitarian access and civilian conditions alongside diplomatic statements.",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative global financial-market image; not a photograph of Tuesday's trading session.",
+      "summary": "Asian markets were mixed on Tuesday as investors assessed the impact of new US chip export restrictions and awaited key economic data.",
+      "content": "Reuters reported that Asian equities weakened in early trading after the US House passed tighter chip export controls. Later market reporting showed regional indices moving unevenly in thin holiday trading. Investors are also watching US inflation indicators and expectations for Federal Reserve policy in 2027. Market moves remain sensitive to technology-sector valuations and geopolitical risk.",
+      "whyItMatters": "The technology dispute is adding another source of uncertainty to global investment decisions as year-end trading volumes thin.",
+      "whatHappensNext": "Investors are watching US economic releases, the White House's decision on the chip legislation and any response from China.",
+      "radiantWavesView": "Short-term market movements should not be confused with a definitive forecast for the global economy.",
       "sources": [
         {
-          "name": "France 24"
+          "name": "Reuters"
         },
         {
-          "name": "Agence France-Presse"
-        },
-        {
-          "name": "United Nations"
+          "name": "Economic Times"
         }
       ]
     }
   ],
   "worldNews": [
     {
-      "title": "UN and MSF alarmed by deadly strikes on market and displacement area in Sudan",
+      "title": "UN condemns deadly drone strikes reported around Nyala in Sudan",
       "category": "Africa",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://www.arabnews.com/sites/default/files/styles/n_670_395/public/2026/12/21/4662871-110730455.jpg?itok=QwYpQ6pD",
-      "imageCaption": "AFP file photograph of displaced Sudanese people in a camp; illustrative humanitarian context, not a photograph of the Nyala strikes.",
-      "summary": "The UN condemned reported drone strikes around Nyala in South Darfur, while Médecins Sans Frontières said attacks on a market and a football pitch killed at least 43 people and injured more than 150, citing hospital medical teams.",
-      "content": "The reported attacks occurred in and around areas used by displaced people near Nyala. MSF said its figures came from medical teams at Nyala Teaching Hospital. The UN separately said it was deeply alarmed by reports of dozens killed and hundreds injured. A rights group attributed a strike on a football pitch to the Sudanese army, but responsibility and casualty figures differ between accounts and require careful attribution. Nyala is controlled by the paramilitary Rapid Support Forces.",
-      "whyItMatters": "The attacks underline the extreme risks faced by civilians in areas where displaced families seek food, shelter and basic services.",
-      "whatHappensNext": "The UN is pressing parties to protect civilians and humanitarian infrastructure. Independent verification and accountability remain urgent.",
-      "radiantWavesView": "Casualty figures are attributed to the organisations reporting them; allegations about responsibility are not presented as independently established fact.",
+      "image": "https://www.unocha.org/sites/default/files/styles/hero_image/public/2026-12/Sudan-displacement.jpg",
+      "imageCaption": "Illustrative displacement image for Sudan's humanitarian crisis; not a photograph of the reported Nyala strikes.",
+      "summary": "The UN says it is deeply alarmed by reports of deadly drone strikes on a market and a displacement site in Nyala, South Darfur, with dozens reportedly killed and hundreds injured.",
+      "content": "The UN says one attack reportedly hit a market in Derig displacement camp, while another struck a football pitch. Médecins Sans Frontières has also reported a high number of casualties based on information from medical teams. The UN Security Council has discussed the risk that the conflict could spread regionally. Sudan's humanitarian crisis remains severe, with more than 19 million people estimated to be severely food insecure, according to the UN briefing.",
+      "whyItMatters": "Attacks affecting markets and displacement sites threaten civilians who have already been forced from their homes and worsen an acute hunger emergency.",
+      "whatHappensNext": "The UN is calling on all parties to protect civilians and humanitarian infrastructure. Humanitarian agencies say the 2026 response plan remains substantially underfunded.",
+      "radiantWavesView": "Casualty figures and attribution differ between reports; RadiantWaves will not present responsibility as settled without independent verification.",
       "sources": [
         {
           "name": "United Nations"
         },
         {
-          "name": "Reuters"
-        },
-        {
           "name": "Médecins Sans Frontières"
         },
         {
-          "name": "Agence France-Presse"
+          "name": "Associated Press"
         }
       ]
     },
     {
-      "title": "Rebel advance around Sange deepens concern over eastern DR Congo",
+      "title": "South Sudan famine warning prompts urgent appeal for food and humanitarian access",
       "category": "Africa",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/africa.jpeg",
-      "imageCaption": "Illustrative regional photograph; not a photograph of Sange or the reported fighting.",
-      "summary": "Residents and a local official told the Associated Press that rebels linked to the Front for the Refoundation of the Nation took Sange in South Kivu, while a regional spokesman disputed that account.",
-      "content": "The reported advance is part of renewed fighting in eastern Democratic Republic of the Congo, where the coalition incorporating the AFC and M23 has pushed toward Uvira. Residents described civilians fleeing as government forces withdrew from the town, but a regional spokesman said the army and allied groups remained in control. The competing accounts have not been independently reconciled.",
-      "whyItMatters": "Further fighting could threaten civilians, disrupt cross-border movement and worsen an already severe humanitarian crisis.",
-      "whatHappensNext": "Developments around Uvira and Sange, the response of Congolese forces and regional diplomatic efforts will be closely watched.",
-      "radiantWavesView": "RadiantWaves will keep competing claims separate until independent reporting establishes who controls the town.",
-      "sources": [
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "Africa Center for Strategic Studies"
-        }
-      ]
-    },
-    {
-      "title": "UN agencies warn famine could emerge in three South Sudan counties by March",
-      "category": "Africa",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://www.ipsnews.net/Library/2026/05/Displaced-mothers_.jpg",
-      "imageCaption": "Photograph of displaced mothers and children at a malnutrition treatment centre in Jonglei State; an earlier humanitarian image illustrating the area's food and nutrition emergency.",
-      "summary": "UN agencies say famine is projected in Nyirol, Uror and Akobo West in Jonglei State by the end of March 2027 unless urgent action is taken.",
-      "content": "FAO, UNICEF and WFP cite findings from the Famine Review Committee. An estimated 283,000 people in the three counties could face emergency or catastrophic food insecurity between December and March. Two counties in Upper Nile State are also considered at risk later in 2027. Agencies say insecurity, funding gaps and access constraints are limiting the response.",
-      "whyItMatters": "The warning signals a serious risk to children, displaced households and communities already facing conflict and climate pressures.",
-      "whatHappensNext": "Humanitarian agencies are calling for increased funding and safe, sustained access so food, nutrition and livelihood assistance can reach affected communities.",
-      "radiantWavesView": "Early prevention and humanitarian access are critical; waiting for famine conditions to be formally declared would cost lives.",
+      "imageCaption": "Illustrative photograph representing the wider humanitarian situation in South Sudan; not a photograph of the named counties.",
+      "summary": "UN agencies warn that famine is projected in Nyirol, Uror and Akobo West in Jonglei State by the end of March 2027 unless urgent action is taken.",
+      "content": "The Famine Review Committee's latest findings project that around 283,000 people in the three counties could face emergency or catastrophic food insecurity between December and March. Conflict, displacement, restricted humanitarian access and funding cuts are worsening the situation. Two counties in Upper Nile State are also considered at risk later in 2027.",
+      "whyItMatters": "The warning points to a rapidly worsening food emergency affecting children, pregnant women and displaced families.",
+      "whatHappensNext": "FAO, UNICEF and WFP are calling for increased resources and safe, sustained access to affected communities.",
+      "radiantWavesView": "Preventing famine requires immediate funding and access, not simply emergency declarations after conditions deteriorate.",
       "sources": [
         {
           "name": "United Nations"
@@ -412,43 +395,63 @@
         },
         {
           "name": "World Food Programme"
+        },
+        {
+          "name": "Reuters"
         }
       ]
     },
     {
-      "title": "France presses for sustained humanitarian access to Gaza",
-      "category": "Middle East",
+      "title": "Violence in eastern DR Congo threatens Ebola response and civilian safety",
+      "category": "Africa",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/middleeast.jpg",
-      "imageCaption": "File photograph representing the wider Gaza humanitarian crisis; not a photograph of the French minister's visit.",
-      "summary": "French Foreign Minister Jean-Noël Barrot has pressed for continued humanitarian access to Gaza during a visit to the Kerem Shalom crossing.",
-      "content": "Barrot called for the crossing to remain open to aid, journalists and diplomats. The visit comes amid continuing reports of strikes and severe winter conditions for displaced Palestinians. Humanitarian agencies warn that access restrictions and shortages are limiting assistance.",
-      "whyItMatters": "Sustained aid deliveries remain central to civilian protection and any longer-term diplomatic process.",
-      "whatHappensNext": "Attention remains on crossing operations, aid volumes, security arrangements and whether diplomatic pressure produces more reliable access.",
-      "radiantWavesView": "RadiantWaves will report on humanitarian access and civilian conditions alongside diplomatic statements.",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative regional photograph; not a photograph of the latest attacks or Ebola response.",
+      "summary": "Renewed attacks on civilians in Ituri and insecurity in North Kivu are hampering efforts to contain the Ebola outbreak in eastern Democratic Republic of the Congo, the UN and WHO say.",
+      "content": "OCHA reports that at least 12 civilians were reportedly killed in attacks on several villages in Djugu Territory since December 18, according to local humanitarian partners. WHO Director-General Tedros Adhanom Ghebreyesus has warned that insecurity, attacks on health workers, displacement and mistrust could prolong the outbreak. WHO says 138 attacks on healthcare have been recorded since the outbreak began in May.",
+      "whyItMatters": "The overlap of armed violence and a major public-health emergency puts patients, health workers and surrounding communities at risk.",
+      "whatHappensNext": "Humanitarian agencies are calling for safe access, stronger community engagement and protection of health facilities and workers.",
+      "radiantWavesView": "The Ebola response cannot succeed without security, trust and access. Reported casualty figures and responsibility for individual attacks remain attributed to the sources reporting them.",
       "sources": [
         {
-          "name": "France 24"
+          "name": "United Nations OCHA"
         },
         {
-          "name": "Agence France-Presse"
+          "name": "World Health Organization"
         },
         {
-          "name": "United Nations"
+          "name": "Associated Press"
         }
       ]
     },
     {
-      "title": "Ukraine and Russia report continued attacks as Christmas ceasefire proposals face uncertainty",
+      "title": "Trump and Israel's new prime minister set talks on Iran, Gaza and regional security",
+      "category": "Middle East",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/leaders/trump.jpg",
+      "imageCaption": "File photograph of US President Donald Trump; not a photograph of the meeting.",
+      "summary": "US President Donald Trump is meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago for talks expected to cover Iran, Gaza, Syria and Lebanon.",
+      "content": "The Associated Press reports this is the leaders' first face-to-face meeting since Eisenkot took office on December 10. Discussions are expected to include Iran's nuclear programme, implementation of the US Gaza peace plan, postwar governance and regional security. Differences remain over military operations and the future security arrangements in Syria and Lebanon.",
+      "whyItMatters": "The meeting could influence US-Israel coordination and the prospects for diplomatic arrangements across several conflict zones.",
+      "whatHappensNext": "Statements after the meeting and any concrete commitments on Gaza, Iran or Syria will be important indicators.",
+      "radiantWavesView": "Diplomatic statements should be assessed against practical changes for civilians and the risk of renewed conflict.",
+      "sources": [
+        {
+          "name": "Associated Press"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine war continues to test European security as NATO reinforces Romania",
       "category": "Europe",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/leaders/zelensky.jpg",
-      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelenskyy; not a photograph of the reported attacks.",
-      "summary": "Ukraine and Russia continue to report attacks as diplomatic attention turns to proposals for a Christmas-period pause in fighting.",
-      "content": "Both sides have continued to issue statements about military activity, while the prospect of a temporary ceasefire remains uncertain. Independent confirmation of individual battlefield claims is difficult, and a proposal or public statement does not amount to an agreed ceasefire.",
-      "whyItMatters": "A temporary pause could reduce immediate civilian risk, but its credibility would depend on clear terms, monitoring and compliance.",
-      "whatHappensNext": "Watch for formal statements from Kyiv and Moscow, any agreed monitoring mechanism and reports from independent observers.",
-      "radiantWavesView": "RadiantWaves will distinguish verified developments from claims made by parties to the conflict.",
+      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelenskyy; not a photograph of the latest attacks or NATO deployment.",
+      "summary": "NATO's deployment of anti-drone systems to Romania highlights growing concern over the spillover risks of Russia's war against Ukraine, while fighting continues and ceasefire proposals remain uncertain.",
+      "content": "Romania has reported repeated drone incursions and attacks on commercial vessels in nearby waters. NATO says the new jamming and interception equipment is intended to strengthen defensive coverage. The wider war remains active, and claims by the parties about battlefield developments require independent verification.",
+      "whyItMatters": "The conflict's impact extends beyond Ukraine, affecting Black Sea shipping, regional security and European defence planning.",
+      "whatHappensNext": "NATO allies will monitor maritime incidents and airspace incursions while diplomatic efforts over a possible pause in fighting continue.",
+      "radiantWavesView": "A defensive deployment is not evidence that NATO intends to enter the war; the focus remains on protecting allied territory and infrastructure.",
       "sources": [
         {
           "name": "Reuters"
@@ -459,22 +462,36 @@
       ]
     },
     {
-      "title": "Macron proposes new international mission to support Lebanon after UNIFIL exit",
-      "category": "Middle East",
+      "title": "NATO allies deploy anti-drone systems to Romania amid Black Sea shipping attacks",
+      "category": "Europe",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/macron.jpg",
-      "imageCaption": "File photograph of French President Emmanuel Macron; not a photograph of the proposed mission or his visit to the UNIFIL base.",
-      "summary": "French President Emmanuel Macron has proposed a new multinational mission to support Lebanon's armed forces after the UNIFIL mandate ends on December 31, 2026.",
-      "content": "Macron discussed the proposal during a visit to French peacekeepers serving with UNIFIL in southern Lebanon. France is consulting Lebanese authorities and international partners about a possible framework. The proposal comes as tensions persist over Israeli military activity in southern Lebanon and Hezbollah's refusal to disarm under demands from Beirut.",
-      "whyItMatters": "The future security arrangement could affect stability in southern Lebanon and the wider region as the existing peacekeeping mission winds down.",
-      "whatHappensNext": "Negotiations with Lebanon and international partners, along with the Security Council process, will determine whether a successor arrangement is possible.",
-      "radiantWavesView": "The proposal should be assessed by its mandate, consent arrangements and ability to protect civilians, not merely by diplomatic announcements.",
+      "image": "assets/europe-energy.jpg",
+      "imageCaption": "Illustrative European security image; not a photograph of the equipment deployment in Romania.",
+      "summary": "NATO allies have sent drone-jamming and interception equipment to Romania after attacks on merchant vessels in or near Romanian and Bulgarian waters, Reuters reports.",
+      "content": "Romanian President Nicusor Dan said three ships were struck by drones launched from Crimea. Russia has not responded to the latest accusations and has repeatedly denied targeting Ukraine's neighbours. Romania has reported repeated drone incursions since Russia's 2022 invasion of Ukraine. The new equipment is expected to become operational by January.",
+      "whyItMatters": "The incidents raise concerns about maritime safety, regional security and the risk of spillover from the war in Ukraine into NATO territory.",
+      "whatHappensNext": "Romania and its allies will continue strengthening surveillance and defensive capabilities. Further investigations into the vessel attacks and drone incursions are expected.",
+      "radiantWavesView": "The deployment is described as defensive. Allegations about the origin of the attacks remain attributed to Romanian officials and Reuters reporting.",
       "sources": [
         {
           "name": "Reuters"
-        },
+        }
+      ]
+    },
+    {
+      "title": "Security Council recommends Catherine Pollard as caretaker UN chief",
+      "category": "World",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/leaders/uk-government.jpg",
+      "imageCaption": "Illustrative diplomatic file image; not a photograph of Catherine Pollard or the Security Council vote.",
+      "summary": "The UN Security Council has unanimously recommended senior Guyanese official Catherine Pollard to serve as caretaker secretary-general from January 1 to February 28, 2027, while members continue seeking a permanent successor to António Guterres.",
+      "content": "The General Assembly is expected to approve the recommendation. Pollard would become the first woman to lead the UN, even temporarily. The Security Council has been unable to agree on a permanent successor after repeated rounds of voting, with veto powers held by its five permanent members. Her caretaker role is expected to focus on routine administration while the selection process continues.",
+      "whyItMatters": "The appointment comes as the UN faces major budget pressures and multiple international crises, making continuity of leadership important.",
+      "whatHappensNext": "The General Assembly's approval and the continuing search for a permanent secretary-general are the next steps.",
+      "radiantWavesView": "The caretaker appointment is temporary and should not be confused with selection as the next permanent secretary-general.",
+      "sources": [
         {
-          "name": "Agence France-Presse"
+          "name": "Associated Press"
         },
         {
           "name": "United Nations"
@@ -482,161 +499,44 @@
       ]
     },
     {
-      "title": "Strait of Hormuz shipping tensions keep energy markets on alert",
-      "category": "World",
+      "title": "Nigeria closes selected Niger border crossings after influx of expelled Mahamid Arabs",
+      "category": "Nigeria",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/hormuz-oil-tanker.jpg",
-      "imageCaption": "File photograph of an oil tanker in the Strait of Hormuz region; not a photograph of a newly reported incident.",
-      "summary": "Reports of shipping incidents and heightened rhetoric around the Strait of Hormuz continue to keep traders alert to risks for oil and other energy flows.",
-      "content": "The waterway is a key route for global energy shipments. Any sustained disruption could affect shipping costs, insurance premiums and oil prices, although market movements also depend on supply expectations and wider economic conditions. Claims about individual incidents require independent verification.",
-      "whyItMatters": "Prolonged disruption could raise transport and production costs for energy-importing economies.",
-      "whatHappensNext": "Markets will monitor shipping advisories, official statements and whether commercial traffic continues normally.",
-      "radiantWavesView": "RadiantWaves will avoid treating unverified incident reports as confirmed blockades or supply interruptions.",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative photograph of an African border-region landscape; not a photograph of the affected Nigeria–Niger crossings.",
+      "summary": "Nigeria has closed selected crossings along its border with Niger after more than 20,000 members of the Mahamid Arab community were registered in Yobe and Borno following expulsions from Niger, according to the Nigerian government and Reuters.",
+      "content": "Interior Minister Olubunmi Tunji-Ojo said the decision followed security briefings received by President Bola Tinubu. The government has established an inter-agency task force led by the Nigeria Immigration Service and coordinated by the Office of the National Security Adviser. Reuters reports that Niger has accused the community of crimes including arms trafficking, while Human Rights Watch says the expulsions have involved denial of basic services and confiscation of identity documents. Nigeria says it is pursuing discussions with Niger, Chad, the UN and African Union. Security concerns do not remove the need to respect the rights and protection needs of people seeking safety.",
+      "whyItMatters": "The situation combines border security, regional diplomacy and a humanitarian protection issue, with risks of further displacement and tension in communities already affected by insecurity.",
+      "whatHappensNext": "The task force is expected to monitor arrivals while diplomatic discussions continue. Human rights groups are urging Niger to halt the expulsions and ensure access to basic services.",
+      "radiantWavesView": "RadiantWaves will distinguish government security claims from independently documented facts and keep the protection of displaced people central to coverage.",
       "sources": [
         {
           "name": "Reuters"
         },
         {
           "name": "Associated Press"
-        }
-      ]
-    },
-    {
-      "title": "WHO monitors three confirmed MERS cases in China's Xinjiang region",
-      "category": "Asia",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200",
-      "imageCaption": "Illustrative clinical-care image; not a photograph of the MERS patients or the response in Urumqi.",
-      "summary": "China has notified WHO of three laboratory-confirmed MERS-CoV infections in Urumqi, including one death. WHO says no secondary cases had been identified as of its latest update.",
-      "content": "The cases were reported on December 18. All three people were over 50 and had underlying health conditions. Chinese authorities said the patients had no recent international travel and no identified contact with camels or known MERS cases. Investigations continue, and 367 contacts were identified. WHO says its global risk assessment remains moderate.",
-      "whyItMatters": "The development requires public-health monitoring, but current evidence does not indicate wider person-to-person spread from these cases.",
-      "whatHappensNext": "Chinese authorities are continuing investigations and follow-up of contacts. WHO says it will update its risk assessment as more evidence becomes available.",
-      "radiantWavesView": "Readers should rely on WHO updates and avoid speculation or alarm while investigations continue.",
-      "sources": [
-        {
-          "name": "World Health Organization"
-        }
-      ]
-    },
-    {
-      "title": "Malaysia's UMNO rejects Cabinet appointments and reaffirms exit from Anwar coalition",
-      "category": "Asia",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://dam.mediacorp.sg/image/upload/s--_lIYiPsI--/c_fill%2Cg_auto%2Ch_468%2Cw_830/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/05/17/dsc_6534_2.jpg?itok=KyWoowUM",
-      "imageCaption": "File photograph of Prime Minister Anwar Ibrahim at a political event; not an image of the latest party council meeting.",
-      "summary": "UMNO's supreme council rejected Prime Minister Anwar Ibrahim's Cabinet appointments and reaffirmed its decision to withdraw from Malaysia's unity government, adding pressure to the administration.",
-      "content": "The party's decision followed Anwar's announcement that Mohamed Khaled Nordin would replace Ahmad Zahid Hamidi as deputy prime minister. Barisan Nasional had already said its ministers and deputy ministers would resign. Anwar has maintained that his government retains a comfortable parliamentary majority, but analysts say support from lawmakers in Sabah and Sarawak will be important.",
-      "whyItMatters": "Political uncertainty could affect policy continuity, investor confidence and the balance of power in Southeast Asia.",
-      "whatHappensNext": "Attention turns to formal resignations, parliamentary arithmetic and whether Anwar can maintain sufficient support without Barisan Nasional.",
-      "radiantWavesView": "A coalition withdrawal does not automatically trigger an election; the parliamentary numbers and constitutional process matter.",
-      "sources": [
-        {
-          "name": "Channel NewsAsia"
         },
         {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Eurostar investigates cyber incident involving customer travel information",
-      "category": "Europe",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://connectingtravel.com/AfcTemp/api/image/15000-15999/15912/15912.jpg",
-      "imageCaption": "File photograph of a Eurostar high-speed train at a station; not a photograph of the cyber incident.",
-      "summary": "Eurostar has disclosed a cyber incident involving a third-party software provider, warning that some customer names, email addresses and journey details may have been exposed.",
-      "content": "The company said it detected unauthorised activity on December 17 involving an application used by operational teams. Potentially affected information included booked travel dates, routes, booking references and seat details. Eurostar said it contained the incident, began an investigation and notified affected customers. It said passwords and payment information were not compromised.",
-      "whyItMatters": "The incident highlights risks created when transport operators rely on external software providers to handle operational and passenger data.",
-      "whatHappensNext": "Passengers should follow direct notices from Eurostar and remain cautious about unexpected messages requesting payments, passwords or personal details.",
-      "radiantWavesView": "Travellers should verify any journey-related request through official Eurostar channels and not through links in unsolicited messages.",
-      "sources": [
-        {
-          "name": "The Record"
+          "name": "Human Rights Watch"
         },
         {
-          "name": "Eurostar"
-        }
-      ]
-    },
-    {
-      "title": "US House passes tougher AI chip export controls; bill goes to Trump",
-      "category": "USA",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Photograph of AI computing infrastructure; illustrative technology image, not a photograph of the congressional vote.",
-      "summary": "The US House unanimously approved legislation tightening safeguards and oversight on advanced chip exports, particularly where technology could be diverted to China. The measure now goes to President Donald Trump.",
-      "content": "The 98-page Export Controls Modernization Act passed the House 331-0 after Senate approval. It includes location-verification or other safeguards for exported chips, stronger penalties and closer coordination with allies on semiconductor equipment restrictions. It also provides for congressional notification of certain chip sales to China. The legislation follows scrutiny of alleged chip diversion and questions about enforcement of existing restrictions.",
-      "whyItMatters": "The measure could reshape semiconductor supply chains, technology competition and relations between Washington and Beijing.",
-      "whatHappensNext": "The next immediate step is President Trump's decision on whether to sign the bill. China has warned it will take measures to protect its interests.",
-      "radiantWavesView": "RadiantWaves will follow the legislative outcome and distinguish enacted requirements from proposals still awaiting implementation.",
-      "sources": [
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "The Washington Post"
-        },
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "France reopens consulate in Benghazi after four decades",
-      "category": "Africa",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/macron.jpg",
-      "imageCaption": "File photograph of French President Emmanuel Macron; the image is contextual and does not depict the consulate reopening.",
-      "summary": "France has reopened its consulate general in Benghazi, restoring a diplomatic presence in eastern Libya after the office was closed in 1984.",
-      "content": "French officials say the consulate is intended to facilitate exchanges with eastern Libya while maintaining France's diplomatic relationship with the UN-recognised authorities in Tripoli. Libya remains divided between rival administrations and armed power centres following the 2011 overthrow of Muammar Gaddafi.",
-      "whyItMatters": "The move signals renewed European diplomatic engagement with eastern Libya, while raising questions about how foreign governments balance relations with competing authorities.",
-      "whatHappensNext": "France says the reopening is not recognition of a separate Libyan capital. Its engagement with both east and west will be watched.",
-      "radiantWavesView": "RadiantWaves will assess the development in the context of Libya's political division and the need for a negotiated national settlement.",
-      "sources": [
-        {
-          "name": "Agence France-Presse"
-        },
-        {
-          "name": "Le Monde"
+          "name": "TheCable"
         }
       ]
     }
   ],
   "usaNews": [
     {
-      "title": "US House passes tougher AI chip export controls; bill goes to Trump",
-      "category": "USA",
+      "title": "China warns of countermeasures over US advanced-chip export restrictions",
+      "category": "Asia / Technology",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Photograph of AI computing infrastructure; illustrative technology image, not a photograph of the congressional vote.",
-      "summary": "The US House unanimously approved legislation tightening safeguards and oversight on advanced chip exports, particularly where technology could be diverted to China. The measure now goes to President Donald Trump.",
-      "content": "The 98-page Export Controls Modernization Act passed the House 331-0 after Senate approval. It includes location-verification or other safeguards for exported chips, stronger penalties and closer coordination with allies on semiconductor equipment restrictions. It also provides for congressional notification of certain chip sales to China. The legislation follows scrutiny of alleged chip diversion and questions about enforcement of existing restrictions.",
-      "whyItMatters": "The measure could reshape semiconductor supply chains, technology competition and relations between Washington and Beijing.",
-      "whatHappensNext": "The next immediate step is President Trump's decision on whether to sign the bill. China has warned it will take measures to protect its interests.",
-      "radiantWavesView": "RadiantWaves will follow the legislative outcome and distinguish enacted requirements from proposals still awaiting implementation.",
-      "sources": [
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "The Washington Post"
-        },
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Asian markets retreat as US chip controls unsettle technology shares",
-      "category": "Business",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/market.jpeg",
-      "imageCaption": "Illustrative financial-market image; not a photograph of Tuesday's Asian trading session.",
-      "summary": "Asian shares mostly declined on Tuesday after US lawmakers approved tighter controls on advanced chip exports, adding uncertainty for semiconductor companies and the regional AI trade.",
-      "content": "Associated Press reported declines in South Korea's Kospi, Taiwan's Taiex and Japan's Nikkei, with chipmakers among the pressured stocks. The move followed a fourth consecutive gain on Wall Street on Monday. Investors are also watching US inflation data, bond yields and currency movements as holiday-thinned trading continues.",
-      "whyItMatters": "Technology supply chains and investor expectations for AI-related growth are increasingly exposed to geopolitical decisions.",
-      "whatHappensNext": "Markets will watch President Trump's response to the legislation, China's next steps and forthcoming US inflation data.",
-      "radiantWavesView": "Market reactions reflect expectations and risk assessments, not proof that the legislation will immediately change trade flows.",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of the diplomatic dispute or congressional vote.",
+      "summary": "China has warned it may take countermeasures if the United States proceeds with new restrictions on advanced AI chip exports approved by Congress.",
+      "content": "The legislation awaits President Donald Trump's signature. It could require geographic verification of exported advanced chips, increase penalties for violations and tighten restrictions on China's access to some chipmaking equipment. Beijing says the measures undermine technology cooperation and will protect its companies' interests. The dispute comes amid wider competition over computing power and artificial intelligence.",
+      "whyItMatters": "The restrictions could affect semiconductor supply chains, technology investment and relations between the world's two largest economies.",
+      "whatHappensNext": "The next step is the White House decision on the bill and any response from Beijing. Companies and allied governments will monitor how the rules are implemented.",
+      "radiantWavesView": "The effects will depend on the final law and enforcement; it is too early to assume immediate changes to all chip trade.",
       "sources": [
         {
           "name": "Associated Press"
@@ -647,202 +547,139 @@
       ]
     },
     {
-      "title": "AI-enabled cyber risks put pressure on insurers and business security planning",
-      "category": "Technology",
+      "title": "Trump and Israel's new prime minister set talks on Iran, Gaza and regional security",
+      "category": "Middle East",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of a specific cyberattack.",
-      "summary": "Recent reporting highlights concerns that artificial intelligence could make cyberattacks faster and harder to predict, increasing pressure on businesses and insurers to improve defences.",
-      "content": "Insurers and technology companies are assessing how automated tools could shorten the time between identifying a vulnerability and exploiting it. The risks include faster phishing, vulnerability discovery and automated intrusion attempts. The precise scale of future losses remains uncertain.",
-      "whyItMatters": "The issue affects insurance costs, critical-service resilience and the security of customer information.",
-      "whatHappensNext": "Businesses and regulators are likely to focus on incident reporting, secure system design, staff training and clearer accountability for AI-assisted tools.",
-      "radiantWavesView": "Practical cyber resilience and transparent disclosure are more useful than exaggerated claims that AI makes attacks inevitable.",
+      "image": "assets/leaders/trump.jpg",
+      "imageCaption": "File photograph of US President Donald Trump; not a photograph of the meeting.",
+      "summary": "US President Donald Trump is meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago for talks expected to cover Iran, Gaza, Syria and Lebanon.",
+      "content": "The Associated Press reports this is the leaders' first face-to-face meeting since Eisenkot took office on December 10. Discussions are expected to include Iran's nuclear programme, implementation of the US Gaza peace plan, postwar governance and regional security. Differences remain over military operations and the future security arrangements in Syria and Lebanon.",
+      "whyItMatters": "The meeting could influence US-Israel coordination and the prospects for diplomatic arrangements across several conflict zones.",
+      "whatHappensNext": "Statements after the meeting and any concrete commitments on Gaza, Iran or Syria will be important indicators.",
+      "radiantWavesView": "Diplomatic statements should be assessed against practical changes for civilians and the risk of renewed conflict.",
       "sources": [
         {
-          "name": "Reuters"
+          "name": "Associated Press"
         }
       ]
     }
   ],
   "asiaNews": [
     {
-      "title": "WHO monitors three confirmed MERS cases in China's Xinjiang region",
-      "category": "Asia",
+      "title": "China warns of countermeasures over US advanced-chip export restrictions",
+      "category": "Asia / Technology",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200",
-      "imageCaption": "Illustrative clinical-care image; not a photograph of the MERS patients or the response in Urumqi.",
-      "summary": "China has notified WHO of three laboratory-confirmed MERS-CoV infections in Urumqi, including one death. WHO says no secondary cases had been identified as of its latest update.",
-      "content": "The cases were reported on December 18. All three people were over 50 and had underlying health conditions. Chinese authorities said the patients had no recent international travel and no identified contact with camels or known MERS cases. Investigations continue, and 367 contacts were identified. WHO says its global risk assessment remains moderate.",
-      "whyItMatters": "The development requires public-health monitoring, but current evidence does not indicate wider person-to-person spread from these cases.",
-      "whatHappensNext": "Chinese authorities are continuing investigations and follow-up of contacts. WHO says it will update its risk assessment as more evidence becomes available.",
-      "radiantWavesView": "Readers should rely on WHO updates and avoid speculation or alarm while investigations continue.",
+      "image": "assets/ai-data-centre.jpg",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of the diplomatic dispute or congressional vote.",
+      "summary": "China has warned it may take countermeasures if the United States proceeds with new restrictions on advanced AI chip exports approved by Congress.",
+      "content": "The legislation awaits President Donald Trump's signature. It could require geographic verification of exported advanced chips, increase penalties for violations and tighten restrictions on China's access to some chipmaking equipment. Beijing says the measures undermine technology cooperation and will protect its companies' interests. The dispute comes amid wider competition over computing power and artificial intelligence.",
+      "whyItMatters": "The restrictions could affect semiconductor supply chains, technology investment and relations between the world's two largest economies.",
+      "whatHappensNext": "The next step is the White House decision on the bill and any response from Beijing. Companies and allied governments will monitor how the rules are implemented.",
+      "radiantWavesView": "The effects will depend on the final law and enforcement; it is too early to assume immediate changes to all chip trade.",
       "sources": [
-        {
-          "name": "World Health Organization"
-        }
-      ]
-    },
-    {
-      "title": "Malaysia's UMNO rejects Cabinet appointments and reaffirms exit from Anwar coalition",
-      "category": "Asia",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://dam.mediacorp.sg/image/upload/s--_lIYiPsI--/c_fill%2Cg_auto%2Ch_468%2Cw_830/f_auto%2Cq_auto/v1/mediacorp/cna/image/2026/05/17/dsc_6534_2.jpg?itok=KyWoowUM",
-      "imageCaption": "File photograph of Prime Minister Anwar Ibrahim at a political event; not an image of the latest party council meeting.",
-      "summary": "UMNO's supreme council rejected Prime Minister Anwar Ibrahim's Cabinet appointments and reaffirmed its decision to withdraw from Malaysia's unity government, adding pressure to the administration.",
-      "content": "The party's decision followed Anwar's announcement that Mohamed Khaled Nordin would replace Ahmad Zahid Hamidi as deputy prime minister. Barisan Nasional had already said its ministers and deputy ministers would resign. Anwar has maintained that his government retains a comfortable parliamentary majority, but analysts say support from lawmakers in Sabah and Sarawak will be important.",
-      "whyItMatters": "Political uncertainty could affect policy continuity, investor confidence and the balance of power in Southeast Asia.",
-      "whatHappensNext": "Attention turns to formal resignations, parliamentary arithmetic and whether Anwar can maintain sufficient support without Barisan Nasional.",
-      "radiantWavesView": "A coalition withdrawal does not automatically trigger an election; the parliamentary numbers and constitutional process matter.",
-      "sources": [
-        {
-          "name": "Channel NewsAsia"
-        },
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Philippines president nominates Vicente Sotto for vice-president",
-      "category": "Asia",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://mb.com.ph/manilabulletin/uploads/images/2025/11/05/55955.webp",
-      "imageCaption": "File photograph of Vicente Sotto at a Senate event; not a photograph of his December 2026 nomination.",
-      "summary": "President Ferdinand Marcos Jr has nominated veteran senator Vicente Sotto to become vice-president following Sara Duterte's removal from office.",
-      "content": "The nomination requires confirmation by both houses of Congress. The development follows a major political change in Manila and could shape the administration's balance of power.",
-      "whyItMatters": "The confirmation process will determine whether Sotto assumes the vacant office.",
-      "whatHappensNext": "RadiantWaves will follow the constitutional process and political implications without treating the nomination as final before confirmation.",
-      "radiantWavesView": "RadiantWaves will follow the constitutional process and political implications without treating the nomination as final before confirmation.",
-      "sources": [
-        {
-          "name": "Reuters"
-        },
         {
           "name": "Associated Press"
+        },
+        {
+          "name": "Reuters"
+        }
+      ]
+    },
+    {
+      "title": "Asian shares mixed as investors weigh AI restrictions and economic outlook",
+      "category": "Business",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative global financial-market image; not a photograph of Tuesday's trading session.",
+      "summary": "Asian markets were mixed on Tuesday as investors assessed the impact of new US chip export restrictions and awaited key economic data.",
+      "content": "Reuters reported that Asian equities weakened in early trading after the US House passed tighter chip export controls. Later market reporting showed regional indices moving unevenly in thin holiday trading. Investors are also watching US inflation indicators and expectations for Federal Reserve policy in 2027. Market moves remain sensitive to technology-sector valuations and geopolitical risk.",
+      "whyItMatters": "The technology dispute is adding another source of uncertainty to global investment decisions as year-end trading volumes thin.",
+      "whatHappensNext": "Investors are watching US economic releases, the White House's decision on the chip legislation and any response from China.",
+      "radiantWavesView": "Short-term market movements should not be confused with a definitive forecast for the global economy.",
+      "sources": [
+        {
+          "name": "Reuters"
+        },
+        {
+          "name": "Economic Times"
         }
       ]
     }
   ],
   "europeNews": [
     {
-      "title": "Eurostar investigates cyber incident involving customer travel information",
+      "title": "NATO allies deploy anti-drone systems to Romania amid Black Sea shipping attacks",
       "category": "Europe",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://connectingtravel.com/AfcTemp/api/image/15000-15999/15912/15912.jpg",
-      "imageCaption": "File photograph of a Eurostar high-speed train at a station; not a photograph of the cyber incident.",
-      "summary": "Eurostar has disclosed a cyber incident involving a third-party software provider, warning that some customer names, email addresses and journey details may have been exposed.",
-      "content": "The company said it detected unauthorised activity on December 17 involving an application used by operational teams. Potentially affected information included booked travel dates, routes, booking references and seat details. Eurostar said it contained the incident, began an investigation and notified affected customers. It said passwords and payment information were not compromised.",
-      "whyItMatters": "The incident highlights risks created when transport operators rely on external software providers to handle operational and passenger data.",
-      "whatHappensNext": "Passengers should follow direct notices from Eurostar and remain cautious about unexpected messages requesting payments, passwords or personal details.",
-      "radiantWavesView": "Travellers should verify any journey-related request through official Eurostar channels and not through links in unsolicited messages.",
+      "image": "assets/europe-energy.jpg",
+      "imageCaption": "Illustrative European security image; not a photograph of the equipment deployment in Romania.",
+      "summary": "NATO allies have sent drone-jamming and interception equipment to Romania after attacks on merchant vessels in or near Romanian and Bulgarian waters, Reuters reports.",
+      "content": "Romanian President Nicusor Dan said three ships were struck by drones launched from Crimea. Russia has not responded to the latest accusations and has repeatedly denied targeting Ukraine's neighbours. Romania has reported repeated drone incursions since Russia's 2022 invasion of Ukraine. The new equipment is expected to become operational by January.",
+      "whyItMatters": "The incidents raise concerns about maritime safety, regional security and the risk of spillover from the war in Ukraine into NATO territory.",
+      "whatHappensNext": "Romania and its allies will continue strengthening surveillance and defensive capabilities. Further investigations into the vessel attacks and drone incursions are expected.",
+      "radiantWavesView": "The deployment is described as defensive. Allegations about the origin of the attacks remain attributed to Romanian officials and Reuters reporting.",
       "sources": [
         {
-          "name": "The Record"
-        },
-        {
-          "name": "Eurostar"
+          "name": "Reuters"
         }
       ]
     },
     {
-      "title": "Ukraine and Russia report continued attacks as Christmas ceasefire proposals face uncertainty",
+      "title": "Ukraine war continues to test European security as NATO reinforces Romania",
       "category": "Europe",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/leaders/zelensky.jpg",
-      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelenskyy; not a photograph of the reported attacks.",
-      "summary": "Ukraine and Russia continue to report attacks as diplomatic attention turns to proposals for a Christmas-period pause in fighting.",
-      "content": "Both sides have continued to issue statements about military activity, while the prospect of a temporary ceasefire remains uncertain. Independent confirmation of individual battlefield claims is difficult, and a proposal or public statement does not amount to an agreed ceasefire.",
-      "whyItMatters": "A temporary pause could reduce immediate civilian risk, but its credibility would depend on clear terms, monitoring and compliance.",
-      "whatHappensNext": "Watch for formal statements from Kyiv and Moscow, any agreed monitoring mechanism and reports from independent observers.",
-      "radiantWavesView": "RadiantWaves will distinguish verified developments from claims made by parties to the conflict.",
+      "imageCaption": "File photograph of Ukrainian President Volodymyr Zelenskyy; not a photograph of the latest attacks or NATO deployment.",
+      "summary": "NATO's deployment of anti-drone systems to Romania highlights growing concern over the spillover risks of Russia's war against Ukraine, while fighting continues and ceasefire proposals remain uncertain.",
+      "content": "Romania has reported repeated drone incursions and attacks on commercial vessels in nearby waters. NATO says the new jamming and interception equipment is intended to strengthen defensive coverage. The wider war remains active, and claims by the parties about battlefield developments require independent verification.",
+      "whyItMatters": "The conflict's impact extends beyond Ukraine, affecting Black Sea shipping, regional security and European defence planning.",
+      "whatHappensNext": "NATO allies will monitor maritime incidents and airspace incursions while diplomatic efforts over a possible pause in fighting continue.",
+      "radiantWavesView": "A defensive deployment is not evidence that NATO intends to enter the war; the focus remains on protecting allied territory and infrastructure.",
       "sources": [
         {
           "name": "Reuters"
         },
         {
           "name": "Associated Press"
-        }
-      ]
-    },
-    {
-      "title": "France reopens diplomatic channel in eastern Libya as Benghazi consulate resumes work",
-      "category": "Europe",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/macron.jpg",
-      "imageCaption": "File photograph of French President Emmanuel Macron; not a photograph of the Benghazi consulate.",
-      "summary": "France has reopened its consulate general in Benghazi after four decades, seeking to facilitate exchanges with eastern Libya while retaining ties with Tripoli.",
-      "content": "Libya remains politically divided between rival administrations. French officials say the consulate is intended to support engagement in the east without changing France's position on Tripoli as the capital.",
-      "whyItMatters": "The impact will depend on how France balances diplomatic contacts with Libya's competing political authorities.",
-      "whatHappensNext": "RadiantWaves will monitor whether the reopening contributes to inclusive diplomacy and a negotiated settlement.",
-      "radiantWavesView": "RadiantWaves will monitor whether the reopening contributes to inclusive diplomacy and a negotiated settlement.",
-      "sources": [
-        {
-          "name": "Agence France-Presse"
-        },
-        {
-          "name": "Le Monde"
         }
       ]
     }
   ],
   "africaNews": [
     {
-      "title": "UN and MSF alarmed by deadly strikes on market and displacement area in Sudan",
+      "title": "UN condemns deadly drone strikes reported around Nyala in Sudan",
       "category": "Africa",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://www.arabnews.com/sites/default/files/styles/n_670_395/public/2026/12/21/4662871-110730455.jpg?itok=QwYpQ6pD",
-      "imageCaption": "AFP file photograph of displaced Sudanese people in a camp; illustrative humanitarian context, not a photograph of the Nyala strikes.",
-      "summary": "The UN condemned reported drone strikes around Nyala in South Darfur, while Médecins Sans Frontières said attacks on a market and a football pitch killed at least 43 people and injured more than 150, citing hospital medical teams.",
-      "content": "The reported attacks occurred in and around areas used by displaced people near Nyala. MSF said its figures came from medical teams at Nyala Teaching Hospital. The UN separately said it was deeply alarmed by reports of dozens killed and hundreds injured. A rights group attributed a strike on a football pitch to the Sudanese army, but responsibility and casualty figures differ between accounts and require careful attribution. Nyala is controlled by the paramilitary Rapid Support Forces.",
-      "whyItMatters": "The attacks underline the extreme risks faced by civilians in areas where displaced families seek food, shelter and basic services.",
-      "whatHappensNext": "The UN is pressing parties to protect civilians and humanitarian infrastructure. Independent verification and accountability remain urgent.",
-      "radiantWavesView": "Casualty figures are attributed to the organisations reporting them; allegations about responsibility are not presented as independently established fact.",
+      "image": "https://www.unocha.org/sites/default/files/styles/hero_image/public/2026-12/Sudan-displacement.jpg",
+      "imageCaption": "Illustrative displacement image for Sudan's humanitarian crisis; not a photograph of the reported Nyala strikes.",
+      "summary": "The UN says it is deeply alarmed by reports of deadly drone strikes on a market and a displacement site in Nyala, South Darfur, with dozens reportedly killed and hundreds injured.",
+      "content": "The UN says one attack reportedly hit a market in Derig displacement camp, while another struck a football pitch. Médecins Sans Frontières has also reported a high number of casualties based on information from medical teams. The UN Security Council has discussed the risk that the conflict could spread regionally. Sudan's humanitarian crisis remains severe, with more than 19 million people estimated to be severely food insecure, according to the UN briefing.",
+      "whyItMatters": "Attacks affecting markets and displacement sites threaten civilians who have already been forced from their homes and worsen an acute hunger emergency.",
+      "whatHappensNext": "The UN is calling on all parties to protect civilians and humanitarian infrastructure. Humanitarian agencies say the 2026 response plan remains substantially underfunded.",
+      "radiantWavesView": "Casualty figures and attribution differ between reports; RadiantWaves will not present responsibility as settled without independent verification.",
       "sources": [
         {
           "name": "United Nations"
         },
         {
-          "name": "Reuters"
-        },
-        {
           "name": "Médecins Sans Frontières"
         },
         {
-          "name": "Agence France-Presse"
+          "name": "Associated Press"
         }
       ]
     },
     {
-      "title": "Rebel advance around Sange deepens concern over eastern DR Congo",
+      "title": "South Sudan famine warning prompts urgent appeal for food and humanitarian access",
       "category": "Africa",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/africa.jpeg",
-      "imageCaption": "Illustrative regional photograph; not a photograph of Sange or the reported fighting.",
-      "summary": "Residents and a local official told the Associated Press that rebels linked to the Front for the Refoundation of the Nation took Sange in South Kivu, while a regional spokesman disputed that account.",
-      "content": "The reported advance is part of renewed fighting in eastern Democratic Republic of the Congo, where the coalition incorporating the AFC and M23 has pushed toward Uvira. Residents described civilians fleeing as government forces withdrew from the town, but a regional spokesman said the army and allied groups remained in control. The competing accounts have not been independently reconciled.",
-      "whyItMatters": "Further fighting could threaten civilians, disrupt cross-border movement and worsen an already severe humanitarian crisis.",
-      "whatHappensNext": "Developments around Uvira and Sange, the response of Congolese forces and regional diplomatic efforts will be closely watched.",
-      "radiantWavesView": "RadiantWaves will keep competing claims separate until independent reporting establishes who controls the town.",
-      "sources": [
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "Africa Center for Strategic Studies"
-        }
-      ]
-    },
-    {
-      "title": "UN agencies warn famine could emerge in three South Sudan counties by March",
-      "category": "Africa",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://www.ipsnews.net/Library/2026/05/Displaced-mothers_.jpg",
-      "imageCaption": "Photograph of displaced mothers and children at a malnutrition treatment centre in Jonglei State; an earlier humanitarian image illustrating the area's food and nutrition emergency.",
-      "summary": "UN agencies say famine is projected in Nyirol, Uror and Akobo West in Jonglei State by the end of March 2027 unless urgent action is taken.",
-      "content": "FAO, UNICEF and WFP cite findings from the Famine Review Committee. An estimated 283,000 people in the three counties could face emergency or catastrophic food insecurity between December and March. Two counties in Upper Nile State are also considered at risk later in 2027. Agencies say insecurity, funding gaps and access constraints are limiting the response.",
-      "whyItMatters": "The warning signals a serious risk to children, displaced households and communities already facing conflict and climate pressures.",
-      "whatHappensNext": "Humanitarian agencies are calling for increased funding and safe, sustained access so food, nutrition and livelihood assistance can reach affected communities.",
-      "radiantWavesView": "Early prevention and humanitarian access are critical; waiting for famine conditions to be formally declared would cost lives.",
+      "imageCaption": "Illustrative photograph representing the wider humanitarian situation in South Sudan; not a photograph of the named counties.",
+      "summary": "UN agencies warn that famine is projected in Nyirol, Uror and Akobo West in Jonglei State by the end of March 2027 unless urgent action is taken.",
+      "content": "The Famine Review Committee's latest findings project that around 283,000 people in the three counties could face emergency or catastrophic food insecurity between December and March. Conflict, displacement, restricted humanitarian access and funding cuts are worsening the situation. Two counties in Upper Nile State are also considered at risk later in 2027.",
+      "whyItMatters": "The warning points to a rapidly worsening food emergency affecting children, pregnant women and displaced families.",
+      "whatHappensNext": "FAO, UNICEF and WFP are calling for increased resources and safe, sustained access to affected communities.",
+      "radiantWavesView": "Preventing famine requires immediate funding and access, not simply emergency declarations after conditions deteriorate.",
       "sources": [
         {
           "name": "United Nations"
@@ -855,111 +692,149 @@
         },
         {
           "name": "World Food Programme"
-        }
-      ]
-    },
-    {
-      "title": "France reopens consulate in Benghazi after four decades",
-      "category": "Africa",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/macron.jpg",
-      "imageCaption": "File photograph of French President Emmanuel Macron; the image is contextual and does not depict the consulate reopening.",
-      "summary": "France has reopened its consulate general in Benghazi, restoring a diplomatic presence in eastern Libya after the office was closed in 1984.",
-      "content": "French officials say the consulate is intended to facilitate exchanges with eastern Libya while maintaining France's diplomatic relationship with the UN-recognised authorities in Tripoli. Libya remains divided between rival administrations and armed power centres following the 2011 overthrow of Muammar Gaddafi.",
-      "whyItMatters": "The move signals renewed European diplomatic engagement with eastern Libya, while raising questions about how foreign governments balance relations with competing authorities.",
-      "whatHappensNext": "France says the reopening is not recognition of a separate Libyan capital. Its engagement with both east and west will be watched.",
-      "radiantWavesView": "RadiantWaves will assess the development in the context of Libya's political division and the need for a negotiated national settlement.",
-      "sources": [
-        {
-          "name": "Agence France-Presse"
         },
         {
-          "name": "Le Monde"
+          "name": "Reuters"
         }
       ]
     },
     {
-      "title": "Strait of Hormuz shipping tensions keep energy markets on alert",
-      "category": "World",
+      "title": "Violence in eastern DR Congo threatens Ebola response and civilian safety",
+      "category": "Africa",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/hormuz-oil-tanker.jpg",
-      "imageCaption": "File photograph of an oil tanker in the Strait of Hormuz region; not a photograph of a newly reported incident.",
-      "summary": "Reports of shipping incidents and heightened rhetoric around the Strait of Hormuz continue to keep traders alert to risks for oil and other energy flows.",
-      "content": "The waterway is a key route for global energy shipments. Any sustained disruption could affect shipping costs, insurance premiums and oil prices, although market movements also depend on supply expectations and wider economic conditions. Claims about individual incidents require independent verification.",
-      "whyItMatters": "Prolonged disruption could raise transport and production costs for energy-importing economies.",
-      "whatHappensNext": "Markets will monitor shipping advisories, official statements and whether commercial traffic continues normally.",
-      "radiantWavesView": "RadiantWaves will avoid treating unverified incident reports as confirmed blockades or supply interruptions.",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative regional photograph; not a photograph of the latest attacks or Ebola response.",
+      "summary": "Renewed attacks on civilians in Ituri and insecurity in North Kivu are hampering efforts to contain the Ebola outbreak in eastern Democratic Republic of the Congo, the UN and WHO say.",
+      "content": "OCHA reports that at least 12 civilians were reportedly killed in attacks on several villages in Djugu Territory since December 18, according to local humanitarian partners. WHO Director-General Tedros Adhanom Ghebreyesus has warned that insecurity, attacks on health workers, displacement and mistrust could prolong the outbreak. WHO says 138 attacks on healthcare have been recorded since the outbreak began in May.",
+      "whyItMatters": "The overlap of armed violence and a major public-health emergency puts patients, health workers and surrounding communities at risk.",
+      "whatHappensNext": "Humanitarian agencies are calling for safe access, stronger community engagement and protection of health facilities and workers.",
+      "radiantWavesView": "The Ebola response cannot succeed without security, trust and access. Reported casualty figures and responsibility for individual attacks remain attributed to the sources reporting them.",
+      "sources": [
+        {
+          "name": "United Nations OCHA"
+        },
+        {
+          "name": "World Health Organization"
+        },
+        {
+          "name": "Associated Press"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria closes selected Niger border crossings after influx of expelled Mahamid Arabs",
+      "category": "Nigeria",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative photograph of an African border-region landscape; not a photograph of the affected Nigeria–Niger crossings.",
+      "summary": "Nigeria has closed selected crossings along its border with Niger after more than 20,000 members of the Mahamid Arab community were registered in Yobe and Borno following expulsions from Niger, according to the Nigerian government and Reuters.",
+      "content": "Interior Minister Olubunmi Tunji-Ojo said the decision followed security briefings received by President Bola Tinubu. The government has established an inter-agency task force led by the Nigeria Immigration Service and coordinated by the Office of the National Security Adviser. Reuters reports that Niger has accused the community of crimes including arms trafficking, while Human Rights Watch says the expulsions have involved denial of basic services and confiscation of identity documents. Nigeria says it is pursuing discussions with Niger, Chad, the UN and African Union. Security concerns do not remove the need to respect the rights and protection needs of people seeking safety.",
+      "whyItMatters": "The situation combines border security, regional diplomacy and a humanitarian protection issue, with risks of further displacement and tension in communities already affected by insecurity.",
+      "whatHappensNext": "The task force is expected to monitor arrivals while diplomatic discussions continue. Human rights groups are urging Niger to halt the expulsions and ensure access to basic services.",
+      "radiantWavesView": "RadiantWaves will distinguish government security claims from independently documented facts and keep the protection of displaced people central to coverage.",
       "sources": [
         {
           "name": "Reuters"
         },
         {
           "name": "Associated Press"
+        },
+        {
+          "name": "Human Rights Watch"
+        },
+        {
+          "name": "TheCable"
         }
       ]
     }
   ],
   "nigeriaNews": [
     {
-      "title": "Obasanjo holds separate meetings with Obi, Duke and Kwankwaso",
-      "category": "Nigeria Politics",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/obi.jpg",
-      "imageCaption": "File photograph of Peter Obi, one of the visitors; it does not depict the private meetings.",
-      "summary": "Former President Olusegun Obasanjo received NDC presidential candidate Peter Obi, PRP candidate Donald Duke and NDC vice-presidential candidate Rabiu Musa Kwankwaso in separate meetings in Abeokuta. The discussions were not made public.",
-      "content": "Obasanjo's media aide Kehinde Akinyemi confirmed the visits to the former president's residence at the Olusegun Obasanjo Presidential Library. They took place amid political consultations ahead of the January 2027 presidential election. No official account of the discussions or agreements was released, so claims about endorsements or alliances remain unconfirmed.",
-      "whyItMatters": "The meetings add to political activity ahead of the January poll, but their practical significance remains unclear without an announced agenda.",
-      "whatHappensNext": "Watch for statements from the parties involved and whether the visits lead to formal campaign cooperation.",
-      "radiantWavesView": "RadiantWaves will distinguish confirmed meetings from speculation about political deals.",
-      "sources": [
-        {
-          "name": "TheCable"
-        },
-        {
-          "name": "Channels Television"
-        },
-        {
-          "name": "BusinessDay"
-        }
-      ]
-    },
-    {
-      "title": "Reuters: Nigeria's reform gains face election-related investor uncertainty",
-      "category": "Business",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/NGX-TRADING-FLOOR-.jpg",
-      "imageCaption": "Photograph of the Nigerian Exchange trading floor in Lagos; a relevant file image, not a photograph of the specific Reuters report.",
-      "summary": "Foreign investor interest has returned to parts of Nigeria's financial markets, but inflation, capital outflows and uncertainty over policy continuity are testing confidence ahead of the January 16 presidential election.",
-      "content": "Reuters reports that reforms including fuel-subsidy removal and foreign-exchange unification helped improve some indicators and attract investors. However, inflation remained above 14% for much of 2026, debt servicing still consumes a large share of government revenue, and investors have recently reduced exposure to local debt. The election is raising questions about whether reforms will continue.",
-      "whyItMatters": "The outcome will influence currency stability, borrowing costs, public finances and investor confidence.",
-      "whatHappensNext": "Investors will monitor campaign economic plans, inflation data, capital flows and signals from the Central Bank and federal government.",
-      "radiantWavesView": "Improved market indicators do not automatically mean households are feeling relief. Affordability, jobs, food prices and purchasing power remain essential tests of reform.",
-      "sources": [
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "NNPC and Seplat's Eket airstrip and aircraft donation draws attention to security partnerships",
+      "title": "Nigeria closes selected Niger border crossings after influx of expelled Mahamid Arabs",
       "category": "Nigeria",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/africa.jpeg",
-      "imageCaption": "Illustrative Nigerian infrastructure image; not a photograph of the Eket Airstrip handover or aircraft.",
-      "summary": "NNPC Limited and Seplat Energy handed over the Eket Airstrip and three aircraft with spare parts valued at about $6.16 million to the Nigerian Air Force.",
-      "content": "The handover was presented as a contribution to operational support and security capacity. The development raises questions about how private-sector partnerships can support public security institutions and how donated assets will be maintained and deployed.",
-      "whyItMatters": "Security partnerships can contribute resources, but their public value depends on transparent oversight, operational readiness and measurable outcomes.",
-      "whatHappensNext": "Further information about deployment, maintenance and the operational use of the donated assets will determine the longer-term impact.",
-      "radiantWavesView": "RadiantWaves will focus on public accountability and practical security outcomes rather than the announcement value alone.",
+      "imageCaption": "Illustrative photograph of an African border-region landscape; not a photograph of the affected Nigeria–Niger crossings.",
+      "summary": "Nigeria has closed selected crossings along its border with Niger after more than 20,000 members of the Mahamid Arab community were registered in Yobe and Borno following expulsions from Niger, according to the Nigerian government and Reuters.",
+      "content": "Interior Minister Olubunmi Tunji-Ojo said the decision followed security briefings received by President Bola Tinubu. The government has established an inter-agency task force led by the Nigeria Immigration Service and coordinated by the Office of the National Security Adviser. Reuters reports that Niger has accused the community of crimes including arms trafficking, while Human Rights Watch says the expulsions have involved denial of basic services and confiscation of identity documents. Nigeria says it is pursuing discussions with Niger, Chad, the UN and African Union. Security concerns do not remove the need to respect the rights and protection needs of people seeking safety.",
+      "whyItMatters": "The situation combines border security, regional diplomacy and a humanitarian protection issue, with risks of further displacement and tension in communities already affected by insecurity.",
+      "whatHappensNext": "The task force is expected to monitor arrivals while diplomatic discussions continue. Human rights groups are urging Niger to halt the expulsions and ensure access to basic services.",
+      "radiantWavesView": "RadiantWaves will distinguish government security claims from independently documented facts and keep the protection of displaced people central to coverage.",
       "sources": [
         {
-          "name": "NNPC Limited"
+          "name": "Reuters"
         },
         {
-          "name": "Seplat Energy"
+          "name": "Associated Press"
         },
         {
-          "name": "Nigerian Air Force"
+          "name": "Human Rights Watch"
+        },
+        {
+          "name": "TheCable"
+        }
+      ]
+    },
+    {
+      "title": "Nearly 300 court cases add uncertainty to Nigeria's January election",
+      "category": "Nigeria Politics",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/nigeria-national-assembly.jpg",
+      "imageCaption": "File photograph of Nigeria's National Assembly; illustrative image for the election and legal process, not a photograph of court proceedings.",
+      "summary": "A wave of court cases challenging political parties and candidates is creating uncertainty ahead of Nigeria's January 16 presidential and National Assembly elections, according to the Financial Times.",
+      "content": "The Financial Times reports that nearly 300 cases are affecting the election landscape. Disputes include party leadership, candidate eligibility and nominations. Atiku Abubakar's ADC candidacy is among those facing legal uncertainty after a court ruling on the party's leadership structure; the party has appealed. The APC denies claims that litigation is being manipulated to weaken opponents. INEC faces pressure to complete ballot preparations while legal proceedings continue.",
+      "whyItMatters": "Late legal decisions could affect ballot design, campaign planning, public confidence and the ability of voters to know which candidates will contest.",
+      "whatHappensNext": "The courts will continue hearing outstanding disputes while INEC works within the election timetable. The status of appeals and any final orders will be important.",
+      "radiantWavesView": "A legal challenge is not proof of wrongdoing. The judiciary must resolve genuine disputes promptly and transparently without allowing litigation to become a substitute for voters' choices.",
+      "sources": [
+        {
+          "name": "Financial Times"
+        },
+        {
+          "name": "The Guardian"
+        },
+        {
+          "name": "Tribune Online"
+        }
+      ]
+    },
+    {
+      "title": "Opposition coalition postpones Kano unity rally over security concerns",
+      "category": "Nigeria Politics",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/nigeria-national-assembly.jpg",
+      "imageCaption": "File photograph of Nigeria's National Assembly; a contextual image for opposition political developments, not a photograph of the Kano rally.",
+      "summary": "The Coalition for Democracy has postponed its planned Kano unity rally scheduled for Tuesday, citing security concerns and the need for remedial measures to protect participants.",
+      "content": "The coalition, which brings together seven opposition parties and factions, said consultations were continuing among presidential candidates and party leaders. It did not disclose the specific security concerns or announce a replacement date. The gathering was intended to demonstrate cooperation among opposition groups ahead of the 2027 elections, although the parties have not agreed on a single presidential candidate.",
+      "whyItMatters": "The postponement highlights the security challenges facing political mobilisation and the difficulty of coordinating opposition activity during a tense election period.",
+      "whatHappensNext": "The coalition says it will announce further decisions after consultations. Supporters have been urged to remain peaceful and rely on official announcements.",
+      "radiantWavesView": "Political gatherings should be safe and peaceful. Authorities should clarify any credible threats while protecting the right to lawful political participation.",
+      "sources": [
+        {
+          "name": "Premium Times"
+        },
+        {
+          "name": "Daily Post Nigeria"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria's economic reform debate sharpens as election litigation grows",
+      "category": "Business",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative financial-market image; not a photograph of Nigeria's current trading session.",
+      "summary": "Nigeria's economic reform record and investor confidence are becoming central issues as the January election approaches and legal disputes over candidates continue.",
+      "content": "Reuters has reported that investors remain attentive to policy continuity, inflation and capital flows. The Financial Times says a large number of court cases are creating uncertainty over who will appear on the ballot. The two issues intersect because investors are assessing both the direction of economic policy and the credibility of the electoral process.",
+      "whyItMatters": "Policy uncertainty can influence investment, currency stability, borrowing costs and household confidence.",
+      "whatHappensNext": "Campaign economic plans, inflation trends, capital flows and final court rulings will shape the outlook.",
+      "radiantWavesView": "The key test is whether reforms deliver measurable improvements in living costs, jobs and purchasing power while preserving predictable institutions.",
+      "sources": [
+        {
+          "name": "Reuters"
+        },
+        {
+          "name": "Financial Times"
         }
       ]
     },
@@ -989,98 +864,61 @@
   ],
   "businessNews": [
     {
-      "title": "Reuters: Nigeria's reform gains face election-related investor uncertainty",
-      "category": "Business",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/NGX-TRADING-FLOOR-.jpg",
-      "imageCaption": "Photograph of the Nigerian Exchange trading floor in Lagos; a relevant file image, not a photograph of the specific Reuters report.",
-      "summary": "Foreign investor interest has returned to parts of Nigeria's financial markets, but inflation, capital outflows and uncertainty over policy continuity are testing confidence ahead of the January 16 presidential election.",
-      "content": "Reuters reports that reforms including fuel-subsidy removal and foreign-exchange unification helped improve some indicators and attract investors. However, inflation remained above 14% for much of 2026, debt servicing still consumes a large share of government revenue, and investors have recently reduced exposure to local debt. The election is raising questions about whether reforms will continue.",
-      "whyItMatters": "The outcome will influence currency stability, borrowing costs, public finances and investor confidence.",
-      "whatHappensNext": "Investors will monitor campaign economic plans, inflation data, capital flows and signals from the Central Bank and federal government.",
-      "radiantWavesView": "Improved market indicators do not automatically mean households are feeling relief. Affordability, jobs, food prices and purchasing power remain essential tests of reform.",
-      "sources": [
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Asian markets retreat as US chip controls unsettle technology shares",
-      "category": "Business",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/market.jpeg",
-      "imageCaption": "Illustrative financial-market image; not a photograph of Tuesday's Asian trading session.",
-      "summary": "Asian shares mostly declined on Tuesday after US lawmakers approved tighter controls on advanced chip exports, adding uncertainty for semiconductor companies and the regional AI trade.",
-      "content": "Associated Press reported declines in South Korea's Kospi, Taiwan's Taiex and Japan's Nikkei, with chipmakers among the pressured stocks. The move followed a fourth consecutive gain on Wall Street on Monday. Investors are also watching US inflation data, bond yields and currency movements as holiday-thinned trading continues.",
-      "whyItMatters": "Technology supply chains and investor expectations for AI-related growth are increasingly exposed to geopolitical decisions.",
-      "whatHappensNext": "Markets will watch President Trump's response to the legislation, China's next steps and forthcoming US inflation data.",
-      "radiantWavesView": "Market reactions reflect expectations and risk assessments, not proof that the legislation will immediately change trade flows.",
-      "sources": [
-        {
-          "name": "Associated Press"
-        },
-        {
-          "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "Strait of Hormuz shipping tensions keep energy markets on alert",
-      "category": "World",
-      "date": "Tuesday, 22 December 2026",
-      "image": "assets/hormuz-oil-tanker.jpg",
-      "imageCaption": "File photograph of an oil tanker in the Strait of Hormuz region; not a photograph of a newly reported incident.",
-      "summary": "Reports of shipping incidents and heightened rhetoric around the Strait of Hormuz continue to keep traders alert to risks for oil and other energy flows.",
-      "content": "The waterway is a key route for global energy shipments. Any sustained disruption could affect shipping costs, insurance premiums and oil prices, although market movements also depend on supply expectations and wider economic conditions. Claims about individual incidents require independent verification.",
-      "whyItMatters": "Prolonged disruption could raise transport and production costs for energy-importing economies.",
-      "whatHappensNext": "Markets will monitor shipping advisories, official statements and whether commercial traffic continues normally.",
-      "radiantWavesView": "RadiantWaves will avoid treating unverified incident reports as confirmed blockades or supply interruptions.",
-      "sources": [
-        {
-          "name": "Reuters"
-        },
-        {
-          "name": "Associated Press"
-        }
-      ]
-    },
-    {
-      "title": "Global bond issuance could rise further in 2027, adding pressure to borrowing costs",
+      "title": "Asian shares mixed as investors weigh AI restrictions and economic outlook",
       "category": "Business",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/global-markets.jpg",
-      "imageCaption": "Illustrative global financial-market image; not a photograph of a specific bond transaction.",
-      "summary": "Reuters analysis says governments and companies could issue a record volume of bonds in 2027 to fund deficits and investment, including AI infrastructure.",
-      "content": "The forecast points to heavy borrowing needs at a time when interest rates may remain elevated. Higher issuance could pressure weaker borrowers and influence financing costs for governments and businesses.",
-      "whyItMatters": "Borrowing costs affect public budgets, corporate investment and household credit conditions.",
-      "whatHappensNext": "Markets will monitor fiscal plans, central-bank decisions and demand for government and corporate debt.",
-      "radiantWavesView": "RadiantWaves will examine consequences for debt sustainability and investment rather than treating forecasts as certain outcomes.",
+      "imageCaption": "Illustrative global financial-market image; not a photograph of Tuesday's trading session.",
+      "summary": "Asian markets were mixed on Tuesday as investors assessed the impact of new US chip export restrictions and awaited key economic data.",
+      "content": "Reuters reported that Asian equities weakened in early trading after the US House passed tighter chip export controls. Later market reporting showed regional indices moving unevenly in thin holiday trading. Investors are also watching US inflation indicators and expectations for Federal Reserve policy in 2027. Market moves remain sensitive to technology-sector valuations and geopolitical risk.",
+      "whyItMatters": "The technology dispute is adding another source of uncertainty to global investment decisions as year-end trading volumes thin.",
+      "whatHappensNext": "Investors are watching US economic releases, the White House's decision on the chip legislation and any response from China.",
+      "radiantWavesView": "Short-term market movements should not be confused with a definitive forecast for the global economy.",
       "sources": [
         {
           "name": "Reuters"
+        },
+        {
+          "name": "Economic Times"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria's economic reform debate sharpens as election litigation grows",
+      "category": "Business",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/global-markets.jpg",
+      "imageCaption": "Illustrative financial-market image; not a photograph of Nigeria's current trading session.",
+      "summary": "Nigeria's economic reform record and investor confidence are becoming central issues as the January election approaches and legal disputes over candidates continue.",
+      "content": "Reuters has reported that investors remain attentive to policy continuity, inflation and capital flows. The Financial Times says a large number of court cases are creating uncertainty over who will appear on the ballot. The two issues intersect because investors are assessing both the direction of economic policy and the credibility of the electoral process.",
+      "whyItMatters": "Policy uncertainty can influence investment, currency stability, borrowing costs and household confidence.",
+      "whatHappensNext": "Campaign economic plans, inflation trends, capital flows and final court rulings will shape the outlook.",
+      "radiantWavesView": "The key test is whether reforms deliver measurable improvements in living costs, jobs and purchasing power while preserving predictable institutions.",
+      "sources": [
+        {
+          "name": "Reuters"
+        },
+        {
+          "name": "Financial Times"
         }
       ]
     }
   ],
   "technologyNews": [
     {
-      "title": "US House passes tougher AI chip export controls; bill goes to Trump",
-      "category": "USA",
+      "title": "China warns of countermeasures over US advanced-chip export restrictions",
+      "category": "Asia / Technology",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Photograph of AI computing infrastructure; illustrative technology image, not a photograph of the congressional vote.",
-      "summary": "The US House unanimously approved legislation tightening safeguards and oversight on advanced chip exports, particularly where technology could be diverted to China. The measure now goes to President Donald Trump.",
-      "content": "The 98-page Export Controls Modernization Act passed the House 331-0 after Senate approval. It includes location-verification or other safeguards for exported chips, stronger penalties and closer coordination with allies on semiconductor equipment restrictions. It also provides for congressional notification of certain chip sales to China. The legislation follows scrutiny of alleged chip diversion and questions about enforcement of existing restrictions.",
-      "whyItMatters": "The measure could reshape semiconductor supply chains, technology competition and relations between Washington and Beijing.",
-      "whatHappensNext": "The next immediate step is President Trump's decision on whether to sign the bill. China has warned it will take measures to protect its interests.",
-      "radiantWavesView": "RadiantWaves will follow the legislative outcome and distinguish enacted requirements from proposals still awaiting implementation.",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of the diplomatic dispute or congressional vote.",
+      "summary": "China has warned it may take countermeasures if the United States proceeds with new restrictions on advanced AI chip exports approved by Congress.",
+      "content": "The legislation awaits President Donald Trump's signature. It could require geographic verification of exported advanced chips, increase penalties for violations and tighten restrictions on China's access to some chipmaking equipment. Beijing says the measures undermine technology cooperation and will protect its companies' interests. The dispute comes amid wider competition over computing power and artificial intelligence.",
+      "whyItMatters": "The restrictions could affect semiconductor supply chains, technology investment and relations between the world's two largest economies.",
+      "whatHappensNext": "The next step is the White House decision on the bill and any response from Beijing. Companies and allied governments will monitor how the rules are implemented.",
+      "radiantWavesView": "The effects will depend on the final law and enforcement; it is too early to assume immediate changes to all chip trade.",
       "sources": [
         {
           "name": "Associated Press"
-        },
-        {
-          "name": "The Washington Post"
         },
         {
           "name": "Reuters"
@@ -1088,19 +926,22 @@
       ]
     },
     {
-      "title": "AI-enabled cyber risks put pressure on insurers and business security planning",
+      "title": "US lawmakers' chip controls put AI supply chains under fresh scrutiny",
       "category": "Technology",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of a specific cyberattack.",
-      "summary": "Recent reporting highlights concerns that artificial intelligence could make cyberattacks faster and harder to predict, increasing pressure on businesses and insurers to improve defences.",
-      "content": "Insurers and technology companies are assessing how automated tools could shorten the time between identifying a vulnerability and exploiting it. The risks include faster phishing, vulnerability discovery and automated intrusion attempts. The precise scale of future losses remains uncertain.",
-      "whyItMatters": "The issue affects insurance costs, critical-service resilience and the security of customer information.",
-      "whatHappensNext": "Businesses and regulators are likely to focus on incident reporting, secure system design, staff training and clearer accountability for AI-assisted tools.",
-      "radiantWavesView": "Practical cyber resilience and transparent disclosure are more useful than exaggerated claims that AI makes attacks inevitable.",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of a specific company or policy announcement.",
+      "summary": "New US legislation could tighten oversight of advanced chip exports and access to chipmaking equipment, adding pressure to global AI supply chains.",
+      "content": "The House passed the measure 331-0 after Senate approval. It awaits the president's signature. China has warned of countermeasures. The bill's impact will depend on the final text, enforcement rules and how allies respond to US pressure on technology exports.",
+      "whyItMatters": "The rules could affect chipmakers, cloud providers, research institutions and countries seeking access to advanced computing.",
+      "whatHappensNext": "Watch for the White House decision, implementation guidance and China's response.",
+      "radiantWavesView": "AI development depends on a global supply chain; export controls can affect innovation as well as national security.",
       "sources": [
         {
           "name": "Reuters"
+        },
+        {
+          "name": "Associated Press"
         }
       ]
     }
@@ -1193,113 +1034,110 @@
   },
   "electionWatch": [
     {
-      "title": "Obasanjo holds separate meetings with Obi, Duke and Kwankwaso",
+      "title": "Nearly 300 court cases add uncertainty to Nigeria's January election",
       "category": "Nigeria Politics",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/obi.jpg",
-      "imageCaption": "File photograph of Peter Obi, one of the visitors; it does not depict the private meetings.",
-      "summary": "Former President Olusegun Obasanjo received NDC presidential candidate Peter Obi, PRP candidate Donald Duke and NDC vice-presidential candidate Rabiu Musa Kwankwaso in separate meetings in Abeokuta. The discussions were not made public.",
-      "content": "Obasanjo's media aide Kehinde Akinyemi confirmed the visits to the former president's residence at the Olusegun Obasanjo Presidential Library. They took place amid political consultations ahead of the January 2027 presidential election. No official account of the discussions or agreements was released, so claims about endorsements or alliances remain unconfirmed.",
-      "whyItMatters": "The meetings add to political activity ahead of the January poll, but their practical significance remains unclear without an announced agenda.",
-      "whatHappensNext": "Watch for statements from the parties involved and whether the visits lead to formal campaign cooperation.",
-      "radiantWavesView": "RadiantWaves will distinguish confirmed meetings from speculation about political deals.",
+      "image": "assets/nigeria-national-assembly.jpg",
+      "imageCaption": "File photograph of Nigeria's National Assembly; illustrative image for the election and legal process, not a photograph of court proceedings.",
+      "summary": "A wave of court cases challenging political parties and candidates is creating uncertainty ahead of Nigeria's January 16 presidential and National Assembly elections, according to the Financial Times.",
+      "content": "The Financial Times reports that nearly 300 cases are affecting the election landscape. Disputes include party leadership, candidate eligibility and nominations. Atiku Abubakar's ADC candidacy is among those facing legal uncertainty after a court ruling on the party's leadership structure; the party has appealed. The APC denies claims that litigation is being manipulated to weaken opponents. INEC faces pressure to complete ballot preparations while legal proceedings continue.",
+      "whyItMatters": "Late legal decisions could affect ballot design, campaign planning, public confidence and the ability of voters to know which candidates will contest.",
+      "whatHappensNext": "The courts will continue hearing outstanding disputes while INEC works within the election timetable. The status of appeals and any final orders will be important.",
+      "radiantWavesView": "A legal challenge is not proof of wrongdoing. The judiciary must resolve genuine disputes promptly and transparently without allowing litigation to become a substitute for voters' choices.",
       "sources": [
         {
-          "name": "TheCable"
+          "name": "Financial Times"
         },
         {
-          "name": "Channels Television"
+          "name": "The Guardian"
         },
         {
-          "name": "BusinessDay"
+          "name": "Tribune Online"
         }
       ]
     },
     {
-      "title": "Reuters: Nigeria's reform gains face election-related investor uncertainty",
-      "category": "Business",
+      "title": "Opposition coalition postpones Kano unity rally over security concerns",
+      "category": "Nigeria Politics",
       "date": "Tuesday, 22 December 2026",
-      "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/NGX-TRADING-FLOOR-.jpg",
-      "imageCaption": "Photograph of the Nigerian Exchange trading floor in Lagos; a relevant file image, not a photograph of the specific Reuters report.",
-      "summary": "Foreign investor interest has returned to parts of Nigeria's financial markets, but inflation, capital outflows and uncertainty over policy continuity are testing confidence ahead of the January 16 presidential election.",
-      "content": "Reuters reports that reforms including fuel-subsidy removal and foreign-exchange unification helped improve some indicators and attract investors. However, inflation remained above 14% for much of 2026, debt servicing still consumes a large share of government revenue, and investors have recently reduced exposure to local debt. The election is raising questions about whether reforms will continue.",
-      "whyItMatters": "The outcome will influence currency stability, borrowing costs, public finances and investor confidence.",
-      "whatHappensNext": "Investors will monitor campaign economic plans, inflation data, capital flows and signals from the Central Bank and federal government.",
-      "radiantWavesView": "Improved market indicators do not automatically mean households are feeling relief. Affordability, jobs, food prices and purchasing power remain essential tests of reform.",
+      "image": "assets/nigeria-national-assembly.jpg",
+      "imageCaption": "File photograph of Nigeria's National Assembly; a contextual image for opposition political developments, not a photograph of the Kano rally.",
+      "summary": "The Coalition for Democracy has postponed its planned Kano unity rally scheduled for Tuesday, citing security concerns and the need for remedial measures to protect participants.",
+      "content": "The coalition, which brings together seven opposition parties and factions, said consultations were continuing among presidential candidates and party leaders. It did not disclose the specific security concerns or announce a replacement date. The gathering was intended to demonstrate cooperation among opposition groups ahead of the 2027 elections, although the parties have not agreed on a single presidential candidate.",
+      "whyItMatters": "The postponement highlights the security challenges facing political mobilisation and the difficulty of coordinating opposition activity during a tense election period.",
+      "whatHappensNext": "The coalition says it will announce further decisions after consultations. Supporters have been urged to remain peaceful and rely on official announcements.",
+      "radiantWavesView": "Political gatherings should be safe and peaceful. Authorities should clarify any credible threats while protecting the right to lawful political participation.",
+      "sources": [
+        {
+          "name": "Premium Times"
+        },
+        {
+          "name": "Daily Post Nigeria"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria closes selected Niger border crossings after influx of expelled Mahamid Arabs",
+      "category": "Nigeria",
+      "date": "Tuesday, 22 December 2026",
+      "image": "assets/africa.jpeg",
+      "imageCaption": "Illustrative photograph of an African border-region landscape; not a photograph of the affected Nigeria–Niger crossings.",
+      "summary": "Nigeria has closed selected crossings along its border with Niger after more than 20,000 members of the Mahamid Arab community were registered in Yobe and Borno following expulsions from Niger, according to the Nigerian government and Reuters.",
+      "content": "Interior Minister Olubunmi Tunji-Ojo said the decision followed security briefings received by President Bola Tinubu. The government has established an inter-agency task force led by the Nigeria Immigration Service and coordinated by the Office of the National Security Adviser. Reuters reports that Niger has accused the community of crimes including arms trafficking, while Human Rights Watch says the expulsions have involved denial of basic services and confiscation of identity documents. Nigeria says it is pursuing discussions with Niger, Chad, the UN and African Union. Security concerns do not remove the need to respect the rights and protection needs of people seeking safety.",
+      "whyItMatters": "The situation combines border security, regional diplomacy and a humanitarian protection issue, with risks of further displacement and tension in communities already affected by insecurity.",
+      "whatHappensNext": "The task force is expected to monitor arrivals while diplomatic discussions continue. Human rights groups are urging Niger to halt the expulsions and ensure access to basic services.",
+      "radiantWavesView": "RadiantWaves will distinguish government security claims from independently documented facts and keep the protection of displaced people central to coverage.",
       "sources": [
         {
           "name": "Reuters"
-        }
-      ]
-    },
-    {
-      "title": "NDC's Lagos rally attack allegations remain under scrutiny",
-      "category": "Nigeria",
-      "date": "Tuesday, 22 December 2026",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/20110716/Screenshot-2026-12-20-110610_1797761236.webp",
-      "imageCaption": "Punch-published image credited to the NDC showing an injured supporter receiving medical attention; it does not establish who was responsible.",
-      "summary": "The National Democratic Congress has alleged that supporters were attacked during a rally in Amuwo-Odofin, Lagos. The local council disputed the party's account and called for the sequence of events to be examined.",
-      "content": "The incident occurred around a campaign gathering along 41 Road near the local government secretariat on December 19. The NDC alleged that six supporters were shot or injured. The council disputed the account. Political responsibility has not been independently established.",
-      "whyItMatters": "The dispute raises concerns about political violence, public safety and impartial investigation during the election period.",
-      "whatHappensNext": "Security agencies should establish the facts, identify any perpetrators and publish findings where possible.",
-      "radiantWavesView": "RadiantWaves will not attribute responsibility to any political party or group without independently verified evidence.",
-      "sources": [
+        },
         {
-          "name": "Punch Newspapers"
+          "name": "Associated Press"
+        },
+        {
+          "name": "Human Rights Watch"
         },
         {
           "name": "TheCable"
-        },
-        {
-          "name": "Amuwo-Odofin Local Government"
         }
       ]
     }
   ],
   "leadersWatch": [
     {
-      "title": "Obasanjo holds separate meetings with Obi, Duke and Kwankwaso",
-      "category": "Nigeria Politics",
+      "title": "Security Council recommends Catherine Pollard as caretaker UN chief",
+      "category": "World",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/obi.jpg",
-      "imageCaption": "File photograph of Peter Obi, one of the visitors; it does not depict the private meetings.",
-      "summary": "Former President Olusegun Obasanjo received NDC presidential candidate Peter Obi, PRP candidate Donald Duke and NDC vice-presidential candidate Rabiu Musa Kwankwaso in separate meetings in Abeokuta. The discussions were not made public.",
-      "content": "Obasanjo's media aide Kehinde Akinyemi confirmed the visits to the former president's residence at the Olusegun Obasanjo Presidential Library. They took place amid political consultations ahead of the January 2027 presidential election. No official account of the discussions or agreements was released, so claims about endorsements or alliances remain unconfirmed.",
-      "whyItMatters": "The meetings add to political activity ahead of the January poll, but their practical significance remains unclear without an announced agenda.",
-      "whatHappensNext": "Watch for statements from the parties involved and whether the visits lead to formal campaign cooperation.",
-      "radiantWavesView": "RadiantWaves will distinguish confirmed meetings from speculation about political deals.",
+      "image": "assets/leaders/uk-government.jpg",
+      "imageCaption": "Illustrative diplomatic file image; not a photograph of Catherine Pollard or the Security Council vote.",
+      "summary": "The UN Security Council has unanimously recommended senior Guyanese official Catherine Pollard to serve as caretaker secretary-general from January 1 to February 28, 2027, while members continue seeking a permanent successor to António Guterres.",
+      "content": "The General Assembly is expected to approve the recommendation. Pollard would become the first woman to lead the UN, even temporarily. The Security Council has been unable to agree on a permanent successor after repeated rounds of voting, with veto powers held by its five permanent members. Her caretaker role is expected to focus on routine administration while the selection process continues.",
+      "whyItMatters": "The appointment comes as the UN faces major budget pressures and multiple international crises, making continuity of leadership important.",
+      "whatHappensNext": "The General Assembly's approval and the continuing search for a permanent secretary-general are the next steps.",
+      "radiantWavesView": "The caretaker appointment is temporary and should not be confused with selection as the next permanent secretary-general.",
       "sources": [
         {
-          "name": "TheCable"
+          "name": "Associated Press"
         },
         {
-          "name": "Channels Television"
-        },
-        {
-          "name": "BusinessDay"
+          "name": "United Nations"
         }
       ]
     },
     {
-      "title": "Macron proposes new international mission to support Lebanon after UNIFIL exit",
+      "title": "Trump and Israel's new prime minister set talks on Iran, Gaza and regional security",
       "category": "Middle East",
       "date": "Tuesday, 22 December 2026",
-      "image": "assets/leaders/macron.jpg",
-      "imageCaption": "File photograph of French President Emmanuel Macron; not a photograph of the proposed mission or his visit to the UNIFIL base.",
-      "summary": "French President Emmanuel Macron has proposed a new multinational mission to support Lebanon's armed forces after the UNIFIL mandate ends on December 31, 2026.",
-      "content": "Macron discussed the proposal during a visit to French peacekeepers serving with UNIFIL in southern Lebanon. France is consulting Lebanese authorities and international partners about a possible framework. The proposal comes as tensions persist over Israeli military activity in southern Lebanon and Hezbollah's refusal to disarm under demands from Beirut.",
-      "whyItMatters": "The future security arrangement could affect stability in southern Lebanon and the wider region as the existing peacekeeping mission winds down.",
-      "whatHappensNext": "Negotiations with Lebanon and international partners, along with the Security Council process, will determine whether a successor arrangement is possible.",
-      "radiantWavesView": "The proposal should be assessed by its mandate, consent arrangements and ability to protect civilians, not merely by diplomatic announcements.",
+      "image": "assets/leaders/trump.jpg",
+      "imageCaption": "File photograph of US President Donald Trump; not a photograph of the meeting.",
+      "summary": "US President Donald Trump is meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago for talks expected to cover Iran, Gaza, Syria and Lebanon.",
+      "content": "The Associated Press reports this is the leaders' first face-to-face meeting since Eisenkot took office on December 10. Discussions are expected to include Iran's nuclear programme, implementation of the US Gaza peace plan, postwar governance and regional security. Differences remain over military operations and the future security arrangements in Syria and Lebanon.",
+      "whyItMatters": "The meeting could influence US-Israel coordination and the prospects for diplomatic arrangements across several conflict zones.",
+      "whatHappensNext": "Statements after the meeting and any concrete commitments on Gaza, Iran or Syria will be important indicators.",
+      "radiantWavesView": "Diplomatic statements should be assessed against practical changes for civilians and the risk of renewed conflict.",
       "sources": [
         {
-          "name": "Reuters"
-        },
-        {
-          "name": "Agence France-Presse"
-        },
-        {
-          "name": "United Nations"
+          "name": "Associated Press"
         }
       ]
     }
@@ -1462,6 +1300,12 @@
     }
   ],
   "archives": [
+    {
+      "edition": "Midday News Bulletin",
+      "date": "Tuesday, 22 December 2026",
+      "editionTime": "12:00 WAT",
+      "hero": "MIDDAY NEWS: Nigeria tightens Niger border controls; election court cases mount; NATO reinforces Romania"
+    },
     {
       "title": "Ghana deports Chinese national Aisha Huang after serving prison sentence",
       "category": "Africa",
@@ -2165,47 +2009,47 @@
   ],
   "technologyInnovation": [
     {
-      "title": "US House passes tougher AI chip export controls; bill goes to Trump",
-      "category": "USA",
+      "title": "US lawmakers' chip controls put AI supply chains under fresh scrutiny",
+      "category": "Technology",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Photograph of AI computing infrastructure; illustrative technology image, not a photograph of the congressional vote.",
-      "summary": "The US House unanimously approved legislation tightening safeguards and oversight on advanced chip exports, particularly where technology could be diverted to China. The measure now goes to President Donald Trump.",
-      "content": "The 98-page Export Controls Modernization Act passed the House 331-0 after Senate approval. It includes location-verification or other safeguards for exported chips, stronger penalties and closer coordination with allies on semiconductor equipment restrictions. It also provides for congressional notification of certain chip sales to China. The legislation follows scrutiny of alleged chip diversion and questions about enforcement of existing restrictions.",
-      "whyItMatters": "The measure could reshape semiconductor supply chains, technology competition and relations between Washington and Beijing.",
-      "whatHappensNext": "The next immediate step is President Trump's decision on whether to sign the bill. China has warned it will take measures to protect its interests.",
-      "radiantWavesView": "RadiantWaves will follow the legislative outcome and distinguish enacted requirements from proposals still awaiting implementation.",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of a specific company or policy announcement.",
+      "summary": "New US legislation could tighten oversight of advanced chip exports and access to chipmaking equipment, adding pressure to global AI supply chains.",
+      "content": "The House passed the measure 331-0 after Senate approval. It awaits the president's signature. China has warned of countermeasures. The bill's impact will depend on the final text, enforcement rules and how allies respond to US pressure on technology exports.",
+      "whyItMatters": "The rules could affect chipmakers, cloud providers, research institutions and countries seeking access to advanced computing.",
+      "whatHappensNext": "Watch for the White House decision, implementation guidance and China's response.",
+      "radiantWavesView": "AI development depends on a global supply chain; export controls can affect innovation as well as national security.",
       "sources": [
         {
-          "name": "Associated Press"
-        },
-        {
-          "name": "The Washington Post"
-        },
-        {
           "name": "Reuters"
+        },
+        {
+          "name": "Associated Press"
         }
       ]
     },
     {
-      "title": "AI-enabled cyber risks put pressure on insurers and business security planning",
-      "category": "Technology",
+      "title": "China warns of countermeasures over US advanced-chip export restrictions",
+      "category": "Asia / Technology",
       "date": "Tuesday, 22 December 2026",
       "image": "assets/ai-data-centre.jpg",
-      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of a specific cyberattack.",
-      "summary": "Recent reporting highlights concerns that artificial intelligence could make cyberattacks faster and harder to predict, increasing pressure on businesses and insurers to improve defences.",
-      "content": "Insurers and technology companies are assessing how automated tools could shorten the time between identifying a vulnerability and exploiting it. The risks include faster phishing, vulnerability discovery and automated intrusion attempts. The precise scale of future losses remains uncertain.",
-      "whyItMatters": "The issue affects insurance costs, critical-service resilience and the security of customer information.",
-      "whatHappensNext": "Businesses and regulators are likely to focus on incident reporting, secure system design, staff training and clearer accountability for AI-assisted tools.",
-      "radiantWavesView": "Practical cyber resilience and transparent disclosure are more useful than exaggerated claims that AI makes attacks inevitable.",
+      "imageCaption": "Illustrative AI computing infrastructure; not a photograph of the diplomatic dispute or congressional vote.",
+      "summary": "China has warned it may take countermeasures if the United States proceeds with new restrictions on advanced AI chip exports approved by Congress.",
+      "content": "The legislation awaits President Donald Trump's signature. It could require geographic verification of exported advanced chips, increase penalties for violations and tighten restrictions on China's access to some chipmaking equipment. Beijing says the measures undermine technology cooperation and will protect its companies' interests. The dispute comes amid wider competition over computing power and artificial intelligence.",
+      "whyItMatters": "The restrictions could affect semiconductor supply chains, technology investment and relations between the world's two largest economies.",
+      "whatHappensNext": "The next step is the White House decision on the bill and any response from Beijing. Companies and allied governments will monitor how the rules are implemented.",
+      "radiantWavesView": "The effects will depend on the final law and enforcement; it is too early to assume immediate changes to all chip trade.",
       "sources": [
+        {
+          "name": "Associated Press"
+        },
         {
           "name": "Reuters"
         }
       ]
     }
   ],
-  "middaySummary": "Nigeria's Supreme Court has upheld the registration of Peter Obi's NDC, enhanced police pensions are scheduled to begin for verified retirees, and political tensions are building ahead of the January election. Across the world, Gulf shipping risks are rising, Malaysia's governing coalition is under pressure, France has passed its 2027 budget and the US Senate has advanced new AI chip export controls.",
+  "middaySummary": "Nigeria's decision to close selected Niger border crossings after an influx of expelled Mahamid Arabs leads the midday bulletin, alongside growing legal uncertainty ahead of the January election and the postponement of an opposition rally in Kano. Across Africa, the UN warns of deadly attacks in Sudan and a famine risk in South Sudan, while insecurity is hampering the Ebola response in eastern DR Congo. Internationally, China warns of countermeasures over US chip restrictions, NATO strengthens Romania's anti-drone defences, and the UN Security Council recommends Catherine Pollard as caretaker secretary-general.",
   "eveningSummary": "The evening's developments include fresh questions over the NDC's internal primaries, a reported strike on a UNRWA warehouse sheltering displaced people in Gaza, and a UN-backed warning of possible famine in parts of South Sudan. WHO says insecurity could prolong DR Congo's Ebola outbreak. Canada has committed budget support for Ukraine, US markets have advanced, and Washington is considering tighter controls on advanced AI chip exports.",
   "nightSummary": "The night edition follows a day of escalating humanitarian and political concerns: reports of strikes in Gaza and a French push for aid access, reports of a deadly drone attack on a Sudan displacement camp, renewed scrutiny of Nigeria's election environment and the disputed NDC Eti-Osa primary. Ukraine and Russia continue attacks ahead of proposed holiday ceasefire windows. The UN faces a diplomatic dispute over senior leadership, while US markets and technology policy remain in focus.",
   "middayHighlights": [
